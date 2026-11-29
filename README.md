@@ -8,8 +8,8 @@
 | 想看什么 | 直接点 |
 |---|---|
 | **10 页课程报告 PDF** | [report/bigdata-project4-report.pdf](report/bigdata-project4-report.pdf) |
-| **平台主页**（输入公司/业务 → 5 维风险系数） | [web/index.html](web/index.html)（下载后用浏览器打开） |
-| **逐国填色世界地图** | [web/map.html](web/map.html)（自包含，下载后双击） |
+| **平台主页**（输入公司/业务 → 5 维风险系数） | [**在线演示**](https://peterchan710szu.github.io/bigdata-project4/web/index.html) · [源文件](web/index.html) |
+| **逐国填色世界地图** | [**在线地图**](https://peterchan710szu.github.io/bigdata-project4/web/map.html) · [源文件](web/map.html) |
 | **完整提交包 zip** | [全球企业出海法律合规风险自动更新平台_提交包.zip](全球企业出海法律合规风险自动更新平台_提交包.zip) |
 | **AI 留痕与承诺书** | [prompts/2026-11-09.md](prompts/2026-11-09.md) |
 | **5 类交付对照** | 见下一节表格 |
