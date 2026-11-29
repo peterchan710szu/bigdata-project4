@@ -1,0 +1,70 @@
+<view class="page">
+  <view class="hero">
+    <text class="t">方法 · 证据 · AI 声明</text>
+    <text class="s">数据抓取 {{meta.fetch_stamp_short}}｜台账 {{meta.scored}}/40 行有真实分数</text>
+  </view>
+
+  <view class="card">
+    <text class="h2">① 自动更新证据（真实抓取，无模拟）</text>
+    <text class="small">· 快照 {{meta.keys}} 个键，逐键 diff 与变更日志已跑通；两次实时快照 diff 为 0，如实记录。</text>
+    <text class="small">· {{meta.jump_date}} 商务部新增 3 条涉巴西反倾销公告 → 同一口径下巴西分数 +{{meta.jump_delta}}。</text>
+    <text class="small">· OpenSanctions 官方 delta 文件含 ADD / DEL / MOD 各 1 条；World Bank 年度序列重放 23 行。</text>
+    <text class="small">· 11-06 新公告标题不含 8 国中文名，分数未变 —— 并非每次上游更新都触发跳变。</text>
+  </view>
+
+  <view class="card">
+    <text class="h2">② 方法与口径</text>
+    <text class="small">· 归一化 = clamp((x − min) / (max − min), 0, 1)；正向直接 ×100，负向取 (1 − 归一化) ×100。</text>
+    <text class="small">· 方向由指标定义决定：4 维正向，物流航运（LPI 越高越顺畅）负向必须翻转。</text>
+    <text class="small">· 五维代理：商务部公告国名命中 / OpenSanctions 按国制裁目标数 / WB 开办企业天数 / WB LPI / WB FDI-GDP。</text>
+    <text class="small">· 筛选原则：可信 × 可自动采集。WGI 六项已下架、GDELT 429 限流、WTO API 需 key，均已排除并留痕。</text>
+  </view>
+
+  <view class="card">
+    <text class="h2">③ 地图与数据合规</text>
+    <text class="small">· 网页版世界地图为 ECharts 逐国填色（形式对齐老师示范作业）；中国大陆、台湾省、港澳、南海诸岛与九段线采用阿里云 DataV.GeoAtlas 边界（源自高德，白名单），按国家标准画法绘制；其余国家轮廓仅作地理示意。</text>
+    <text class="small">· 小程序端使用微信原生 map 组件（腾讯地图，白名单）作标记视图；禁用 Google / OSM / Mapbox 与境外瓦片，不内置任何 API key、不标注敏感坐标。逐国填色视图请在网页端查看。</text>
+    <text class="small">· 许可：World Bank 开放数据（须署名）、OpenSanctions CC BY-NC 4.0（仅限本课程非商业用途、须署名）、商务部政府公开信息（注明来源、控频抓取）。</text>
+  </view>
+
+  <view class="card">
+    <text class="h2">③-b 扩展观察层与刷新（网页端增量）</text>
+    <text class="small">· 网页端新增 24 国官方清单计数线索（OpenSanctions 三大清单 statistics.json，199 个统计地区中选取），分段色阶、可切四个清单指标；<text class="muted">非 0–100 评分、不进 40 行台账</text>。</text>
+    <text class="small">· 评分图层下观察国以淡黄底＋金边标出；NA ≠ 0 分 ≠ 无风险，NA 格下方列出该国其它维度的真实线索。</text>
+    <text class="small">· 「刷新数据」并行校验 2 个 World Bank keyless API，显示 HTTP 状态、源 lastupdated、与台账数值差异；148 键快照逐键 diff；「上次更新时间」初值为真实快照时间，刷新后写入本机时间与日志。</text>
+    <text class="small">· 临时事件为真实公告历史重放（2026-10-08 巴西 3 条 → +42.9；11-06 第 56/57 号 → 分数不变），<text class="muted">不是实时新事件</text>；离线时如实标注，不伪造成功。</text>
+    <text class="small">· 本小程序为静态快照，同时展示 24 国观察名单与快照时间；在线校验与刷新请在网页端查看。</text>
+  </view>
+
+  <view class="card">
+    <text class="h2">③-c 本地化 / 实时更新 / 自动发布（课堂口述 P22）</text>
+    <text class="small">· 老师要求「所有的东西本地化」：全部语料、规则索引、ECharts、合规边界与台账数据均本地落盘并内嵌，网页 file:// 双击即可打开；本小程序也是静态内嵌数据，无登录、无云后端。</text>
+    <text class="small">· 不使用云端大模型处理企业名称或经营内容；网页端「业务描述」关键词匹配只在浏览器本地完成，输入不出本机。刷新仅访问 World Bank keyless 公开 API，请求不含任何企业标识；零 API key、零境外瓦片。</text>
+    <text class="small">· 老师要求「内容要实时更新……做一个程序实时更新信息库」「天天更新、自动发布」：仓库提供 .github/workflows/auto-update.yml，每日定时或手动触发 → 实抓 → 快照 diff → 重建规则库 / 台账 / 网页 / 地图 / 小程序数据 → 校验 → 有变化自动提交，GitHub Pages 随之更新。</text>
+    <text class="small muted">· 边界：小程序内嵌数据随管道更新，但真机发布仍需微信开发者工具上传与审核，教学原型不声称已上线；PDF 报告含本人手写的核心论述，由本机生成，不进自动管道。无上游变化时如实记录「无变更」，不伪造数据。</text>
+  </view>
+
+  <view class="card">
+    <text class="h2">③-d 全球合规规则库与法务咨询（课堂口述 P21 / P24）</text>
+    <text class="small">· 老师要求「先得获取一个全球的、大致的法律数据库」「只要关注主要的出口市场」：网页端提供框架级规则 / 事件索引 111 条（70 条商务部公告 + 36 条清单条目 + 5 条指标口径），覆盖 8 个评分市场 + 24 个扩展观察国 + 全球级数据集，可按类型 / 维度 / 国家 / 关键词筛选。</text>
+    <text class="small">· 索引由已落盘的真实抓取结果派生，不含法条全文、判例或未核实日期；不是完整法条库，也不直接参与 0–100 分计算（分数唯一真源为 xlsx 台账 40 行）。</text>
+    <text class="small">· 老师要求「输入公司名或描述业务即可感知各国风险」：网页端经营范围输入经公开的确定性关键词规则表调整关注优先级（不改分数 / 方向与权重）；「根据风险评估提供法务咨询 / 解决方案」对应按 5 维 × 3 档的合规处置清单（流程性动作，非法律结论，具体意见由本人或执业律师撰写）。</text>
+  </view>
+
+  <view class="card">
+    <text class="h2">④ AI 使用声明（摘要）</text>
+    <text class="small">· 工具：WorkBuddy（Tencent Hunyuan Hy），2026-11-09。</text>
+    <text class="small">· 用途：资料检索、数据源实抓、Python 代码、网页与小程序生成、图表与 PDF 排版、Prompt 留痕。</text>
+    <text class="small">· 未使用 AI：选题与题目细化、五维口径与权重最终定稿、风险系数公式、流程设计、验证方案、报告核心论述。</text>
+    <text class="small">· 人工核验：台账「50 人工核验表」手工复算 1 个分数 + 抽查 30 条；本小程序每维可展开复算过程。</text>
+    <text class="small">· 完整留痕：prompts/2026-11-09.md（工具 / 版本 / 日期 / ≥3 条关键提示词 / 核验方式 / 未用 AI 部分）。</text>
+  </view>
+
+  <view class="note">
+    AI 使用边界：概念构想、流程设计、口径与权重定稿、报告核心论述由本人完成；AI 仅承担执行层。本小程序所有分数为公开代理变量的相对排序，不构成法律意见或可对外发布的风险评级。
+  </view>
+  <view class="navbtns" style="margin-top:20rpx">
+    <view class="navbtn" bindtap="goIndex">返回地图</view>
+    <view class="navbtn" bindtap="goDetail">国别复算</view>
+  </view>
+</view>

@@ -1,0 +1,1805 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>样本数据与可视化程序 · 大数据分析［2026 国际商务］</title>
+<meta name="description" content="深圳大学《大数据分析［2026 国际商务］》课程主页：大纲、教学进度、章节课件与考核要求。">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="assets/img/szu-logo.jpg">
+
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="nav-brand" href="index.html">
+      <img src="assets/img/szu-logo.jpg" alt="深圳大学校徽">
+      <span>大数据分析 · Big Data Analytics</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html#info">课程信息</a>
+      <a href="index.html#schedule">教学进度</a>
+      <a href="index.html#lectures">章节与课件</a>
+      <a href="code.html">样本与代码</a>
+      <a href="index.html#assessment">考核</a>
+      <a href="projects.html">课程项目</a>
+      <a href="index.html#reading">参考</a>
+      <a href="https://elysium4eva.github.io/project/" target="_blank" rel="noopener">往期项目</a>
+      <a href="syllabus.html">课程大纲</a>
+      <a class="cta" href="lecture-01.html">第一章课件</a>
+    </div>
+  </div>
+</nav>
+
+<main class="doc">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="index.html">课程主页</a> › <a href="index.html#lectures">章节与课件</a> › 样本数据与可视化程序</p>
+    <h1 class="doc-title">样本数据与可视化程序　Sample Data &amp; Visualisation</h1>
+    <p class="doc-sub">大数据分析［2026 国际商务］ · 配合第二章「数据类型」、第三章「数据整备」与第四章「数据描述与可视化」的样本页 · 2026 秋季学期</p>
+
+    <div class="hero-actions no-print">
+      <a class="btn btn-primary" href="#lecture02">Lecture 2 · 数据类型</a>
+      <a class="btn btn-primary" href="#lecture03">Lecture 3 · 数据整备</a>
+      <a class="btn btn-primary" href="#lecture04">Lecture 4 · 描述与可视化</a>
+      <a class="btn btn-primary" href="#lecture05">Lecture 5 · 机器学习入门</a>
+      <a class="btn btn-primary" href="#lecture06">Lecture 6 · 逻辑回归</a>
+      <a class="btn btn-primary" href="#lecture07">Lecture 7 · 监督学习算法族</a>
+      <a class="btn btn-primary" href="#lecture08">Lecture 8 · 无监督学习</a>
+      <a class="btn btn-primary" href="#lecture09">Lecture 9 · 深度学习</a>
+      <a class="btn btn-primary" href="#lecture10">Lecture 10 · 文本与 NLP</a>
+      <a class="btn btn-primary" href="#lecture15">Lecture 15 · 营销中的大数据</a>
+      <a class="btn btn-primary" href="#lecture14">Lecture 14 · 国际贸易中的大数据</a>
+      <a class="btn btn-primary" href="#lecture13">Lecture 13 · 金融中的大数据</a>
+      <a class="btn btn-primary" href="#lecture12">Lecture 12 · 因果推断</a>
+      <a class="btn btn-primary" href="#lecture11">Lecture 11 · 大语言模型</a>
+      <a class="btn btn-ghost" href="files/L02-data-sourcing.pdf">课件 PDF（L2）</a>
+      <a class="btn btn-ghost" href="files/L03-data-preparation.pdf">课件 PDF（L3）</a>
+      <a class="btn btn-ghost" href="files/L04-description-visualization.pdf">课件 PDF（L4）</a>
+      <a class="btn btn-ghost" href="files/L05-introduction-to-machine-learning.pdf">课件 PDF（L5）</a>
+    </div>
+
+    <h3 id="lecture02">Lecture 2 · 数据类型样本（10 个程序，逐行英文注释）</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>课件页</th><th>数据类型</th><th>程序（逐行英文注释）</th><th>样本数据</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="week">第 10 帧</td>
+          <td><b>数值型数据（连续 / 离散）</b><br><span class="note">800 个交易日的日对数收益率与成交量的直方图、箱线图（离群点），以及每日订单数的离散计数分布。</span></td>
+          <td><a href="code/01_datatype_numeric.py">01_datatype_numeric.py</a></td>
+          <td><a href="data/numeric_samples.csv">numeric_samples.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 12 帧</td>
+          <td><b>类别型数据（名义 / 有序）</b><br><span class="note">行业（名义，6 类）与信用评级（有序，AAA–C）的频数条形图，以及行业 × 评级交叉热力图。</span></td>
+          <td><a href="code/02_datatype_categorical.py">02_datatype_categorical.py</a></td>
+          <td><a href="data/categorical_samples.csv">categorical_samples.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 13 帧</td>
+          <td><b>结构化 / 半结构化 / 非结构化</b><br><span class="note">定长字段表格、嵌套且字段可缺省的 JSON、无字段的自然语言文本三种形态并排对照。</span></td>
+          <td><a href="code/10_datatype_structured_unstructured.py">10_datatype_structured_unstructured.py</a></td>
+          <td><a href="data/structured_orders.csv">structured_orders.csv</a>、<a href="data/semistructured_orders.json">semistructured_orders.json</a>、<a href="data/unstructured_note.txt">unstructured_note.txt</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 15 帧</td>
+          <td><b>文本数据</b><br><span class="note">20 条财经短讯切词后的 Top-15 词频、逐篇字符数与长度分布（决定截断与填充策略）。</span></td>
+          <td><a href="code/03_datatype_text.py">03_datatype_text.py</a></td>
+          <td><a href="data/text_samples.csv">text_samples.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 16 帧</td>
+          <td><b>图像数据</b><br><span class="note">3 类 × 4 张 32×32 灰度样本马赛克、彩色图像三通道分解与像素强度分布。</span></td>
+          <td><a href="code/04_datatype_image.py">04_datatype_image.py</a></td>
+          <td><a href="data/image_samples.npy">image_samples.npy</a>、<a href="data/image_labels.npy">image_labels.npy</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 17 帧</td>
+          <td><b>音频数据</b><br><span class="note">8 kHz、1 秒的纯音 / 扫频 / 调幅噪声：时域波形、短时傅里叶频谱图与包络。</span></td>
+          <td><a href="code/05_datatype_audio.py">05_datatype_audio.py</a></td>
+          <td><a href="data/audio_tone_440.wav">audio_tone_440.wav</a>、<a href="data/audio_chirp_200_2000.wav">audio_chirp_200_2000.wav</a>、<a href="data/audio_am_noise.wav">audio_am_noise.wav</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 18 帧</td>
+          <td><b>视频数据</b><br><span class="note">12 帧 48×48 序列（抽帧 PNG 在 data/video_frames/）、帧间差分运动检测与逐帧亮度信号。</span></td>
+          <td><a href="code/06_datatype_video.py">06_datatype_video.py</a></td>
+          <td><a href="data/video_frames.npy">video_frames.npy</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 19 帧</td>
+          <td><b>图 / 网络数据</b><br><span class="note">60 节点 BA 无标度网络的力导向布局（节点大小与颜色表示度数）与度分布双对数图。</span></td>
+          <td><a href="code/07_datatype_graph.py">07_datatype_graph.py</a></td>
+          <td><a href="data/graph_edges.csv">graph_edges.csv</a>、<a href="data/graph_nodes.csv">graph_nodes.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 20 帧</td>
+          <td><b>时空轨迹数据</b><br><span class="note">深圳南山周边 3 条轨迹 × 120 个点：经纬度路径、hexbin 空间密度与速度时间序列。</span></td>
+          <td><a href="code/08_datatype_spatiotemporal.py">08_datatype_spatiotemporal.py</a></td>
+          <td><a href="data/spatiotemporal_tracks.csv">spatiotemporal_tracks.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 23 帧</td>
+          <td><b>截面 / 时序 / 面板</b><br><span class="note">截面排序条形图、含 12 期移动平均的 120 个月 CPI、8 家公司 × 10 年的面板小多图。</span></td>
+          <td><a href="code/09_datastructure_cross_time_panel.py">09_datastructure_cross_time_panel.py</a></td>
+          <td><a href="data/structure_cross_section.csv">structure_cross_section.csv</a>、<a href="data/structure_time_series.csv">structure_time_series.csv</a>、<a href="data/structure_panel.csv">structure_panel.csv</a></td>
+        </tr>
+      </tbody>
+    </table></div>
+    <p class="note">运行方式：<code>pip install -r code/requirements.txt</code> → <code>cd code &amp;&amp; python run_all.py</code>；
+       样本写入 <code>data/</code>，图片写入 <code>figures/</code>。随机种子固定 20260917，每次运行结果完全一致。</p>
+
+    <h4>Lecture 2 示例图片 Figures</h4>
+      <figure style="margin:0 0 26px">
+        <a href="figures/fig_numeric.png"><img src="figures/fig_numeric.png" alt="数值型数据（连续 / 离散） 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 10 帧 · 数值型数据（连续 / 离散） · 程序 <a href="code/01_datatype_numeric.py">01_datatype_numeric.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/fig_categorical.png"><img src="figures/fig_categorical.png" alt="类别型数据（名义 / 有序） 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 12 帧 · 类别型数据（名义 / 有序） · 程序 <a href="code/02_datatype_categorical.py">02_datatype_categorical.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/fig_structured.png"><img src="figures/fig_structured.png" alt="结构化 / 半结构化 / 非结构化 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 13 帧 · 结构化 / 半结构化 / 非结构化 · 程序 <a href="code/10_datatype_structured_unstructured.py">10_datatype_structured_unstructured.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/fig_text.png"><img src="figures/fig_text.png" alt="文本数据 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 15 帧 · 文本数据 · 程序 <a href="code/03_datatype_text.py">03_datatype_text.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/fig_image.png"><img src="figures/fig_image.png" alt="图像数据 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 16 帧 · 图像数据 · 程序 <a href="code/04_datatype_image.py">04_datatype_image.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/fig_audio.png"><img src="figures/fig_audio.png" alt="音频数据 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 17 帧 · 音频数据 · 程序 <a href="code/05_datatype_audio.py">05_datatype_audio.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/fig_video.png"><img src="figures/fig_video.png" alt="视频数据 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 18 帧 · 视频数据 · 程序 <a href="code/06_datatype_video.py">06_datatype_video.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/fig_graph.png"><img src="figures/fig_graph.png" alt="图 / 网络数据 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 19 帧 · 图 / 网络数据 · 程序 <a href="code/07_datatype_graph.py">07_datatype_graph.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/fig_spatiotemporal.png"><img src="figures/fig_spatiotemporal.png" alt="时空轨迹数据 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 20 帧 · 时空轨迹数据 · 程序 <a href="code/08_datatype_spatiotemporal.py">08_datatype_spatiotemporal.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/fig_structures.png"><img src="figures/fig_structures.png" alt="截面 / 时序 / 面板 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 23 帧 · 截面 / 时序 / 面板 · 程序 <a href="code/09_datastructure_cross_time_panel.py">09_datastructure_cross_time_panel.py</a></figcaption>
+      </figure>
+
+    <h3 id="lecture03">Lecture 3 · 数据整备样本（10 个程序，逐行英文注释）</h3>
+    <p class="note">运行方式：<code>pip install -r code/lecture03/requirements.txt</code> → <code>cd code/lecture03 &amp;&amp; python run_all.py</code>；
+       样本写入 <code>data/lecture03/</code>，图片写入 <code>figures/lecture03/</code>。随机种子固定 20260317，每次运行结果完全一致。</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>课件页</th><th>整备主题</th><th>程序（逐行英文注释）</th><th>样本数据</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="week">第 15 帧</td>
+          <td><b>质量画像仪表盘 Quality profile</b><br><span class="note">600 行脏订单：18 个重复主键、城市 7 种写法、支付状态 6 种写法、70 行缺数量，一次量化五项质量特征。</span></td>
+          <td><a href="code/lecture03/l3_01_quality_profile.py">l3_01_quality_profile.py</a></td>
+          <td><a href="data/lecture03/l3_orders_dirty.csv">l3_orders_dirty.csv</a>、<a href="data/lecture03/l3_quality_scorecard.csv">l3_quality_scorecard.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 22 帧</td>
+          <td><b>连接语义对照 Join types</b><br><span class="note">inner 5 · left 6 · right 8 · outer 9 · union 10 行：五种操作的结果表与行数变化；含 validate 报错演示。</span></td>
+          <td><a href="code/lecture03/l3_03_join_types_validate.py">l3_03_join_types_validate.py</a></td>
+          <td><a href="data/lecture03/l3_customers.csv">l3_customers.csv</a>、<a href="data/lecture03/l3_orders.csv">l3_orders.csv</a>、<a href="data/lecture03/l3_dataset1.csv">l3_dataset1.csv</a>、<a href="data/lecture03/l3_dataset2.csv">l3_dataset2.csv</a>、<a href="data/lecture03/l3_dataset3.csv">l3_dataset3.csv</a>、<a href="data/lecture03/l3_dataset4.csv">l3_dataset4.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 26 帧</td>
+          <td><b>concat 与 schema 对齐</b><br><span class="note">两期订单抽取：朴素拼接 9 列（全空洞）→ 对齐后 7 列干净；行数与主键两条断言。</span></td>
+          <td><a href="code/lecture03/l3_02_join_concat.py">l3_02_join_concat.py</a></td>
+          <td><a href="data/lecture03/l3_orders_2026Q1.csv">l3_orders_2026Q1.csv</a>、<a href="data/lecture03/l3_orders_2026Q2.csv">l3_orders_2026Q2.csv</a>、<a href="data/lecture03/l3_orders_combined.csv">l3_orders_combined.csv</a>、<a href="data/lecture03/l3_concat_accounting.csv">l3_concat_accounting.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 29 帧</td>
+          <td><b>透视、交叉表与分箱</b><br><span class="note">crosstab 频数、pivot_table 聚合、cut 等宽分箱与 qcut 等频分箱（6/6/6/6）。</span></td>
+          <td><a href="code/lecture03/l3_04_reshape_toolbox.py">l3_04_reshape_toolbox.py</a></td>
+          <td><a href="data/lecture03/l3_sales_wide.csv">l3_sales_wide.csv</a>、<a href="data/lecture03/l3_sales_long.csv">l3_sales_long.csv</a>、<a href="data/lecture03/l3_sales_pivot.csv">l3_sales_pivot.csv</a>、<a href="data/lecture03/l3_sales_long_enriched.csv">l3_sales_long_enriched.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 30 帧</td>
+          <td><b>宽表 / 长表 / 透视对照</b><br><span class="note">4 门店 × 6 个月的三种摆法，含宽→长→宽往返无损断言。</span></td>
+          <td><a href="code/lecture03/l3_04_reshape_toolbox.py">l3_04_reshape_toolbox.py</a></td>
+          <td><a href="data/lecture03/l3_sales_wide.csv">l3_sales_wide.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 38 帧</td>
+          <td><b>异常值三法</b><br><span class="note">IQR 22 行 / Z 10 行 / 稳健 Z 17 行 / 隔离森林 13 行；四法一致仅 10 行；三种处置对比。</span></td>
+          <td><a href="code/lecture03/l3_06_outliers_iqr_z_iforest.py">l3_06_outliers_iqr_z_iforest.py</a></td>
+          <td><a href="data/lecture03/l3_income_outliers.csv">l3_income_outliers.csv</a>、<a href="data/lecture03/l3_outlier_treatment.csv">l3_outlier_treatment.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 41 帧</td>
+          <td><b>清洗前后对照</b><br><span class="note">600 → 582 行；缺失 70 → 0（中位数填充 + 缺失指示列）；异常值标记而非静默删除。</span></td>
+          <td><a href="code/lecture03/l3_05_cleaning_pipeline.py">l3_05_cleaning_pipeline.py</a></td>
+          <td><a href="data/lecture03/l3_orders_clean.csv">l3_orders_clean.csv</a>、<a href="data/lecture03/l3_cleaning_log.csv">l3_cleaning_log.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 46 帧</td>
+          <td><b>结构错误与类别规范化</b><br><span class="note">城市 7 种写法 → 2 个城市；别名映射表本身也是交付物。</span></td>
+          <td><a href="code/lecture03/l3_05_cleaning_pipeline.py">l3_05_cleaning_pipeline.py</a></td>
+          <td><a href="data/lecture03/l3_city_names_raw.csv">l3_city_names_raw.csv</a>、<a href="data/lecture03/l3_city_names_map.csv">l3_city_names_map.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 52 帧</td>
+          <td><b>缺失矩阵与机制偏差</b><br><span class="note">MCAR / MAR / MNAR 三种机制的缺失矩阵与朴素均值偏差 −0.9% / −14.4% / −5.6%。</span></td>
+          <td><a href="code/lecture03/l3_07_missing_mechanisms.py">l3_07_missing_mechanisms.py</a></td>
+          <td><a href="data/lecture03/l3_missing_bias.csv">l3_missing_bias.csv</a>、<a href="data/lecture03/l3_income_missing_MCAR.csv">l3_income_missing_MCAR.csv</a>、<a href="data/lecture03/l3_income_missing_MAR.csv">l3_income_missing_MAR.csv</a>、<a href="data/lecture03/l3_income_missing_MNAR.csv">l3_income_missing_MNAR.csv</a>、<a href="data/lecture03/l3_missing_panel_sample.csv">l3_missing_panel_sample.csv</a>、<a href="data/lecture03/l3_missing_panel_coverage.csv">l3_missing_panel_coverage.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 57 帧</td>
+          <td><b>插补前后：分布与关系</b><br><span class="note">均值插补把分布压成尖峰；回归 / KNN / MICE 更接近真分布；方差收缩清晰可见。</span></td>
+          <td><a href="code/lecture03/l3_08_imputation_compare.py">l3_08_imputation_compare.py</a></td>
+          <td><a href="data/lecture03/l3_income_complete.csv">l3_income_complete.csv</a>、<a href="data/lecture03/l3_income_missing.csv">l3_income_missing.csv</a>、<a href="data/lecture03/l3_imputation_metrics.csv">l3_imputation_metrics.csv</a>、<a href="data/lecture03/l3_imputation_means.csv">l3_imputation_means.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 62 帧</td>
+          <td><b>平衡面板 T=11, n=2</b><br><span class="note">两家公司 11 个月的营收路径与个体 × 时间热力图（每格都有观测）。</span></td>
+          <td><a href="code/lecture03/l3_09_panel_balance.py">l3_09_panel_balance.py</a></td>
+          <td><a href="data/lecture03/l3_panel_balanced.csv">l3_panel_balanced.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 68 帧</td>
+          <td><b>面板补齐前后热力图</b><br><span class="note">T1=9 / T2=11 / T3=8 与块状缺失 → 按个体插值（2 格）并标注；5 格因期间不存在而无法补齐。</span></td>
+          <td><a href="code/lecture03/l3_09_panel_balance.py">l3_09_panel_balance.py</a></td>
+          <td><a href="data/lecture03/l3_panel_unbalanced.csv">l3_panel_unbalanced.csv</a>、<a href="data/lecture03/l3_panel_repaired.csv">l3_panel_repaired.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 72 帧</td>
+          <td><b>变换与标准化效果</b><br><span class="note">偏度 ≈ 2.7 的营收经 log1p 后接近对称；12 条 schema 断言全部通过。</span></td>
+          <td><a href="code/lecture03/l3_10_transform_assert.py">l3_10_transform_assert.py</a></td>
+          <td><a href="data/lecture03/l3_income_skewed.csv">l3_income_skewed.csv</a>、<a href="data/lecture03/l3_transform_summary.csv">l3_transform_summary.csv</a>、<a href="data/lecture03/l3_schema_report.csv">l3_schema_report.csv</a></td>
+        </tr>
+      </tbody>
+    </table></div>
+
+    <h4>Lecture 3 示例图片 Figures</h4>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture03/fig_quality_profile.png"><img src="figures/lecture03/fig_quality_profile.png" alt="质量画像仪表盘 Quality profile 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 15 帧 · 质量画像仪表盘 Quality profile · 程序 <a href="code/lecture03/l3_01_quality_profile.py">l3_01_quality_profile.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture03/fig_join_types.png"><img src="figures/lecture03/fig_join_types.png" alt="连接语义对照 Join types 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 22 帧 · 连接语义对照 Join types · 程序 <a href="code/lecture03/l3_03_join_types_validate.py">l3_03_join_types_validate.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture03/fig_reshape_bins.png"><img src="figures/lecture03/fig_reshape_bins.png" alt="透视、交叉表与分箱 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 29 帧 · 透视、交叉表与分箱 · 程序 <a href="code/lecture03/l3_04_reshape_toolbox.py">l3_04_reshape_toolbox.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture03/fig_reshape_wide_long.png"><img src="figures/lecture03/fig_reshape_wide_long.png" alt="宽表 / 长表 / 透视对照 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 30 帧 · 宽表 / 长表 / 透视对照 · 程序 <a href="code/lecture03/l3_04_reshape_toolbox.py">l3_04_reshape_toolbox.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture03/fig_outliers.png"><img src="figures/lecture03/fig_outliers.png" alt="异常值三法 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 38 帧 · 异常值三法 · 程序 <a href="code/lecture03/l3_06_outliers_iqr_z_iforest.py">l3_06_outliers_iqr_z_iforest.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture03/fig_cleaning_before_after.png"><img src="figures/lecture03/fig_cleaning_before_after.png" alt="清洗前后对照 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 41 帧 · 清洗前后对照 · 程序 <a href="code/lecture03/l3_05_cleaning_pipeline.py">l3_05_cleaning_pipeline.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture03/fig_structural_errors.png"><img src="figures/lecture03/fig_structural_errors.png" alt="结构错误与类别规范化 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 46 帧 · 结构错误与类别规范化 · 程序 <a href="code/lecture03/l3_05_cleaning_pipeline.py">l3_05_cleaning_pipeline.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture03/fig_missing_matrix.png"><img src="figures/lecture03/fig_missing_matrix.png" alt="缺失矩阵与机制偏差 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 52 帧 · 缺失矩阵与机制偏差 · 程序 <a href="code/lecture03/l3_07_missing_mechanisms.py">l3_07_missing_mechanisms.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture03/fig_imputation_compare.png"><img src="figures/lecture03/fig_imputation_compare.png" alt="插补前后：分布与关系 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 57 帧 · 插补前后：分布与关系 · 程序 <a href="code/lecture03/l3_08_imputation_compare.py">l3_08_imputation_compare.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture03/fig_panel_balanced.png"><img src="figures/lecture03/fig_panel_balanced.png" alt="平衡面板 T=11, n=2 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 62 帧 · 平衡面板 T=11, n=2 · 程序 <a href="code/lecture03/l3_09_panel_balance.py">l3_09_panel_balance.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture03/fig_panel_heatmap.png"><img src="figures/lecture03/fig_panel_heatmap.png" alt="面板补齐前后热力图 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 68 帧 · 面板补齐前后热力图 · 程序 <a href="code/lecture03/l3_09_panel_balance.py">l3_09_panel_balance.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture03/fig_transform_scale.png"><img src="figures/lecture03/fig_transform_scale.png" alt="变换与标准化效果 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 72 帧 · 变换与标准化效果 · 程序 <a href="code/lecture03/l3_10_transform_assert.py">l3_10_transform_assert.py</a></figcaption>
+      </figure>
+
+    <h3 id="lecture04">Lecture 4 · 数据描述与可视化样本（13 个程序，逐行英文注释）</h3>
+    <p class="note">运行方式：<code>pip install -r code/lecture04/requirements.txt</code> → <code>cd code/lecture04 &amp;&amp; python run_all.py</code>；
+       样本写入 <code>data/lecture04/</code>，图片写入 <code>figures/lecture04/</code>，交互 HTML 写入 <code>figures/lecture04/interactive/</code>。
+       随机种子固定 20260417，每次运行结果完全一致；全部用 Python 完成（不使用 Power BI / Tableau）。</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>课件页</th><th>可视化主题</th><th>程序（逐行英文注释）</th><th>样本数据 / 交互产物</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="week">第 13 帧</td>
+          <td><b>文档完成度与数据字典 Document coverage</b><br><span class="note">500 行调研样本：20 项文档要素逐项打分（20/20 已填）、字段非空率与自动生成的数据字典（9 个字段）。</span></td>
+          <td><a href="code/lecture04/l4_01_docs_metadata.py">l4_01_docs_metadata.py</a></td>
+          <td><a href="data/lecture04/l4_survey_raw.csv">l4_survey_raw.csv</a>、<a href="data/lecture04/l4_data_dictionary.csv">l4_data_dictionary.csv</a>、<a href="data/lecture04/l4_data_dictionary.md">l4_data_dictionary.md</a>、<a href="data/lecture04/l4_docs_coverage.csv">l4_docs_coverage.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 48 帧</td>
+          <td><b>今天的 A 股行业热力树图 A-share treemap</b><br><span class="note">2026-10-22 收盘真实数据：5568 只中取成交额前 697 只，按申万一级行业成 31 组；6 个行业上涨、环保 -7.1%、通信 -6.8% 最深；个股中位数 -3.54%，指数 -1.48%。</span></td>
+          <td><a href="code/lecture04/ashare_generate_heatmap.py">ashare_generate_heatmap.py</a></td>
+          <td><a href="data/lecture04/heatmap_industry.json">heatmap_industry.json</a>　<a href="figures/lecture04/interactive/ashare_heatmap.html" target="_blank" rel="noopener">交互版热力图（可切换分组与 Top-N） ↗</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 49 帧</td>
+          <td><b>同一批数据的两种读法 Two readings</b><br><span class="note">左：31 个行业的加权涨跌幅；右：697 只个股涨跌幅的分布（中位数 -3.5%）。树图看结构与量级，直方图看分布与尾部。</span></td>
+          <td><a href="code/lecture04/ashare_render_heatmap.py">ashare_render_heatmap.py</a></td>
+          <td><a href="data/lecture04/heatmap_industry.json">heatmap_industry.json</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 23 帧</td>
+          <td><b>中心趋势的稳健性 Robust centre</b><br><span class="note">1000 个收入观测加 3 个离群点：均值移动 +12.5%、中位数只移动 +0.7%；均值/中位数/标准差/IQR/MAD 对照。</span></td>
+          <td><a href="code/lecture04/l4_02_descriptive_stats.py">l4_02_descriptive_stats.py</a></td>
+          <td><a href="data/lecture04/l4_income_skewed.csv">l4_income_skewed.csv</a>、<a href="data/lecture04/l4_descriptive_table.csv">l4_descriptive_table.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 24 帧</td>
+          <td><b>离散与分布形状 Dispersion &amp; shape</b><br><span class="note">同均值不同离散、三个离散指标对照、偏度（左偏/对称/右偏）、峰度（厚尾 t(3)/正态/薄尾均匀）。</span></td>
+          <td><a href="code/lecture04/l4_02_descriptive_stats.py">l4_02_descriptive_stats.py</a></td>
+          <td><a href="data/lecture04/l4_descriptive_table.csv">l4_descriptive_table.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 28 帧</td>
+          <td><b>同一变量五种画法 Five univariate charts</b><br><span class="note">城市 GDP 的直方图、箱线图、小提琴图、ECDF 与茎叶图：换图型就换视角，分箱决定观感。</span></td>
+          <td><a href="code/lecture04/l4_05_chart_zoo.py">l4_05_chart_zoo.py</a></td>
+          <td><a href="data/lecture04/l4_city_gdp.csv">l4_city_gdp.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 37 帧</td>
+          <td><b>受限范围与相关系数 Restricted range</b><br><span class="note">引力模型 220 对国家对：全样本 Pearson −0.589 / Spearman −0.606，只留最近 25% 的伙伴后降到 −0.200 / −0.213。</span></td>
+          <td><a href="code/lecture04/l4_03_correlation_crosstab.py">l4_03_correlation_crosstab.py</a></td>
+          <td><a href="data/lecture04/l4_trade_pairs.csv">l4_trade_pairs.csv</a>、<a href="data/lecture04/l4_correlation_pearson.csv">l4_correlation_pearson.csv</a>、<a href="data/lecture04/l4_correlation_spearman.csv">l4_correlation_spearman.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 38 帧</td>
+          <td><b>多变量三视图 Multivariate views</b><br><span class="note">60 家企业 × 8 年面板：相关矩阵热力图、按行业着色的散点、行业营收小多图、各行业 ROA 条件分布。</span></td>
+          <td><a href="code/lecture04/l4_04_multivariate.py">l4_04_multivariate.py</a></td>
+          <td><a href="data/lecture04/l4_firm_panel.csv">l4_firm_panel.csv</a>、<a href="data/lecture04/l4_conditional_roa.csv">l4_conditional_roa.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 52 帧</td>
+          <td><b>七类图型总览 Chart zoo</b><br><span class="note">柱状图、分布图、趋势图、散点图、相关矩阵、条形图、网络图，外加一格&quot;按问题选图&quot;的口诀。</span></td>
+          <td><a href="code/lecture04/l4_05_chart_zoo.py">l4_05_chart_zoo.py</a></td>
+          <td><a href="data/lecture04/l4_city_gdp.csv">l4_city_gdp.csv</a>、<a href="data/lecture04/l4_category_counts.csv">l4_category_counts.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 64 帧</td>
+          <td><b>交互图与静态图 Interactive vs static</b><br><span class="note">132 个月 × 4 类能源：静态图用于定稿汇报，交互 HTML（折线/散点/桑基）用于探索与课堂演示。</span></td>
+          <td><a href="code/lecture04/l4_06_plotly_interactive.py">l4_06_plotly_interactive.py</a></td>
+          <td><a href="data/lecture04/l4_energy.csv">l4_energy.csv</a>　<a href="figures/lecture04/interactive/energy_trend.html" target="_blank" rel="noopener">能耗趋势（交互） ↗</a>　<a href="figures/lecture04/interactive/income_spend.html" target="_blank" rel="noopener">收入散点（交互） ↗</a>　<a href="figures/lecture04/interactive/energy_sankey.html" target="_blank" rel="noopener">桑基图（交互） ↗</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 66 帧</td>
+          <td><b>Python 仪表板 Dashboard</b><br><span class="note">KPI 卡（样本量、满意度、复购率、人均 GDP 中位数）+ 2×2 面板；plotly 子图导出单文件 HTML，替代 BI 工具。</span></td>
+          <td><a href="code/lecture04/l4_07_dashboard.py">l4_07_dashboard.py</a></td>
+          <td><a href="data/lecture04/l4_dashboard_kpi.csv">l4_dashboard_kpi.csv</a>　<a href="figures/lecture04/interactive/dashboard.html" target="_blank" rel="noopener">仪表板（交互） ↗</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 70 帧</td>
+          <td><b>choropleth 与符号地图 Geo maps</b><br><span class="note">31 个省级单位与 24 个经济体：GeoJSON 分级统计图、总量气泡图、世界 choropleth 与贸易流向图。</span></td>
+          <td><a href="code/lecture04/l4_08_geo_maps.py">l4_08_geo_maps.py</a></td>
+          <td><a href="data/lecture04/l4_province_gdp.csv">l4_province_gdp.csv</a>、<a href="data/lecture04/l4_country_indicators.csv">l4_country_indicators.csv</a>、<a href="data/lecture04/china_provinces.geojson">china_provinces.geojson</a>　<a href="figures/lecture04/interactive/map_world_choropleth.html" target="_blank" rel="noopener">世界 choropleth（交互） ↗</a>　<a href="figures/lecture04/interactive/map_trade_flows.html" target="_blank" rel="noopener">贸易流向图（交互） ↗</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 72 帧</td>
+          <td><b>空间自相关 Moran 散点</b><br><span class="note">4 近邻权重矩阵：Moran's I = 0.659，HH 16 / LL 13 / LH 2——人均 GDP 存在明显的正向空间聚集。</span></td>
+          <td><a href="code/lecture04/l4_08_geo_maps.py">l4_08_geo_maps.py</a></td>
+          <td><a href="data/lecture04/l4_moran.csv">l4_moran.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 79 帧</td>
+          <td><b>六种误导手法与修正</b><br><span class="note">截断纵轴、气泡按半径、双轴伪相关、选择性区间、饼图讲相近占比、丢掉不确定性：上排误导、下排修正。</span></td>
+          <td><a href="code/lecture04/l4_09_misleading.py">l4_09_misleading.py</a></td>
+          <td><a href="data/lecture04/l4_ab_test.csv">l4_ab_test.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 83 帧</td>
+          <td><b>不确定性四视图 Uncertainty</b><br><span class="note">B=2000 次自助重采样：误差棒、差值分布与区间（[−0.0056, +0.0456] 跨 0）、时间序列置信带、扇形预测带。</span></td>
+          <td><a href="code/lecture04/l4_10_uncertainty.py">l4_10_uncertainty.py</a></td>
+          <td><a href="data/lecture04/l4_ab_test.csv">l4_ab_test.csv</a>、<a href="data/lecture04/l4_uncertainty_summary.csv">l4_uncertainty_summary.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 85 帧</td>
+          <td><b>色板与灰度可访问性 Palette accessibility</b><br><span class="note">三套色板的原色/灰度对照、感知亮度分布与 WCAG 对比度矩阵（≥4.5 达标），附 12 项可访问性清单。</span></td>
+          <td><a href="code/lecture04/l4_11_accessibility.py">l4_11_accessibility.py</a></td>
+          <td><a href="data/lecture04/l4_category_counts.csv">l4_category_counts.csv</a>、<a href="data/lecture04/l4_accessibility_report.csv">l4_accessibility_report.csv</a>、<a href="data/lecture04/l4_accessibility_checklist.csv">l4_accessibility_checklist.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 89 帧</td>
+          <td><b>三种降维投影对照 Projections</b><br><span class="note">同一份 12 维客户数据：PCA（前两成分 21.8% + 10.5%）、t-SNE、UMAP 三种投影，附碎石图与邻域保真度（t-SNE 0.89 / UMAP 0.85 / PCA 0.75）。</span></td>
+          <td><a href="code/lecture04/l4_13_highdim.py">l4_13_highdim.py</a></td>
+          <td><a href="data/lecture04/l4_highdim_customers.csv">l4_highdim_customers.csv</a>、<a href="data/lecture04/l4_highdim_projection_metrics.csv">l4_highdim_projection_metrics.csv</a>　<a href="figures/lecture04/interactive/embedding_3d.html" target="_blank" rel="noopener">三维嵌入（交互） ↗</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 93 帧</td>
+          <td><b>多变量剖面 Parallel &amp; clustered</b><br><span class="note">8 个标准化特征的平行坐标（三个群体均值剖面）、按层次聚类重排的相关热力图、以及只作示意的雷达图。</span></td>
+          <td><a href="code/lecture04/l4_13_highdim.py">l4_13_highdim.py</a></td>
+          <td><a href="data/lecture04/l4_highdim_customers.csv">l4_highdim_customers.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 94 帧</td>
+          <td><b>模型解释性可视化 Interpretability</b><br><span class="note">随机森林预测流失：置换重要性（最近购买距今天数 0.195，10 次重复带误差棒）、PDP 平均边际效应与 60 条 ICE 个体曲线。</span></td>
+          <td><a href="code/lecture04/l4_13_highdim.py">l4_13_highdim.py</a></td>
+          <td><a href="data/lecture04/l4_highdim_importance.csv">l4_highdim_importance.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 98 帧</td>
+          <td><b>报告主图与图注 Report pipeline</b><br><span class="note">统计表 + 四联报告图 + 自足图注一次导出：纵轴截断、缺失处理、误差棒与样本量都写在图注里。</span></td>
+          <td><a href="code/lecture04/l4_12_report_pipeline.py">l4_12_report_pipeline.py</a></td>
+          <td><a href="data/lecture04/report/table1_descriptive.csv">report/table1_descriptive.csv</a>、<a href="data/lecture04/report/table2_channel.csv">report/table2_channel.csv</a>、<a href="data/lecture04/report/captions.md">report/captions.md</a></td>
+        </tr>
+      </tbody>
+    </table></div>
+
+    <h4>Lecture 4 示例图片 Figures</h4>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture04/fig_docs_coverage.png"><img src="figures/lecture04/fig_docs_coverage.png" alt="文档完成度与数据字典 Document coverage 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 13 帧 · 文档完成度与数据字典 Document coverage · 程序 <a href="code/lecture04/l4_01_docs_metadata.py">l4_01_docs_metadata.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture04/fig_ashare_heatmap.png"><img src="figures/lecture04/fig_ashare_heatmap.png" alt="今天的 A 股行业热力树图 A-share treemap 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 48 帧 · 今天的 A 股行业热力树图 A-share treemap · 程序 <a href="code/lecture04/ashare_generate_heatmap.py">ashare_generate_heatmap.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture04/fig_ashare_distribution.png"><img src="figures/lecture04/fig_ashare_distribution.png" alt="同一批数据的两种读法 Two readings 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 49 帧 · 同一批数据的两种读法 Two readings · 程序 <a href="code/lecture04/ashare_render_heatmap.py">ashare_render_heatmap.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture04/fig_central_tendency.png"><img src="figures/lecture04/fig_central_tendency.png" alt="中心趋势的稳健性 Robust centre 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 23 帧 · 中心趋势的稳健性 Robust centre · 程序 <a href="code/lecture04/l4_02_descriptive_stats.py">l4_02_descriptive_stats.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture04/fig_dispersion_shape.png"><img src="figures/lecture04/fig_dispersion_shape.png" alt="离散与分布形状 Dispersion &amp; shape 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 24 帧 · 离散与分布形状 Dispersion &amp; shape · 程序 <a href="code/lecture04/l4_02_descriptive_stats.py">l4_02_descriptive_stats.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture04/fig_univariate_zoo.png"><img src="figures/lecture04/fig_univariate_zoo.png" alt="同一变量五种画法 Five univariate charts 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 28 帧 · 同一变量五种画法 Five univariate charts · 程序 <a href="code/lecture04/l4_05_chart_zoo.py">l4_05_chart_zoo.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture04/fig_restricted_range.png"><img src="figures/lecture04/fig_restricted_range.png" alt="受限范围与相关系数 Restricted range 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 37 帧 · 受限范围与相关系数 Restricted range · 程序 <a href="code/lecture04/l4_03_correlation_crosstab.py">l4_03_correlation_crosstab.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture04/fig_multivariate.png"><img src="figures/lecture04/fig_multivariate.png" alt="多变量三视图 Multivariate views 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 38 帧 · 多变量三视图 Multivariate views · 程序 <a href="code/lecture04/l4_04_multivariate.py">l4_04_multivariate.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture04/fig_chart_zoo.png"><img src="figures/lecture04/fig_chart_zoo.png" alt="七类图型总览 Chart zoo 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 52 帧 · 七类图型总览 Chart zoo · 程序 <a href="code/lecture04/l4_05_chart_zoo.py">l4_05_chart_zoo.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture04/fig_interactive_vs_static.png"><img src="figures/lecture04/fig_interactive_vs_static.png" alt="交互图与静态图 Interactive vs static 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 64 帧 · 交互图与静态图 Interactive vs static · 程序 <a href="code/lecture04/l4_06_plotly_interactive.py">l4_06_plotly_interactive.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture04/fig_dashboard.png"><img src="figures/lecture04/fig_dashboard.png" alt="Python 仪表板 Dashboard 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 66 帧 · Python 仪表板 Dashboard · 程序 <a href="code/lecture04/l4_07_dashboard.py">l4_07_dashboard.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture04/fig_map_choropleth_vs_symbol.png"><img src="figures/lecture04/fig_map_choropleth_vs_symbol.png" alt="choropleth 与符号地图 Geo maps 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 70 帧 · choropleth 与符号地图 Geo maps · 程序 <a href="code/lecture04/l4_08_geo_maps.py">l4_08_geo_maps.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture04/fig_moran_scatter.png"><img src="figures/lecture04/fig_moran_scatter.png" alt="空间自相关 Moran 散点 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 72 帧 · 空间自相关 Moran 散点 · 程序 <a href="code/lecture04/l4_08_geo_maps.py">l4_08_geo_maps.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture04/fig_misleading_pairs.png"><img src="figures/lecture04/fig_misleading_pairs.png" alt="六种误导手法与修正 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 79 帧 · 六种误导手法与修正 · 程序 <a href="code/lecture04/l4_09_misleading.py">l4_09_misleading.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture04/fig_uncertainty.png"><img src="figures/lecture04/fig_uncertainty.png" alt="不确定性四视图 Uncertainty 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 83 帧 · 不确定性四视图 Uncertainty · 程序 <a href="code/lecture04/l4_10_uncertainty.py">l4_10_uncertainty.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture04/fig_palette_accessibility.png"><img src="figures/lecture04/fig_palette_accessibility.png" alt="色板与灰度可访问性 Palette accessibility 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 85 帧 · 色板与灰度可访问性 Palette accessibility · 程序 <a href="code/lecture04/l4_11_accessibility.py">l4_11_accessibility.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture04/fig_highdim_projections.png"><img src="figures/lecture04/fig_highdim_projections.png" alt="三种降维投影对照 Projections 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 89 帧 · 三种降维投影对照 Projections · 程序 <a href="code/lecture04/l4_13_highdim.py">l4_13_highdim.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture04/fig_parallel_cluster.png"><img src="figures/lecture04/fig_parallel_cluster.png" alt="多变量剖面 Parallel &amp; clustered 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 93 帧 · 多变量剖面 Parallel &amp; clustered · 程序 <a href="code/lecture04/l4_13_highdim.py">l4_13_highdim.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture04/fig_interpretability.png"><img src="figures/lecture04/fig_interpretability.png" alt="模型解释性可视化 Interpretability 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 94 帧 · 模型解释性可视化 Interpretability · 程序 <a href="code/lecture04/l4_13_highdim.py">l4_13_highdim.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture04/fig_report_panel.png"><img src="figures/lecture04/fig_report_panel.png" alt="报告主图与图注 Report pipeline 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 98 帧 · 报告主图与图注 Report pipeline · 程序 <a href="code/lecture04/l4_12_report_pipeline.py">l4_12_report_pipeline.py</a></figcaption>
+      </figure>
+
+    <h3 id="lecture05">Lecture 5 · 机器学习入门样本（12 个程序，逐行英文注释）</h3>
+    <p class="note">运行方式：<code>pip install -r code/lecture05/requirements.txt</code> → <code>cd code/lecture05 &amp;&amp; python run_all.py</code>；
+       样本写入 <code>data/lecture05/</code>，图片写入 <code>figures/lecture05/</code>；
+       新增的四张解释性图由 <code>tools_figs_l5.py</code> 生成（偏差-方差靶心、维度灾难、泛化差距、混淆矩阵），
+       五张课堂素材图（scikit-learn 估计器地图、欠拟合/过拟合、算法性能、品牌策略）放在同一目录，
+       模型卡与运行记录写入 <code>data/lecture05/artifacts/</code>。
+       随机种子固定 20260506，每次运行结果完全一致；示例使用 scikit-learn、XGBoost 与 LightGBM。</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>课件页</th><th>机器学习主题</th><th>程序（逐行英文注释）</th><th>样本数据 / 模型卡</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="week">第 45 帧</td>
+          <td><b>欠拟合与过拟合长什么样 Underfit vs overfit</b><br><span class="note">同一条真实关系的三种拟合：太简单（偏差大）、恰当、穿过每个点（方差大）。判据是「换一批数据还稳不稳」。</span></td>
+          <td><a href="code/lecture05/tools_figs_l5.py">tools_figs_l5.py</a></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td class="week">第 47 帧</td>
+          <td><b>商业案例：营销与品牌 Marketing case</b><br><span class="note">品牌与营销是机器学习最常见的商业落点；但框架是业务逻辑不是模型——判断仍然在人。</span></td>
+          <td><a href="code/lecture05/tools_figs_l5.py">tools_figs_l5.py</a></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td class="week">第 70 帧</td>
+          <td><b>算法性能的定性对照 Algorithm performance</b><br><span class="note">给的是相对位置：线性模型在强解释性场景最稳，树与集成在中等样本非线性时更强，深度模型要大样本。</span></td>
+          <td><a href="code/lecture05/tools_figs_l5.py">tools_figs_l5.py</a></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td class="week">第 25 帧</td>
+          <td><b>scikit-learn 估计器地图 Estimator map</b><br><span class="note">官方「该用哪个估计器」流程图：先问有无标签，再问分类还是回归，最后问样本量与线性程度。</span></td>
+          <td><a href="code/lecture05/tools_figs_l5.py">tools_figs_l5.py</a></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td class="week">第 62 帧</td>
+          <td><b>偏差-方差靶心图 Bias-variance target</b><br><span class="note">四张靶：偏（瞄不准）与散（手抖）是两个独立问题；欠拟合偏而集中，过拟合准而散。</span></td>
+          <td><a href="code/lecture05/tools_figs_l5.py">tools_figs_l5.py</a></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td class="week">第 64 帧</td>
+          <td><b>混淆矩阵与五个指标 Confusion metrics</b><br><span class="note">同一张矩阵：准确率 0.864，但召回率只有 0.591——「看起来不错」和「真的管用」是两件事。</span></td>
+          <td><a href="code/lecture05/tools_figs_l5.py">tools_figs_l5.py</a></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td class="week">第 66 帧</td>
+          <td><b>维度灾难 Curse of dimensionality</b><br><span class="note">d=20 时约 88% 的体积贴在边界薄层；维度越高最近邻与最远邻越分不开——KNN 在高维失效的原因。</span></td>
+          <td><a href="code/lecture05/tools_figs_l5.py">tools_figs_l5.py</a></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td class="week">第 67 帧</td>
+          <td><b>泛化差距 Generalisation gap</b><br><span class="note">训练误差降到接近 0，测试误差先降后升；两者之差就是泛化差距，随复杂度单调变大。</span></td>
+          <td><a href="code/lecture05/tools_figs_l5.py">tools_figs_l5.py</a></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td class="week">第 28 帧</td>
+          <td><b>端到端流水线与基线 Pipeline and baseline</b><br><span class="note">3,000 笔账户、正类 26.7%：多数类基线准确率 73.3% 但 ROC-AUC 只有 0.500；逻辑回归测试集 AUC 0.840、准确率 80.8%。</span></td>
+          <td><a href="code/lecture05/l5_01_pipeline_baseline.py">l5_01_pipeline_baseline.py</a></td>
+          <td><a href="data/lecture05/l5_credit_default.csv">l5_credit_default.csv</a>、<a href="data/lecture05/l5_baseline_scores.csv">l5_baseline_scores.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 30 帧</td>
+          <td><b>四种协议与数据泄漏 Leakage protocols</b><br><span class="note">同一模型：诚实流水线 0.824、先选特征再切分 0.825、目标泄漏 1.000、重复行 0.828；诚实留出集 0.865。</span></td>
+          <td><a href="code/lecture05/l5_02_cv_and_leakage.py">l5_02_cv_and_leakage.py</a></td>
+          <td><a href="data/lecture05/l5_cv_results.csv">l5_cv_results.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 33 帧</td>
+          <td><b>三种复杂度 Under/over-fitting</b><br><span class="note">房价样本 1,200 行：多项式次数 1（欠拟合）、2（最佳）、12（过拟合）；训练误差单调下降而测试误差先降后升。</span></td>
+          <td><a href="code/lecture05/l5_03_overfitting_curves.py">l5_03_overfitting_curves.py</a></td>
+          <td><a href="data/lecture05/l5_housing.csv">l5_housing.csv</a>、<a href="data/lecture05/l5_complexity_table.csv">l5_complexity_table.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 36 帧</td>
+          <td><b>学习曲线诊断 Learning curves</b><br><span class="note">三种模型的训练误差与交叉验证误差随样本量变化：高偏差两线都高且靠近，高方差留下大缺口。</span></td>
+          <td><a href="code/lecture05/l5_03_overfitting_curves.py">l5_03_overfitting_curves.py</a></td>
+          <td><a href="data/lecture05/l5_complexity_table.csv">l5_complexity_table.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 39 帧</td>
+          <td><b>正则化路径 Shrinkage vs sparsity</b><br><span class="note">164 个三次展开特征、900 行训练数据：Ridge 整体收缩、Lasso 逐个归零；惩罚后样本外误差更低。</span></td>
+          <td><a href="code/lecture05/l5_05_regularized_regression.py">l5_05_regularized_regression.py</a></td>
+          <td><a href="data/lecture05/l5_regression_scores.csv">l5_regression_scores.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 43 帧</td>
+          <td><b>指标、阈值与校准 Metrics and thresholds</b><br><span class="note">测试集 ROC-AUC 0.857、平均精度 0.704；漏判代价为误报 5 倍时最优阈值 0.26；随机森林 Brier 0.146 经等渗校准降到 0.143。</span></td>
+          <td><a href="code/lecture05/l5_04_metrics_thresholds.py">l5_04_metrics_thresholds.py</a></td>
+          <td><a href="data/lecture05/l5_threshold_table.csv">l5_threshold_table.csv</a>、<a href="data/lecture05/l5_credit_default.csv">l5_credit_default.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 50 帧</td>
+          <td><b>回归族对照 Regression family</b><br><span class="note">OLS / Ridge / Lasso / Elastic Net 的稀疏性、系数与残差分布对照：稀疏性的价值在于可解释与部署成本。</span></td>
+          <td><a href="code/lecture05/l5_05_regularized_regression.py">l5_05_regularized_regression.py</a></td>
+          <td><a href="data/lecture05/l5_regression_scores.csv">l5_regression_scores.csv</a>、<a href="data/lecture05/l5_coefficients.csv">l5_coefficients.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 54 帧</td>
+          <td><b>KNN 与 SVM 决策边界 Boundaries</b><br><span class="note">双月牙样本：k=1（0.839）、k=15（0.911）、k=99（0.861）；网格搜索选出 k=15，交叉验证 0.921、测试 0.911。</span></td>
+          <td><a href="code/lecture05/l5_06_knn_svm_tuning.py">l5_06_knn_svm_tuning.py</a></td>
+          <td><a href="data/lecture05/l5_two_moons.csv">l5_two_moons.csv</a>、<a href="data/lecture05/l5_tuning_results.csv">l5_tuning_results.csv</a>、<a href="data/lecture05/l5_svm_tuning.csv">l5_svm_tuning.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 57 帧</td>
+          <td><b>树与集成 Trees and ensembles</b><br><span class="note">单树 0.790 → 随机森林 0.822 / 梯度提升 0.831 / XGBoost 0.822（0.29 s）/ LightGBM 0.809（0.19 s）；重要性首位是还款状态。</span></td>
+          <td><a href="code/lecture05/l5_07_trees_ensembles.py">l5_07_trees_ensembles.py</a></td>
+          <td><a href="data/lecture05/l5_ensemble_scores.csv">l5_ensemble_scores.csv</a>、<a href="data/lecture05/l5_feature_importance.csv">l5_feature_importance.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 64 帧</td>
+          <td><b>PCA 与潜在因子 PCA and factors</b><br><span class="note">240 个月 × 8 个宏观序列（真实结构 3 个因子）：前三个成分解释 50.9% + 18.2% + 15.9%，五个累计 92.2%。</span></td>
+          <td><a href="code/lecture05/l5_08_pca_factors.py">l5_08_pca_factors.py</a></td>
+          <td><a href="data/lecture05/l5_macro_panel.csv">l5_macro_panel.csv</a>、<a href="data/lecture05/l5_pca_loadings.csv">l5_pca_loadings.csv</a>、<a href="data/lecture05/l5_pca_reconstruction.csv">l5_pca_reconstruction.csv</a>、<a href="data/lecture05/l5_pca_scores.csv">l5_pca_scores.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 71 帧</td>
+          <td><b>聚类三法对照 Clustering families</b><br><span class="note">830 个客户（含 30 个离群点）：k-means 与 Ward 恢复 4 组（ARI 1.00 / 0.99）；DBSCAN 单一 eps 只得 2 组 + 25 个噪声点。</span></td>
+          <td><a href="code/lecture05/l5_09_clustering.py">l5_09_clustering.py</a></td>
+          <td><a href="data/lecture05/l5_customers_behavior.csv">l5_customers_behavior.csv</a>、<a href="data/lecture05/l5_cluster_k_table.csv">l5_cluster_k_table.csv</a>、<a href="data/lecture05/l5_cluster_labels.csv">l5_cluster_labels.csv</a>、<a href="data/lecture05/l5_cluster_scores.csv">l5_cluster_scores.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 78 帧</td>
+          <td><b>两层网络训练 MLP training</b><br><span class="note">纯 NumPy 手写前向/反向 + mini-batch 梯度下降：测试准确率 0.929，与 scikit-learn 同宽度网络 0.933 几乎一致。</span></td>
+          <td><a href="code/lecture05/l5_10_mlp_numpy.py">l5_10_mlp_numpy.py</a></td>
+          <td><a href="data/lecture05/l5_mlp_history.csv">l5_mlp_history.csv</a>、<a href="data/lecture05/l5_two_moons.csv">l5_two_moons.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 84 帧</td>
+          <td><b>Q-learning 网格世界 Reinforcement learning</b><br><span class="note">6×6 网格、五个障碍、ε-贪心：最后 20 回合平均回报 5.20、10 步到达目标，贪心路径长度 11。</span></td>
+          <td><a href="code/lecture05/l5_11_rl_gridworld.py">l5_11_rl_gridworld.py</a></td>
+          <td><a href="data/lecture05/l5_rl_returns.csv">l5_rl_returns.csv</a></td>
+        </tr>
+        <tr>
+          <td class="week">第 89 帧</td>
+          <td><b>解释性可视化与模型卡 Interpretability</b><br><span class="note">置换重要性（还款状态 0.094 / 0.092 / 0.090）、PDP、ICE 与二维交互面；配套自动生成的模型卡与运行记录。</span></td>
+          <td><a href="code/lecture05/l5_12_interpretability_modelcard.py">l5_12_interpretability_modelcard.py</a></td>
+          <td><a href="data/lecture05/l5_model_importance.csv">l5_model_importance.csv</a>、<a href="data/lecture05/l5_credit_default.csv">l5_credit_default.csv</a>、<a href="data/lecture05/artifacts/model_card_l5_credit.md">artifacts/model_card_l5_credit.md</a>、<a href="data/lecture05/artifacts/l5_run_log_12.json">artifacts/l5_run_log_12.json</a></td>
+        </tr>
+      </tbody>
+    </table></div>
+
+    <h4>Lecture 5 示例图片 Figures</h4>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/img_underfit_overfit.png"><img src="figures/lecture05/img_underfit_overfit.png" alt="欠拟合与过拟合长什么样 Underfit vs overfit 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 45 帧 · 欠拟合与过拟合长什么样 Underfit vs overfit · 程序 <a href="code/lecture05/tools_figs_l5.py">tools_figs_l5.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/img_branding_strategy.png"><img src="figures/lecture05/img_branding_strategy.png" alt="商业案例：营销与品牌 Marketing case 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 47 帧 · 商业案例：营销与品牌 Marketing case · 程序 <a href="code/lecture05/tools_figs_l5.py">tools_figs_l5.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/img_algo_performance.png"><img src="figures/lecture05/img_algo_performance.png" alt="算法性能的定性对照 Algorithm performance 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 70 帧 · 算法性能的定性对照 Algorithm performance · 程序 <a href="code/lecture05/tools_figs_l5.py">tools_figs_l5.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/img_sklearn_map1.png"><img src="figures/lecture05/img_sklearn_map1.png" alt="scikit-learn 估计器地图 Estimator map 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 25 帧 · scikit-learn 估计器地图 Estimator map · 程序 <a href="code/lecture05/tools_figs_l5.py">tools_figs_l5.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/fig_bias_variance_target.png"><img src="figures/lecture05/fig_bias_variance_target.png" alt="偏差-方差靶心图 Bias-variance target 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 62 帧 · 偏差-方差靶心图 Bias-variance target · 程序 <a href="code/lecture05/tools_figs_l5.py">tools_figs_l5.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/fig_confusion_metrics.png"><img src="figures/lecture05/fig_confusion_metrics.png" alt="混淆矩阵与五个指标 Confusion metrics 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 64 帧 · 混淆矩阵与五个指标 Confusion metrics · 程序 <a href="code/lecture05/tools_figs_l5.py">tools_figs_l5.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/fig_curse_dimensionality.png"><img src="figures/lecture05/fig_curse_dimensionality.png" alt="维度灾难 Curse of dimensionality 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 66 帧 · 维度灾难 Curse of dimensionality · 程序 <a href="code/lecture05/tools_figs_l5.py">tools_figs_l5.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/fig_generalization_gap.png"><img src="figures/lecture05/fig_generalization_gap.png" alt="泛化差距 Generalisation gap 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 67 帧 · 泛化差距 Generalisation gap · 程序 <a href="code/lecture05/tools_figs_l5.py">tools_figs_l5.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/fig_ml_pipeline.png"><img src="figures/lecture05/fig_ml_pipeline.png" alt="端到端流水线与基线 Pipeline and baseline 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 28 帧 · 端到端流水线与基线 Pipeline and baseline · 程序 <a href="code/lecture05/l5_01_pipeline_baseline.py">l5_01_pipeline_baseline.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/fig_cv_leakage.png"><img src="figures/lecture05/fig_cv_leakage.png" alt="四种协议与数据泄漏 Leakage protocols 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 30 帧 · 四种协议与数据泄漏 Leakage protocols · 程序 <a href="code/lecture05/l5_02_cv_and_leakage.py">l5_02_cv_and_leakage.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/fig_complexity_fit.png"><img src="figures/lecture05/fig_complexity_fit.png" alt="三种复杂度 Under/over-fitting 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 33 帧 · 三种复杂度 Under/over-fitting · 程序 <a href="code/lecture05/l5_03_overfitting_curves.py">l5_03_overfitting_curves.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/fig_learning_curve.png"><img src="figures/lecture05/fig_learning_curve.png" alt="学习曲线诊断 Learning curves 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 36 帧 · 学习曲线诊断 Learning curves · 程序 <a href="code/lecture05/l5_03_overfitting_curves.py">l5_03_overfitting_curves.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/fig_regularization_paths.png"><img src="figures/lecture05/fig_regularization_paths.png" alt="正则化路径 Shrinkage vs sparsity 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 39 帧 · 正则化路径 Shrinkage vs sparsity · 程序 <a href="code/lecture05/l5_05_regularized_regression.py">l5_05_regularized_regression.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/fig_metrics_thresholds.png"><img src="figures/lecture05/fig_metrics_thresholds.png" alt="指标、阈值与校准 Metrics and thresholds 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 43 帧 · 指标、阈值与校准 Metrics and thresholds · 程序 <a href="code/lecture05/l5_04_metrics_thresholds.py">l5_04_metrics_thresholds.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/fig_regression_family.png"><img src="figures/lecture05/fig_regression_family.png" alt="回归族对照 Regression family 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 50 帧 · 回归族对照 Regression family · 程序 <a href="code/lecture05/l5_05_regularized_regression.py">l5_05_regularized_regression.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/fig_knn_svm.png"><img src="figures/lecture05/fig_knn_svm.png" alt="KNN 与 SVM 决策边界 Boundaries 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 54 帧 · KNN 与 SVM 决策边界 Boundaries · 程序 <a href="code/lecture05/l5_06_knn_svm_tuning.py">l5_06_knn_svm_tuning.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/fig_ensembles.png"><img src="figures/lecture05/fig_ensembles.png" alt="树与集成 Trees and ensembles 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 57 帧 · 树与集成 Trees and ensembles · 程序 <a href="code/lecture05/l5_07_trees_ensembles.py">l5_07_trees_ensembles.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/fig_pca_factors.png"><img src="figures/lecture05/fig_pca_factors.png" alt="PCA 与潜在因子 PCA and factors 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 64 帧 · PCA 与潜在因子 PCA and factors · 程序 <a href="code/lecture05/l5_08_pca_factors.py">l5_08_pca_factors.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/fig_clustering.png"><img src="figures/lecture05/fig_clustering.png" alt="聚类三法对照 Clustering families 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 71 帧 · 聚类三法对照 Clustering families · 程序 <a href="code/lecture05/l5_09_clustering.py">l5_09_clustering.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/fig_mlp_training.png"><img src="figures/lecture05/fig_mlp_training.png" alt="两层网络训练 MLP training 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 78 帧 · 两层网络训练 MLP training · 程序 <a href="code/lecture05/l5_10_mlp_numpy.py">l5_10_mlp_numpy.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/fig_rl_gridworld.png"><img src="figures/lecture05/fig_rl_gridworld.png" alt="Q-learning 网格世界 Reinforcement learning 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 84 帧 · Q-learning 网格世界 Reinforcement learning · 程序 <a href="code/lecture05/l5_11_rl_gridworld.py">l5_11_rl_gridworld.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture05/fig_interpretability.png"><img src="figures/lecture05/fig_interpretability.png" alt="解释性可视化与模型卡 Interpretability 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 89 帧 · 解释性可视化与模型卡 Interpretability · 程序 <a href="code/lecture05/l5_12_interpretability_modelcard.py">l5_12_interpretability_modelcard.py</a></figcaption>
+      </figure>
+
+
+    <h3 id="lecture06">Lecture 6 · 逻辑回归与线性分类器样本（12 个程序，逐行英文注释）</h3>
+    <p class="note">运行方式：<code>pip install -r code/lecture06/requirements.txt</code> →
+       <code>cd code/lecture06 &amp;&amp; python run_all.py</code>；
+       样本写入 <code>data/lecture06/</code>，图片写入 <code>figures/lecture06/</code>，
+       推断摘录与运行记录写入 <code>data/lecture06/artifacts/</code>。
+       本讲需要 <code>statsmodels</code>（推断视角）与 <code>torch</code>（自动求导对照）。</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>帧</th><th>主题</th><th>程序</th><th>数据</th></tr></thead>
+      <tbody>
+        <tr><td class="num">55</td><td>熵、交叉熵与 KL 的三条曲线</td><td><code>l6_15_entropy.py</code></td><td><code>l6_entropy_table.csv</code> <code>l6_cross_entropy_checks.csv</code></td></tr>
+        <tr><td class="num">89</td><td>弹性矩阵、IIA 与并购模拟</td><td><code>l6_14_discrete_choice.py</code></td><td><code>l6_market_shares.csv</code> <code>l6_elasticity_matrix.csv</code> <code>l6_merger_simulation.csv</code> <code>l6_logit_estimates.csv</code></td></tr>
+        <tr><td class="num">8</td><td>室内还是室外：两张图看懂特征 Two classes</td><td><code>l6_13_ridge_business.py</code></td><td>—</td></tr>
+        <tr><td class="num">23</td><td>前列腺癌数据 The prostate data</td><td><code>l6_01_linreg_normal_equation.py</code></td><td><code>l6_prostate.csv</code></td></tr>
+        <tr><td class="num">101</td><td>商业案例：13 个渠道只有 4 个真有效</td><td><code>l6_13_ridge_business.py</code></td><td><code>l6_store_sales.csv</code> <code>l6_regularisation_scores.csv</code> <code>l6_regularisation_paths.csv</code></td></tr>
+        <tr><td class="num">103</td><td>正则化的两张示意图 Two pictures</td><td><code>l6_13_ridge_business.py</code></td><td>—</td></tr>
+        <tr><td class="num">27</td><td>正规方程的几何：投影 Projection</td><td><code>l6_01_linreg_normal_equation.py</code></td><td><code>l6_prostate.csv</code> <code>l6_coef_compare.csv</code></td></tr>
+        <tr><td class="num">29</td><td>前列腺数据：拟合与残差 Fit and residuals</td><td><code>l6_01_linreg_normal_equation.py</code></td><td><code>l6_prostate.csv</code> <code>l6_coef_compare.csv</code></td></tr>
+        <tr><td class="num">33</td><td>数值稳定性：正态方程 vs QR</td><td><code>l6_02_numerical_stability.py</code></td><td><code>l6_stability.csv</code> <code>l6_illconditioned.csv</code></td></tr>
+        <tr><td class="num">44</td><td>伯努利似然与逻辑损失</td><td><code>l6_03_mle_gaussian.py</code></td><td><code>l6_spam.csv</code></td></tr>
+        <tr><td class="num">46</td><td>一维负对数似然曲面 NLL surface</td><td><code>l6_03_mle_gaussian.py</code></td><td><code>l6_nll_surface.csv</code></td></tr>
+        <tr><td class="num">55</td><td>离群点如何破坏回归分类器 Outliers</td><td><code>l6_05_linreg_vs_sigmoid.py</code></td><td><code>l6_two_class.csv</code></td></tr>
+        <tr><td class="num">56</td><td>step、线性与 sigmoid 三条曲线</td><td><code>l6_05_linreg_vs_sigmoid.py</code></td><td><code>l6_two_class.csv</code></td></tr>
+        <tr><td class="num">58</td><td>sigmoid 的形状、导数与对称性</td><td><code>l6_05_linreg_vs_sigmoid.py</code></td><td>—</td></tr>
+        <tr><td class="num">64</td><td>收敛曲线与学习率敏感性</td><td><code>l6_05_linreg_vs_sigmoid.py</code></td><td><code>l6_two_class.csv</code> <code>l6_gd_history.csv</code></td></tr>
+        <tr><td class="num">69</td><td>softmax 决策区域与概率面</td><td><code>l6_07_softmax_regression.py</code></td><td><code>l6_three_class.csv</code> <code>l6_softmax_history.csv</code></td></tr>
+        <tr><td class="num">71</td><td>类别不平衡与重加权 Imbalance</td><td><code>l6_09_metrics_roc.py</code></td><td><code>l6_imbalanced.csv</code> <code>l6_threshold_metrics.csv</code></td></tr>
+        <tr><td class="num">73</td><td>概率校准与 ROC/PR</td><td><code>l6_09_metrics_roc.py</code></td><td><code>l6_metrics_summary.csv</code></td></tr>
+        <tr><td class="num">80</td><td>正则化路径与交叉验证选 λ</td><td><code>l6_08_regularization_cv.py</code></td><td><code>l6_regularization_scores.csv</code></td></tr>
+        <tr><td class="num">85</td><td>近似—过拟合与偏差-方差分解</td><td><code>l6_11_overfit_curves.py</code></td><td><code>l6_poly_sample.csv</code> <code>l6_overfit_curve.csv</code> <code>l6_bias_variance.csv</code></td></tr>
+      </tbody>
+    </table></div>
+
+    <h4>Lecture 6 示例图片 Figures</h4>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture06/fig_entropy.png"><img src="figures/lecture06/fig_entropy.png" alt="熵、交叉熵与 KL 的三条曲线 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 55 帧 · 熵、交叉熵与 KL 的三条曲线 · 程序 <a href="code/lecture06/l6_15_entropy.py">l6_15_entropy.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture06/fig_discrete_choice.png"><img src="figures/lecture06/fig_discrete_choice.png" alt="弹性矩阵、IIA 与并购模拟 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 89 帧 · 弹性矩阵、IIA 与并购模拟 · 程序 <a href="code/lecture06/l6_14_discrete_choice.py">l6_14_discrete_choice.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture06/img_indoor.png"><img src="figures/lecture06/img_indoor.png" alt="室内还是室外：两张图看懂特征 Two classes 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 8 帧 · 室内还是室外：两张图看懂特征 Two classes · 程序 <a href="code/lecture06/l6_13_ridge_business.py">l6_13_ridge_business.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture06/img_prostate.jpg"><img src="figures/lecture06/img_prostate.jpg" alt="前列腺癌数据 The prostate data 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 23 帧 · 前列腺癌数据 The prostate data · 程序 <a href="code/lecture06/l6_01_linreg_normal_equation.py">l6_01_linreg_normal_equation.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture06/fig_ridge_business.png"><img src="figures/lecture06/fig_ridge_business.png" alt="商业案例：13 个渠道只有 4 个真有效 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 101 帧 · 商业案例：13 个渠道只有 4 个真有效 · 程序 <a href="code/lecture06/l6_13_ridge_business.py">l6_13_ridge_business.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture06/img_regularization.jpg"><img src="figures/lecture06/img_regularization.jpg" alt="正则化的两张示意图 Two pictures 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 103 帧 · 正则化的两张示意图 Two pictures · 程序 <a href="code/lecture06/l6_13_ridge_business.py">l6_13_ridge_business.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture06/fig_projection.png"><img src="figures/lecture06/fig_projection.png" alt="正规方程的几何：投影 Projection 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 27 帧 · 正规方程的几何：投影 Projection · 程序 <a href="code/lecture06/l6_01_linreg_normal_equation.py">l6_01_linreg_normal_equation.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture06/fig_prostate_fit.png"><img src="figures/lecture06/fig_prostate_fit.png" alt="前列腺数据：拟合与残差 Fit and residuals 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 29 帧 · 前列腺数据：拟合与残差 Fit and residuals · 程序 <a href="code/lecture06/l6_01_linreg_normal_equation.py">l6_01_linreg_normal_equation.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture06/fig_condition_number.png"><img src="figures/lecture06/fig_condition_number.png" alt="数值稳定性：正态方程 vs QR 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 33 帧 · 数值稳定性：正态方程 vs QR · 程序 <a href="code/lecture06/l6_02_numerical_stability.py">l6_02_numerical_stability.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture06/fig_bernoulli_nll.png"><img src="figures/lecture06/fig_bernoulli_nll.png" alt="伯努利似然与逻辑损失 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 44 帧 · 伯努利似然与逻辑损失 · 程序 <a href="code/lecture06/l6_03_mle_gaussian.py">l6_03_mle_gaussian.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture06/fig_nll_surface.png"><img src="figures/lecture06/fig_nll_surface.png" alt="一维负对数似然曲面 NLL surface 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 46 帧 · 一维负对数似然曲面 NLL surface · 程序 <a href="code/lecture06/l6_03_mle_gaussian.py">l6_03_mle_gaussian.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture06/fig_outlier_effect.png"><img src="figures/lecture06/fig_outlier_effect.png" alt="离群点如何破坏回归分类器 Outliers 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 55 帧 · 离群点如何破坏回归分类器 Outliers · 程序 <a href="code/lecture06/l6_05_linreg_vs_sigmoid.py">l6_05_linreg_vs_sigmoid.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture06/fig_three_curves.png"><img src="figures/lecture06/fig_three_curves.png" alt="step、线性与 sigmoid 三条曲线 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 56 帧 · step、线性与 sigmoid 三条曲线 · 程序 <a href="code/lecture06/l6_05_linreg_vs_sigmoid.py">l6_05_linreg_vs_sigmoid.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture06/fig_sigmoid_props.png"><img src="figures/lecture06/fig_sigmoid_props.png" alt="sigmoid 的形状、导数与对称性 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 58 帧 · sigmoid 的形状、导数与对称性 · 程序 <a href="code/lecture06/l6_05_linreg_vs_sigmoid.py">l6_05_linreg_vs_sigmoid.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture06/fig_gd_convergence.png"><img src="figures/lecture06/fig_gd_convergence.png" alt="收敛曲线与学习率敏感性 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 64 帧 · 收敛曲线与学习率敏感性 · 程序 <a href="code/lecture06/l6_05_linreg_vs_sigmoid.py">l6_05_linreg_vs_sigmoid.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture06/fig_softmax_regions.png"><img src="figures/lecture06/fig_softmax_regions.png" alt="softmax 决策区域与概率面 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 69 帧 · softmax 决策区域与概率面 · 程序 <a href="code/lecture06/l6_07_softmax_regression.py">l6_07_softmax_regression.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture06/fig_class_imbalance.png"><img src="figures/lecture06/fig_class_imbalance.png" alt="类别不平衡与重加权 Imbalance 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 71 帧 · 类别不平衡与重加权 Imbalance · 程序 <a href="code/lecture06/l6_09_metrics_roc.py">l6_09_metrics_roc.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture06/fig_calibration.png"><img src="figures/lecture06/fig_calibration.png" alt="概率校准与 ROC/PR 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 73 帧 · 概率校准与 ROC/PR · 程序 <a href="code/lecture06/l6_09_metrics_roc.py">l6_09_metrics_roc.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture06/fig_regularization_paths.png"><img src="figures/lecture06/fig_regularization_paths.png" alt="正则化路径与交叉验证选 λ 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 80 帧 · 正则化路径与交叉验证选 λ · 程序 <a href="code/lecture06/l6_08_regularization_cv.py">l6_08_regularization_cv.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture06/fig_approx_overfit.png"><img src="figures/lecture06/fig_approx_overfit.png" alt="近似—过拟合与偏差-方差分解 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 85 帧 · 近似—过拟合与偏差-方差分解 · 程序 <a href="code/lecture06/l6_11_overfit_curves.py">l6_11_overfit_curves.py</a></figcaption>
+      </figure>
+
+
+    <h3 id="lecture07">Lecture 7 · 监督学习算法族样本（12 个程序，逐行英文注释）</h3>
+    <p class="note">运行方式：<code>pip install -r code/lecture07/requirements.txt</code> →
+       <code>cd code/lecture07 &amp;&amp; python run_all.py</code>；
+       样本写入 <code>data/lecture07/</code>，图片写入 <code>figures/lecture07/</code>，
+       SHAP 审计与运行记录写入 <code>data/lecture07/artifacts/</code>。
+       本讲需要 <code>xgboost</code>、<code>lightgbm</code>、<code>catboost</code>、<code>optuna</code>、<code>shap</code>。</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>帧</th><th>主题</th><th>程序</th><th>数据</th></tr></thead>
+      <tbody>
+        <tr><td class="num">27</td><td>软间隔与惩罚参数 C Soft margin</td><td><code>l7_01_svm_margin.py</code></td><td><code>l7_two_class.csv</code> <code>l7_svm_margin.csv</code></td></tr>
+        <tr><td class="num">33</td><td>四种核的决策边界 Four kernels</td><td><code>l7_02_svm_kernels.py</code></td><td><code>l7_svm_kernels.csv</code></td></tr>
+        <tr><td class="num">37</td><td>支持向量与间隔带 Support vectors</td><td><code>l7_01_svm_margin.py</code></td><td><code>l7_svm_margin.csv</code></td></tr>
+        <tr><td class="num">43</td><td>1-NN 与 5-NN 分类地图</td><td><code>l7_03_knn_k_curve.py</code></td><td><code>l7_knn_sample.csv</code></td></tr>
+        <tr><td class="num">49</td><td>k 与准确率：一条曲线讲完</td><td><code>l7_03_knn_k_curve.py</code></td><td><code>l7_knn_k_curve.csv</code></td></tr>
+        <tr><td class="num">51</td><td>维度灾难：距离集中</td><td><code>l7_04_curse_dimensionality.py</code></td><td><code>l7_dim_curse.csv</code></td></tr>
+        <tr><td class="num">63</td><td>贫困瞄准：回归树怎么切</td><td><code>l7_05_tree_poverty.py</code></td><td><code>l7_poverty.csv</code> <code>l7_tree_depth.csv</code> <code>l7_tree_pruning.csv</code></td></tr>
+        <tr><td class="num">65</td><td>OLS 与树：拟合与泛化</td><td><code>l7_05_tree_poverty.py</code></td><td><code>l7_tree_depth.csv</code></td></tr>
+        <tr><td class="num">71</td><td>OLS / 单树 / 随机森林 三对照</td><td><code>l7_06_random_forest_oob.py</code></td><td><code>l7_ensemble_scores.csv</code></td></tr>
+        <tr><td class="num">77</td><td>树的数量与 OOB 误差</td><td><code>l7_06_random_forest_oob.py</code></td><td><code>l7_rf_curve.csv</code> <code>l7_ensemble_scores.csv</code></td></tr>
+        <tr><td class="num">85</td><td>学习率 × 树数：二维调参面</td><td><code>l7_07_gbdt_compare.py</code></td><td><code>l7_gbdt_compare.csv</code> <code>l7_gbdt_curve.csv</code></td></tr>
+        <tr><td class="num">88</td><td>Optuna 搜索轨迹与参数重要性</td><td><code>l7_08_optuna_search.py</code></td><td><code>l7_optuna_trials.csv</code></td></tr>
+        <tr><td class="num">92</td><td>类别不平衡与代价敏感阈值</td><td><code>l7_10_imbalance_cost.py</code></td><td><code>l7_imbalanced.csv</code> <code>l7_cost_thresholds.csv</code></td></tr>
+        <tr><td class="num">94</td><td>SHAP 摘要与依赖图</td><td><code>l7_09_shap_audit.py</code></td><td><code>l7_shap_audit.csv</code> <code>l7_shap_single.csv</code></td></tr>
+      </tbody>
+    </table></div>
+
+    <h4>Lecture 7 示例图片 Figures</h4>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture07/fig_svm_margin.png"><img src="figures/lecture07/fig_svm_margin.png" alt="软间隔与惩罚参数 C Soft margin 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 27 帧 · 软间隔与惩罚参数 C Soft margin · 程序 <a href="code/lecture07/l7_01_svm_margin.py">l7_01_svm_margin.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture07/fig_svm_kernels.png"><img src="figures/lecture07/fig_svm_kernels.png" alt="四种核的决策边界 Four kernels 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 33 帧 · 四种核的决策边界 Four kernels · 程序 <a href="code/lecture07/l7_02_svm_kernels.py">l7_02_svm_kernels.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture07/fig_svm_support.png"><img src="figures/lecture07/fig_svm_support.png" alt="支持向量与间隔带 Support vectors 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 37 帧 · 支持向量与间隔带 Support vectors · 程序 <a href="code/lecture07/l7_01_svm_margin.py">l7_01_svm_margin.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture07/fig_knn_maps.png"><img src="figures/lecture07/fig_knn_maps.png" alt="1-NN 与 5-NN 分类地图 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 43 帧 · 1-NN 与 5-NN 分类地图 · 程序 <a href="code/lecture07/l7_03_knn_k_curve.py">l7_03_knn_k_curve.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture07/fig_knn_k_curve.png"><img src="figures/lecture07/fig_knn_k_curve.png" alt="k 与准确率：一条曲线讲完 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 49 帧 · k 与准确率：一条曲线讲完 · 程序 <a href="code/lecture07/l7_03_knn_k_curve.py">l7_03_knn_k_curve.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture07/fig_dim_curse.png"><img src="figures/lecture07/fig_dim_curse.png" alt="维度灾难：距离集中 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 51 帧 · 维度灾难：距离集中 · 程序 <a href="code/lecture07/l7_04_curse_dimensionality.py">l7_04_curse_dimensionality.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture07/fig_tree_poverty.png"><img src="figures/lecture07/fig_tree_poverty.png" alt="贫困瞄准：回归树怎么切 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 63 帧 · 贫困瞄准：回归树怎么切 · 程序 <a href="code/lecture07/l7_05_tree_poverty.py">l7_05_tree_poverty.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture07/fig_ols_vs_tree.png"><img src="figures/lecture07/fig_ols_vs_tree.png" alt="OLS 与树：拟合与泛化 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 65 帧 · OLS 与树：拟合与泛化 · 程序 <a href="code/lecture07/l7_05_tree_poverty.py">l7_05_tree_poverty.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture07/fig_ols_tree_forest.png"><img src="figures/lecture07/fig_ols_tree_forest.png" alt="OLS / 单树 / 随机森林 三对照 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 71 帧 · OLS / 单树 / 随机森林 三对照 · 程序 <a href="code/lecture07/l7_06_random_forest_oob.py">l7_06_random_forest_oob.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture07/fig_rf_oob.png"><img src="figures/lecture07/fig_rf_oob.png" alt="树的数量与 OOB 误差 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 77 帧 · 树的数量与 OOB 误差 · 程序 <a href="code/lecture07/l7_06_random_forest_oob.py">l7_06_random_forest_oob.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture07/fig_gbdt_tuning.png"><img src="figures/lecture07/fig_gbdt_tuning.png" alt="学习率 × 树数：二维调参面 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 85 帧 · 学习率 × 树数：二维调参面 · 程序 <a href="code/lecture07/l7_07_gbdt_compare.py">l7_07_gbdt_compare.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture07/fig_optuna.png"><img src="figures/lecture07/fig_optuna.png" alt="Optuna 搜索轨迹与参数重要性 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 88 帧 · Optuna 搜索轨迹与参数重要性 · 程序 <a href="code/lecture07/l7_08_optuna_search.py">l7_08_optuna_search.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture07/fig_imbalance_cost.png"><img src="figures/lecture07/fig_imbalance_cost.png" alt="类别不平衡与代价敏感阈值 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 92 帧 · 类别不平衡与代价敏感阈值 · 程序 <a href="code/lecture07/l7_10_imbalance_cost.py">l7_10_imbalance_cost.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture07/fig_shap.png"><img src="figures/lecture07/fig_shap.png" alt="SHAP 摘要与依赖图 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 94 帧 · SHAP 摘要与依赖图 · 程序 <a href="code/lecture07/l7_09_shap_audit.py">l7_09_shap_audit.py</a></figcaption>
+      </figure>
+
+
+    <h3 id="lecture08">Lecture 8 · 无监督学习样本（14 个程序，逐行英文注释）</h3>
+    <p class="note">运行方式：<code>pip install -r code/lecture08/requirements.txt</code> →
+       <code>cd code/lecture08 &amp;&amp; python run_all.py</code>；
+       样本写入 <code>data/lecture08/</code>，图片写入 <code>figures/lecture08/</code>，
+       FAISS 基准与词表写入 <code>data/lecture08/artifacts/</code>。
+       本讲需要 <code>umap-learn</code> 与 <code>faiss-cpu</code>。</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>帧</th><th>主题</th><th>程序</th><th>数据</th></tr></thead>
+      <tbody>
+        <tr><td class="num">27</td><td>二维 PCA：手机的两个主成分</td><td><code>l8_01_pca_basics.py</code></td><td><code>l8_smartphone.csv</code> <code>l8_pca_variance.csv</code></td></tr>
+        <tr><td class="num">30</td><td>标准化前后：主成分方向完全不同</td><td><code>l8_01_pca_basics.py</code></td><td><code>l8_pca_variance.csv</code></td></tr>
+        <tr><td class="num">33</td><td>碎石图与累计方差</td><td><code>l8_01_pca_basics.py</code></td><td><code>l8_pca_variance.csv</code></td></tr>
+        <tr><td class="num">37</td><td>图像压缩：k 从 2 到 32</td><td><code>l8_02_pca_images.py</code></td><td><code>l8_pca_image_errors.csv</code></td></tr>
+        <tr><td class="num">41</td><td>因子载荷：手机参数背后的两个因子</td><td><code>l8_03_factor_fama.py</code></td><td><code>l8_factor_loadings.csv</code></td></tr>
+        <tr><td class="num">49</td><td>三因子回归：暴露、拟合与残差</td><td><code>l8_03_factor_fama.py</code></td><td><code>l8_ff3.csv</code> <code>l8_ff3_regression.csv</code></td></tr>
+        <tr><td class="num">55</td><td>感知图：12 个品牌的定位</td><td><code>l8_04_perceptual_map.py</code></td><td><code>l8_brands.csv</code> <code>l8_perceptual_coords.csv</code></td></tr>
+        <tr><td class="num">59</td><td>k-means 的 Voronoi 单元与失效形状</td><td><code>l8_05_kmeans.py</code></td><td><code>l8_blobs.csv</code> <code>l8_kmeans_sweep.csv</code></td></tr>
+        <tr><td class="num">65</td><td>四种 linkage 的树状图</td><td><code>l8_06_hierarchical.py</code></td><td><code>l8_chain.csv</code> <code>l8_linkage_compare.csv</code></td></tr>
+        <tr><td class="num">67</td><td>k 的选择：肘部与轮廓给出不同答案</td><td><code>l8_05_kmeans.py</code></td><td><code>l8_kmeans_sweep.csv</code> <code>l8_kmeans_failures.csv</code></td></tr>
+        <tr><td class="num">72</td><td>GMM 的软分配与 EM 轨迹</td><td><code>l8_08_gmm_em.py</code></td><td><code>l8_gmm.csv</code> <code>l8_em_trace.csv</code></td></tr>
+        <tr><td class="num">73</td><td>DBSCAN 的密度结构、噪声与 k-means 的失败</td><td><code>l8_07_dbscan.py</code></td><td><code>l8_density.csv</code> <code>l8_dbscan_grid.csv</code></td></tr>
+        <tr><td class="num">80</td><td>四种算法、两种指标</td><td><code>l8_09_metrics.py</code></td><td><code>l8_cluster_metrics.csv</code> <code>l8_metric_trap.csv</code></td></tr>
+        <tr><td class="num">85</td><td>异常分数与最强规则</td><td><code>l8_10_anomaly_rules.py</code></td><td><code>l8_anomaly.csv</code> <code>l8_rules.csv</code></td></tr>
+        <tr><td class="num">90</td><td>嵌入空间：PCA / t-SNE / UMAP</td><td><code>l8_11_embeddings.py</code></td><td><code>l8_highdim.csv</code> <code>l8_embedding_compare.csv</code></td></tr>
+        <tr><td class="num">94</td><td>NMF 与 LDA：主题词与纯度</td><td><code>l8_13_topics.py</code></td><td><code>l8_topics.csv</code> <code>l8_doc_topics.csv</code></td></tr>
+      </tbody>
+    </table></div>
+
+    <h4>Lecture 8 示例图片 Figures</h4>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture08/fig_pca_2d.png"><img src="figures/lecture08/fig_pca_2d.png" alt="二维 PCA：手机的两个主成分 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 27 帧 · 二维 PCA：手机的两个主成分 · 程序 <a href="code/lecture08/l8_01_pca_basics.py">l8_01_pca_basics.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture08/fig_pca_scaling.png"><img src="figures/lecture08/fig_pca_scaling.png" alt="标准化前后：主成分方向完全不同 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 30 帧 · 标准化前后：主成分方向完全不同 · 程序 <a href="code/lecture08/l8_01_pca_basics.py">l8_01_pca_basics.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture08/fig_pca_scree.png"><img src="figures/lecture08/fig_pca_scree.png" alt="碎石图与累计方差 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 33 帧 · 碎石图与累计方差 · 程序 <a href="code/lecture08/l8_01_pca_basics.py">l8_01_pca_basics.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture08/fig_pca_image.png"><img src="figures/lecture08/fig_pca_image.png" alt="图像压缩：k 从 2 到 32 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 37 帧 · 图像压缩：k 从 2 到 32 · 程序 <a href="code/lecture08/l8_02_pca_images.py">l8_02_pca_images.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture08/fig_factor_loadings.png"><img src="figures/lecture08/fig_factor_loadings.png" alt="因子载荷：手机参数背后的两个因子 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 41 帧 · 因子载荷：手机参数背后的两个因子 · 程序 <a href="code/lecture08/l8_03_factor_fama.py">l8_03_factor_fama.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture08/fig_ff3.png"><img src="figures/lecture08/fig_ff3.png" alt="三因子回归：暴露、拟合与残差 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 49 帧 · 三因子回归：暴露、拟合与残差 · 程序 <a href="code/lecture08/l8_03_factor_fama.py">l8_03_factor_fama.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture08/fig_perceptual_map.png"><img src="figures/lecture08/fig_perceptual_map.png" alt="感知图：12 个品牌的定位 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 55 帧 · 感知图：12 个品牌的定位 · 程序 <a href="code/lecture08/l8_04_perceptual_map.py">l8_04_perceptual_map.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture08/fig_kmeans.png"><img src="figures/lecture08/fig_kmeans.png" alt="k-means 的 Voronoi 单元与失效形状 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 59 帧 · k-means 的 Voronoi 单元与失效形状 · 程序 <a href="code/lecture08/l8_05_kmeans.py">l8_05_kmeans.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture08/fig_dendrogram.png"><img src="figures/lecture08/fig_dendrogram.png" alt="四种 linkage 的树状图 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 65 帧 · 四种 linkage 的树状图 · 程序 <a href="code/lecture08/l8_06_hierarchical.py">l8_06_hierarchical.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture08/fig_k_choice.png"><img src="figures/lecture08/fig_k_choice.png" alt="k 的选择：肘部与轮廓给出不同答案 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 67 帧 · k 的选择：肘部与轮廓给出不同答案 · 程序 <a href="code/lecture08/l8_05_kmeans.py">l8_05_kmeans.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture08/fig_gmm.png"><img src="figures/lecture08/fig_gmm.png" alt="GMM 的软分配与 EM 轨迹 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 72 帧 · GMM 的软分配与 EM 轨迹 · 程序 <a href="code/lecture08/l8_08_gmm_em.py">l8_08_gmm_em.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture08/fig_dbscan.png"><img src="figures/lecture08/fig_dbscan.png" alt="DBSCAN 的密度结构、噪声与 k-means 的失败 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 73 帧 · DBSCAN 的密度结构、噪声与 k-means 的失败 · 程序 <a href="code/lecture08/l8_07_dbscan.py">l8_07_dbscan.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture08/fig_cluster_metrics.png"><img src="figures/lecture08/fig_cluster_metrics.png" alt="四种算法、两种指标 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 80 帧 · 四种算法、两种指标 · 程序 <a href="code/lecture08/l8_09_metrics.py">l8_09_metrics.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture08/fig_anomaly.png"><img src="figures/lecture08/fig_anomaly.png" alt="异常分数与最强规则 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 85 帧 · 异常分数与最强规则 · 程序 <a href="code/lecture08/l8_10_anomaly_rules.py">l8_10_anomaly_rules.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture08/fig_embedding.png"><img src="figures/lecture08/fig_embedding.png" alt="嵌入空间：PCA / t-SNE / UMAP 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 90 帧 · 嵌入空间：PCA / t-SNE / UMAP · 程序 <a href="code/lecture08/l8_11_embeddings.py">l8_11_embeddings.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture08/fig_topics.png"><img src="figures/lecture08/fig_topics.png" alt="NMF 与 LDA：主题词与纯度 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 94 帧 · NMF 与 LDA：主题词与纯度 · 程序 <a href="code/lecture08/l8_13_topics.py">l8_13_topics.py</a></figcaption>
+      </figure>
+
+
+    <h3 id="lecture09">Lecture 9 · 深度学习样本（11 个程序，逐行英文注释）</h3>
+    <p class="note">运行方式：<code>pip install -r code/lecture09/requirements.txt</code> →
+       <code>cd code/lecture09 &amp;&amp; python run_all.py</code>；
+       样本写入 <code>data/lecture09/</code>，图片写入 <code>figures/lecture09/</code>。
+       本讲需要 <code>torch</code>、<code>transformers</code>、<code>peft</code>（LoRA 示例用
+       <code>BertConfig</code> 从零构造迷你 BERT，<b>不下载任何权重</b>）。</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>帧</th><th>主题</th><th>程序</th><th>数据</th></tr></thead>
+      <tbody>
+        <tr><td class="num">23</td><td>五大挑战长什么样 Five challenges</td><td><code>l9_01_knn_images.py</code></td><td><code>l9_shapes.npz</code></td></tr>
+        <tr><td class="num">27</td><td>k-NN 在合成图像上的准确率</td><td><code>l9_01_knn_images.py</code></td><td><code>l9_shapes.npz</code> <code>l9_knn_sweep.csv</code></td></tr>
+        <tr><td class="num">28</td><td>最近邻长什么样</td><td><code>l9_01_knn_images.py</code></td><td><code>l9_shapes.npz</code></td></tr>
+        <tr><td class="num">36</td><td>损失曲面与梯度</td><td><code>l9_02_linear_softmax.py</code></td><td><code>l9_linear_history.csv</code></td></tr>
+        <tr><td class="num">37</td><td>softmax 与温度</td><td><code>l9_02_linear_softmax.py</code></td><td>—</td></tr>
+        <tr><td class="num">42</td><td>激活函数与导数</td><td><code>l9_03_mlp_numpy.py</code></td><td>—</td></tr>
+        <tr><td class="num">47</td><td>MLP 在双月牙上的决策边界</td><td><code>l9_03_mlp_numpy.py</code></td><td><code>l9_moons.csv</code></td></tr>
+        <tr><td class="num">49</td><td>学习率：太小、正好、太大</td><td><code>l9_04_torch_autograd.py</code></td><td><code>l9_lr_histories.csv</code></td></tr>
+        <tr><td class="num">59</td><td>卷积核与特征图</td><td><code>l9_06_cnn_pytorch.py</code></td><td><code>l9_cnn_confusion.csv</code></td></tr>
+        <tr><td class="num">62</td><td>CNN 的训练与混淆矩阵</td><td><code>l9_06_cnn_pytorch.py</code></td><td><code>l9_cnn_history.csv</code></td></tr>
+        <tr><td class="num">74</td><td>RNN 与 LSTM 的记忆</td><td><code>l9_07_rnn_lstm.py</code></td><td><code>l9_rnn_lstm.csv</code> <code>l9_rnn_lstm_histories.csv</code></td></tr>
+        <tr><td class="num">79</td><td>注意力权重长什么样</td><td><code>l9_08_attention.py</code></td><td><code>l9_attention_weights.csv</code></td></tr>
+        <tr><td class="num">88</td><td>参数量与效果的对照</td><td><code>l9_09_finetune_lora.py</code></td><td><code>l9_finetune_modes.csv</code></td></tr>
+        <tr><td class="num">92</td><td>图神经网络与强化学习的定位</td><td><code>l9_09_finetune_lora.py</code></td><td>—</td></tr>
+      </tbody>
+    </table></div>
+
+    <h4>Lecture 9 示例图片 Figures</h4>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture09/fig_challenges.png"><img src="figures/lecture09/fig_challenges.png" alt="五大挑战长什么样 Five challenges 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 23 帧 · 五大挑战长什么样 Five challenges · 程序 <a href="code/lecture09/l9_01_knn_images.py">l9_01_knn_images.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture09/fig_knn_images.png"><img src="figures/lecture09/fig_knn_images.png" alt="k-NN 在合成图像上的准确率 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 27 帧 · k-NN 在合成图像上的准确率 · 程序 <a href="code/lecture09/l9_01_knn_images.py">l9_01_knn_images.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture09/fig_knn_neighbours.png"><img src="figures/lecture09/fig_knn_neighbours.png" alt="最近邻长什么样 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 28 帧 · 最近邻长什么样 · 程序 <a href="code/lecture09/l9_01_knn_images.py">l9_01_knn_images.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture09/fig_loss_surface.png"><img src="figures/lecture09/fig_loss_surface.png" alt="损失曲面与梯度 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 36 帧 · 损失曲面与梯度 · 程序 <a href="code/lecture09/l9_02_linear_softmax.py">l9_02_linear_softmax.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture09/fig_softmax_temperature.png"><img src="figures/lecture09/fig_softmax_temperature.png" alt="softmax 与温度 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 37 帧 · softmax 与温度 · 程序 <a href="code/lecture09/l9_02_linear_softmax.py">l9_02_linear_softmax.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture09/fig_activations.png"><img src="figures/lecture09/fig_activations.png" alt="激活函数与导数 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 42 帧 · 激活函数与导数 · 程序 <a href="code/lecture09/l9_03_mlp_numpy.py">l9_03_mlp_numpy.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture09/fig_mlp_boundary.png"><img src="figures/lecture09/fig_mlp_boundary.png" alt="MLP 在双月牙上的决策边界 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 47 帧 · MLP 在双月牙上的决策边界 · 程序 <a href="code/lecture09/l9_03_mlp_numpy.py">l9_03_mlp_numpy.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture09/fig_lr_curves.png"><img src="figures/lecture09/fig_lr_curves.png" alt="学习率：太小、正好、太大 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 49 帧 · 学习率：太小、正好、太大 · 程序 <a href="code/lecture09/l9_04_torch_autograd.py">l9_04_torch_autograd.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture09/fig_cnn_training.png"><img src="figures/lecture09/fig_cnn_training.png" alt="卷积核与特征图 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 59 帧 · 卷积核与特征图 · 程序 <a href="code/lecture09/l9_06_cnn_pytorch.py">l9_06_cnn_pytorch.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture09/fig_cnn_training.png"><img src="figures/lecture09/fig_cnn_training.png" alt="CNN 的训练与混淆矩阵 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 62 帧 · CNN 的训练与混淆矩阵 · 程序 <a href="code/lecture09/l9_06_cnn_pytorch.py">l9_06_cnn_pytorch.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture09/fig_rnn_lstm.png"><img src="figures/lecture09/fig_rnn_lstm.png" alt="RNN 与 LSTM 的记忆 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 74 帧 · RNN 与 LSTM 的记忆 · 程序 <a href="code/lecture09/l9_07_rnn_lstm.py">l9_07_rnn_lstm.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture09/fig_attention.png"><img src="figures/lecture09/fig_attention.png" alt="注意力权重长什么样 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 79 帧 · 注意力权重长什么样 · 程序 <a href="code/lecture09/l9_08_attention.py">l9_08_attention.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture09/fig_lora_params.png"><img src="figures/lecture09/fig_lora_params.png" alt="参数量与效果的对照 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 88 帧 · 参数量与效果的对照 · 程序 <a href="code/lecture09/l9_09_finetune_lora.py">l9_09_finetune_lora.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture09/fig_gnn_rl.png"><img src="figures/lecture09/fig_gnn_rl.png" alt="图神经网络与强化学习的定位 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 92 帧 · 图神经网络与强化学习的定位 · 程序 <a href="code/lecture09/l9_09_finetune_lora.py">l9_09_finetune_lora.py</a></figcaption>
+      </figure>
+
+
+    <h3 id="lecture10">Lecture 10 · 文本与 NLP 样本（11 个程序，逐行英文注释）</h3>
+    <p class="note">运行方式：<code>pip install -r code/lecture10/requirements.txt</code> →
+       <code>cd code/lecture10 &amp;&amp; python run_all.py</code>；
+       语料写入 <code>data/lecture10/</code>，图片写入 <code>figures/lecture10/</code>。
+       本讲需要 <code>jieba</code> 与 <code>gensim</code>（都<b>不需要下载模型</b>）；
+       NER 用正则 + 词表实现，<b>没有安装 spaCy</b>。</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>帧</th><th>主题</th><th>程序</th><th>数据</th></tr></thead>
+      <tbody>
+        <tr><td class="num">13</td><td>合成语料概览 Corpus overview</td><td><code>l10_01_preprocess.py</code></td><td><code>l10_reviews.csv</code> <code>l10_ngram_coverage.csv</code></td></tr>
+        <tr><td class="num">29</td><td>语言学六层配商务例子</td><td><code>l10_01_preprocess.py</code></td><td>—</td></tr>
+        <tr><td class="num">31</td><td>分词歧义会改变特征</td><td><code>l10_01_preprocess.py</code></td><td><code>l10_segmentation_demo.csv</code></td></tr>
+        <tr><td class="num">41</td><td>同一任务三种做法的成本与效果</td><td><code>l10_02_tfidf_baseline.py</code></td><td>—</td></tr>
+        <tr><td class="num">53</td><td>词袋与 TF-IDF 几乎打平</td><td><code>l10_02_tfidf_baseline.py</code></td><td><code>l10_baseline_scores.csv</code></td></tr>
+        <tr><td class="num">63</td><td>共现矩阵：计数也能得到向量</td><td><code>l10_04_cooccurrence.py</code></td><td><code>l10_cooccurrence.csv</code> <code>l10_svd_variance.csv</code></td></tr>
+        <tr><td class="num">66</td><td>计数派与预测派</td><td><code>l10_04_cooccurrence.py</code></td><td><code>l10_cooccurrence_similarity.csv</code></td></tr>
+        <tr><td class="num">67</td><td>词向量空间：相似词挨在一起</td><td><code>l10_03_word2vec.py</code></td><td><code>l10_w2v_vocab.csv</code> <code>l10_word_neighbours.csv</code></td></tr>
+        <tr><td class="num">69</td><td>类比评估：小语料上的成败</td><td><code>l10_03_word2vec.py</code></td><td><code>l10_analogies.csv</code></td></tr>
+        <tr><td class="num">76</td><td>情感分类：混淆矩阵与置信度</td><td><code>l10_05_sentiment.py</code></td><td><code>l10_sentiment_scores.csv</code> <code>l10_sentiment_errors.csv</code></td></tr>
+        <tr><td class="num">79</td><td>实体抽取的结果</td><td><code>l10_06_ner_rules.py</code></td><td><code>l10_ner_results.csv</code> <code>l10_bio_example.csv</code></td></tr>
+        <tr><td class="num">82</td><td>主题词与文档分布</td><td><code>l10_07_topics_zh.py</code></td><td><code>l10_topics_zh.csv</code> <code>l10_doc_topics_zh.csv</code></td></tr>
+        <tr><td class="num">91</td><td>LLM 标注的一致性曲线</td><td><code>l10_08_llm_agreement.py</code></td><td><code>l10_llm_agreement.csv</code> <code>l10_llm_pairwise_kappa.csv</code></td></tr>
+        <tr><td class="num">93</td><td>RAG 的检索分数与引用</td><td><code>l10_09_rag_citation.py</code></td><td><code>l10_rag_answers.csv</code></td></tr>
+      </tbody>
+    </table></div>
+
+    <h4>Lecture 10 示例图片 Figures</h4>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture10/fig_text_uses.png"><img src="figures/lecture10/fig_text_uses.png" alt="合成语料概览 Corpus overview 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 13 帧 · 合成语料概览 Corpus overview · 程序 <a href="code/lecture10/l10_01_preprocess.py">l10_01_preprocess.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture10/fig_levels.png"><img src="figures/lecture10/fig_levels.png" alt="语言学六层配商务例子 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 29 帧 · 语言学六层配商务例子 · 程序 <a href="code/lecture10/l10_01_preprocess.py">l10_01_preprocess.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture10/fig_ambiguity.png"><img src="figures/lecture10/fig_ambiguity.png" alt="分词歧义会改变特征 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 31 帧 · 分词歧义会改变特征 · 程序 <a href="code/lecture10/l10_01_preprocess.py">l10_01_preprocess.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture10/fig_paradigms.png"><img src="figures/lecture10/fig_paradigms.png" alt="同一任务三种做法的成本与效果 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 41 帧 · 同一任务三种做法的成本与效果 · 程序 <a href="code/lecture10/l10_02_tfidf_baseline.py">l10_02_tfidf_baseline.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture10/fig_bow_tfidf.png"><img src="figures/lecture10/fig_bow_tfidf.png" alt="词袋与 TF-IDF 几乎打平 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 53 帧 · 词袋与 TF-IDF 几乎打平 · 程序 <a href="code/lecture10/l10_02_tfidf_baseline.py">l10_02_tfidf_baseline.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture10/fig_cooccurrence.png"><img src="figures/lecture10/fig_cooccurrence.png" alt="共现矩阵：计数也能得到向量 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 63 帧 · 共现矩阵：计数也能得到向量 · 程序 <a href="code/lecture10/l10_04_cooccurrence.py">l10_04_cooccurrence.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture10/fig_count_vs_prediction.png"><img src="figures/lecture10/fig_count_vs_prediction.png" alt="计数派与预测派 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 66 帧 · 计数派与预测派 · 程序 <a href="code/lecture10/l10_04_cooccurrence.py">l10_04_cooccurrence.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture10/fig_word_vectors.png"><img src="figures/lecture10/fig_word_vectors.png" alt="词向量空间：相似词挨在一起 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 67 帧 · 词向量空间：相似词挨在一起 · 程序 <a href="code/lecture10/l10_03_word2vec.py">l10_03_word2vec.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture10/fig_analogy.png"><img src="figures/lecture10/fig_analogy.png" alt="类比评估：小语料上的成败 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 69 帧 · 类比评估：小语料上的成败 · 程序 <a href="code/lecture10/l10_03_word2vec.py">l10_03_word2vec.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture10/fig_sentiment.png"><img src="figures/lecture10/fig_sentiment.png" alt="情感分类：混淆矩阵与置信度 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 76 帧 · 情感分类：混淆矩阵与置信度 · 程序 <a href="code/lecture10/l10_05_sentiment.py">l10_05_sentiment.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture10/fig_ner.png"><img src="figures/lecture10/fig_ner.png" alt="实体抽取的结果 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 79 帧 · 实体抽取的结果 · 程序 <a href="code/lecture10/l10_06_ner_rules.py">l10_06_ner_rules.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture10/fig_topics_zh.png"><img src="figures/lecture10/fig_topics_zh.png" alt="主题词与文档分布 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 82 帧 · 主题词与文档分布 · 程序 <a href="code/lecture10/l10_07_topics_zh.py">l10_07_topics_zh.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture10/fig_llm_agreement.png"><img src="figures/lecture10/fig_llm_agreement.png" alt="LLM 标注的一致性曲线 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 91 帧 · LLM 标注的一致性曲线 · 程序 <a href="code/lecture10/l10_08_llm_agreement.py">l10_08_llm_agreement.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture10/fig_rag.png"><img src="figures/lecture10/fig_rag.png" alt="RAG 的检索分数与引用 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 93 帧 · RAG 的检索分数与引用 · 程序 <a href="code/lecture10/l10_09_rag_citation.py">l10_09_rag_citation.py</a></figcaption>
+      </figure>
+
+
+    <h3 id="lecture15">Lecture 15 · 营销中的大数据样本（11 个程序，逐行英文注释）</h3>
+    <p class="note">运行方式：<code>pip install -r code/lecture15/requirements.txt</code> →
+       <code>cd code/lecture15 &amp;&amp; python run_all.py</code>；
+       数据写入 <code>data/lecture15/</code>，图片写入 <code>figures/lecture15/</code>。
+       本讲<b>不新增依赖</b>（statsmodels / scikit-learn / scipy 已装）；
+       矩阵分解用 numpy 手写 ALS，条件 logit 手写极大似然——<b>没有用 LightFM</b>。</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>帧</th><th>主题</th><th>程序</th><th>数据</th></tr></thead>
+      <tbody>
+        <tr><td class="num">13</td><td>问卷结构与三个构念 Survey structure</td><td><code>l15_01_survey_reliability.py</code></td><td><code>l15_survey.csv</code> <code>l15_efa_loadings.csv</code> <code>l15_construct_corr.csv</code></td></tr>
+        <tr><td class="num">19</td><td>测量误差链 Error chain</td><td><code>l15_01_survey_reliability.py</code></td><td>—</td></tr>
+        <tr><td class="num">25</td><td>属性—水平表与平衡设计 Conjoint design</td><td><code>l15_02_conjoint.py</code></td><td><code>l15_conjoint_design.csv</code> <code>l15_conjoint_responses.csv</code></td></tr>
+        <tr><td class="num">28</td><td>效用与重要性 Part-worths</td><td><code>l15_02_conjoint.py</code></td><td><code>l15_conjoint_utilities.csv</code> <code>l15_conjoint_importance.csv</code></td></tr>
+        <tr><td class="num">37</td><td>选择概率与 IIA Logit curves</td><td><code>l15_03_choice_logit.py</code></td><td><code>l15_choice_long.csv</code> <code>l15_choice_logit.csv</code></td></tr>
+        <tr><td class="num">44</td><td>hedonic 系数与分位数 Hedonic coefs</td><td><code>l15_04_hedonic.py</code></td><td><code>l15_housing.csv</code> <code>l15_hedonic_coefs.csv</code> <code>l15_hedonic_quantiles.csv</code></td></tr>
+        <tr><td class="num">49</td><td>响应曲线与饱和 Response curve</td><td><code>l15_04_hedonic.py</code></td><td><code>l15_response_curve.csv</code></td></tr>
+        <tr><td class="num">57</td><td>五步漏斗与最弱一步 Funnel</td><td><code>l15_05_clickstream.py</code></td><td><code>l15_clickstream.csv</code> <code>l15_funnel.csv</code></td></tr>
+        <tr><td class="num">61</td><td>四种归因规则的份额 Attribution</td><td><code>l15_05_clickstream.py</code></td><td><code>l15_attribution.csv</code> <code>l15_channel_rfm.csv</code></td></tr>
+        <tr><td class="num">69</td><td>稀疏、效果与冷启动 Recommender</td><td><code>l15_06_recommender.py</code></td><td><code>l15_ratings.csv</code> <code>l15_cold_start.csv</code></td></tr>
+        <tr><td class="num">74</td><td>弹性、最优点与促销增量 Pricing</td><td><code>l15_07_pricing.py</code></td><td><code>l15_price_sales.csv</code> <code>l15_promotion_decomposition.csv</code> <code>l15_elasticity.csv</code></td></tr>
+        <tr><td class="num">79</td><td>流失概率、ROC 与成本阈值 Churn</td><td><code>l15_08_churn.py</code></td><td><code>l15_churn.csv</code> <code>l15_churn_metrics.csv</code> <code>l15_churn_threshold.csv</code></td></tr>
+        <tr><td class="num">82</td><td>留存曲线与 CLV</td><td><code>l15_09_clv.py</code></td><td><code>l15_clv_curve.csv</code> <code>l15_clv_sensitivity.csv</code> <code>l15_value_churn_matrix.csv</code></td></tr>
+        <tr><td class="num">87</td><td>功效曲线与 MDE Power curve</td><td><code>l15_10_experiment.py</code></td><td><code>l15_ab.csv</code> <code>l15_ab_result.csv</code> <code>l15_power_curve.csv</code> <code>l15_cuped.csv</code></td></tr>
+      </tbody>
+    </table></div>
+
+    <h4>Lecture 15 示例图片 Figures</h4>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture15/fig_survey_structure.png"><img src="figures/lecture15/fig_survey_structure.png" alt="问卷结构与三个构念 Survey structure 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 13 帧 · 问卷结构与三个构念 Survey structure · 程序 <a href="code/lecture15/l15_01_survey_reliability.py">l15_01_survey_reliability.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture15/fig_error_chain.png"><img src="figures/lecture15/fig_error_chain.png" alt="测量误差链 Error chain 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 19 帧 · 测量误差链 Error chain · 程序 <a href="code/lecture15/l15_01_survey_reliability.py">l15_01_survey_reliability.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture15/fig_conjoint_design.png"><img src="figures/lecture15/fig_conjoint_design.png" alt="属性—水平表与平衡设计 Conjoint design 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 25 帧 · 属性—水平表与平衡设计 Conjoint design · 程序 <a href="code/lecture15/l15_02_conjoint.py">l15_02_conjoint.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture15/fig_conjoint_utility.png"><img src="figures/lecture15/fig_conjoint_utility.png" alt="效用与重要性 Part-worths 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 28 帧 · 效用与重要性 Part-worths · 程序 <a href="code/lecture15/l15_02_conjoint.py">l15_02_conjoint.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture15/fig_logit_curves.png"><img src="figures/lecture15/fig_logit_curves.png" alt="选择概率与 IIA Logit curves 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 37 帧 · 选择概率与 IIA Logit curves · 程序 <a href="code/lecture15/l15_03_choice_logit.py">l15_03_choice_logit.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture15/fig_hedonic_coefs.png"><img src="figures/lecture15/fig_hedonic_coefs.png" alt="hedonic 系数与分位数 Hedonic coefs 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 44 帧 · hedonic 系数与分位数 Hedonic coefs · 程序 <a href="code/lecture15/l15_04_hedonic.py">l15_04_hedonic.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture15/fig_response_curve.png"><img src="figures/lecture15/fig_response_curve.png" alt="响应曲线与饱和 Response curve 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 49 帧 · 响应曲线与饱和 Response curve · 程序 <a href="code/lecture15/l15_04_hedonic.py">l15_04_hedonic.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture15/fig_funnel.png"><img src="figures/lecture15/fig_funnel.png" alt="五步漏斗与最弱一步 Funnel 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 57 帧 · 五步漏斗与最弱一步 Funnel · 程序 <a href="code/lecture15/l15_05_clickstream.py">l15_05_clickstream.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture15/fig_attribution.png"><img src="figures/lecture15/fig_attribution.png" alt="四种归因规则的份额 Attribution 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 61 帧 · 四种归因规则的份额 Attribution · 程序 <a href="code/lecture15/l15_05_clickstream.py">l15_05_clickstream.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture15/fig_recommender.png"><img src="figures/lecture15/fig_recommender.png" alt="稀疏、效果与冷启动 Recommender 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 69 帧 · 稀疏、效果与冷启动 Recommender · 程序 <a href="code/lecture15/l15_06_recommender.py">l15_06_recommender.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture15/fig_price_elasticity.png"><img src="figures/lecture15/fig_price_elasticity.png" alt="弹性、最优点与促销增量 Pricing 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 74 帧 · 弹性、最优点与促销增量 Pricing · 程序 <a href="code/lecture15/l15_07_pricing.py">l15_07_pricing.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture15/fig_churn_threshold.png"><img src="figures/lecture15/fig_churn_threshold.png" alt="流失概率、ROC 与成本阈值 Churn 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 79 帧 · 流失概率、ROC 与成本阈值 Churn · 程序 <a href="code/lecture15/l15_08_churn.py">l15_08_churn.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture15/fig_clv_curves.png"><img src="figures/lecture15/fig_clv_curves.png" alt="留存曲线与 CLV 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 82 帧 · 留存曲线与 CLV · 程序 <a href="code/lecture15/l15_09_clv.py">l15_09_clv.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture15/fig_power_curve.png"><img src="figures/lecture15/fig_power_curve.png" alt="功效曲线与 MDE Power curve 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 87 帧 · 功效曲线与 MDE Power curve · 程序 <a href="code/lecture15/l15_10_experiment.py">l15_10_experiment.py</a></figcaption>
+      </figure>
+
+
+    <h3 id="lecture14">Lecture 14 · 国际贸易中的大数据样本（11 个程序，逐行英文注释）</h3>
+    <p class="note">运行方式：<code>pip install -r code/lecture14/requirements.txt</code> →
+       <code>cd code/lecture14 &amp;&amp; python run_all.py</code>；
+       数据写入 <code>data/lecture14/</code>，图片写入 <code>figures/lecture14/</code>。
+       本讲<b>不新增依赖</b>（networkx / statsmodels / scipy / scikit-learn 已装）；
+       GNN 用 numpy 手写一层消息传递，PPML 用 <code>GLM(Poisson)</code>。</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>帧</th><th>主题</th><th>程序</th><th>数据</th></tr></thead>
+      <tbody>
+        <tr><td class="num">10</td><td>三层数据一览 Three data layers</td><td><code>l14_01_data_sources.py</code></td><td><code>l14_country_panel.csv</code> <code>l14_firms.csv</code> <code>l14_customs.csv</code></td></tr>
+        <tr><td class="num">18</td><td>工企×海关匹配与幸存者偏差 Match rate</td><td><code>l14_01_data_sources.py</code></td><td><code>l14_match_by_year.csv</code> <code>l14_match_by_size.csv</code> <code>l14_match_summary.csv</code></td></tr>
+        <tr><td class="num">25</td><td>GDP—距离的两张散点 Gravity scatter</td><td><code>l14_02_gravity_ols.py</code></td><td><code>l14_trade_flows.csv</code></td></tr>
+        <tr><td class="num">29</td><td>朴素 OLS 与固定效应 OLS vs FE</td><td><code>l14_02_gravity_ols.py</code></td><td><code>l14_gravity_compare.csv</code></td></tr>
+        <tr><td class="num">33</td><td>从 FE 反解贸易成本 Implied trade cost</td><td><code>l14_02_gravity_ols.py</code></td><td><code>l14_trade_cost.csv</code></td></tr>
+        <tr><td class="num">37</td><td>零贸易与四种估计 Zero trade</td><td><code>l14_03_ppml.py</code></td><td><code>l14_ppml_compare.csv</code> <code>l14_zero_bias.csv</code></td></tr>
+        <tr><td class="num">43</td><td>事件研究：处理前应无趋势 Event study</td><td><code>l14_04_did_event.py</code></td><td><code>l14_event_study.csv</code></td></tr>
+        <tr><td class="num">49</td><td>同一冲击，三种口径 PTI/MTI/GETI</td><td><code>l14_04_did_event.py</code></td><td><code>l14_policy_three.csv</code></td></tr>
+        <tr><td class="num">59</td><td>贸易网络 Trade network</td><td><code>l14_05_network.py</code></td><td><code>l14_network_metrics.csv</code></td></tr>
+        <tr><td class="num">62</td><td>中心性：谁在中间 Centrality</td><td><code>l14_05_network.py</code></td><td><code>l14_network_metrics.csv</code></td></tr>
+        <tr><td class="num">66</td><td>GVC 参与度与位置 GVC participation</td><td><code>l14_06_gvc.py</code></td><td><code>l14_gvc_decomposition.csv</code> <code>l14_gvc_position.csv</code></td></tr>
+        <tr><td class="num">73</td><td>AIS 港口网络与延误 AIS ports</td><td><code>l14_08_resilience.py</code></td><td><code>l14_ais.csv</code> <code>l14_resilience_indicators.csv</code></td></tr>
+        <tr><td class="num">79</td><td>报关单字段抽取 Text extraction</td><td><code>l14_09_text_extract.py</code></td><td><code>l14_declarations.csv</code> <code>l14_extracted.csv</code> <code>l14_field_accuracy.csv</code> <code>l14_kappa.csv</code></td></tr>
+        <tr><td class="num">82</td><td>地缘政治风险与贸易 GPR index</td><td><code>l14_10_gpr.py</code></td><td><code>l14_gpr.csv</code> <code>l14_gpr_regression.csv</code></td></tr>
+        <tr><td class="num">13</td><td>WIOT 怎么读 Reading a WIOT</td><td><code>l14_06_gvc.py</code></td><td>—</td></tr>
+      </tbody>
+    </table></div>
+
+    <h4>Lecture 14 示例图片 Figures</h4>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture14/fig_data_layers.png"><img src="figures/lecture14/fig_data_layers.png" alt="三层数据一览 Three data layers 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 10 帧 · 三层数据一览 Three data layers · 程序 <a href="code/lecture14/l14_01_data_sources.py">l14_01_data_sources.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture14/fig_firm_match.png"><img src="figures/lecture14/fig_firm_match.png" alt="工企×海关匹配与幸存者偏差 Match rate 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 18 帧 · 工企×海关匹配与幸存者偏差 Match rate · 程序 <a href="code/lecture14/l14_01_data_sources.py">l14_01_data_sources.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture14/fig_gravity_scatter.png"><img src="figures/lecture14/fig_gravity_scatter.png" alt="GDP—距离的两张散点 Gravity scatter 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 25 帧 · GDP—距离的两张散点 Gravity scatter · 程序 <a href="code/lecture14/l14_02_gravity_ols.py">l14_02_gravity_ols.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture14/fig_fe_compare.png"><img src="figures/lecture14/fig_fe_compare.png" alt="朴素 OLS 与固定效应 OLS vs FE 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 29 帧 · 朴素 OLS 与固定效应 OLS vs FE · 程序 <a href="code/lecture14/l14_02_gravity_ols.py">l14_02_gravity_ols.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture14/fig_trade_cost.png"><img src="figures/lecture14/fig_trade_cost.png" alt="从 FE 反解贸易成本 Implied trade cost 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 33 帧 · 从 FE 反解贸易成本 Implied trade cost · 程序 <a href="code/lecture14/l14_02_gravity_ols.py">l14_02_gravity_ols.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture14/fig_zero_trade.png"><img src="figures/lecture14/fig_zero_trade.png" alt="零贸易与四种估计 Zero trade 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 37 帧 · 零贸易与四种估计 Zero trade · 程序 <a href="code/lecture14/l14_03_ppml.py">l14_03_ppml.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture14/fig_event_study.png"><img src="figures/lecture14/fig_event_study.png" alt="事件研究：处理前应无趋势 Event study 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 43 帧 · 事件研究：处理前应无趋势 Event study · 程序 <a href="code/lecture14/l14_04_did_event.py">l14_04_did_event.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture14/fig_policy_three.png"><img src="figures/lecture14/fig_policy_three.png" alt="同一冲击，三种口径 PTI/MTI/GETI 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 49 帧 · 同一冲击，三种口径 PTI/MTI/GETI · 程序 <a href="code/lecture14/l14_04_did_event.py">l14_04_did_event.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture14/fig_trade_network.png"><img src="figures/lecture14/fig_trade_network.png" alt="贸易网络 Trade network 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 59 帧 · 贸易网络 Trade network · 程序 <a href="code/lecture14/l14_05_network.py">l14_05_network.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture14/fig_centrality.png"><img src="figures/lecture14/fig_centrality.png" alt="中心性：谁在中间 Centrality 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 62 帧 · 中心性：谁在中间 Centrality · 程序 <a href="code/lecture14/l14_05_network.py">l14_05_network.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture14/fig_gvc.png"><img src="figures/lecture14/fig_gvc.png" alt="GVC 参与度与位置 GVC participation 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 66 帧 · GVC 参与度与位置 GVC participation · 程序 <a href="code/lecture14/l14_06_gvc.py">l14_06_gvc.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture14/fig_ais_ports.png"><img src="figures/lecture14/fig_ais_ports.png" alt="AIS 港口网络与延误 AIS ports 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 73 帧 · AIS 港口网络与延误 AIS ports · 程序 <a href="code/lecture14/l14_08_resilience.py">l14_08_resilience.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture14/fig_text_extract.png"><img src="figures/lecture14/fig_text_extract.png" alt="报关单字段抽取 Text extraction 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 79 帧 · 报关单字段抽取 Text extraction · 程序 <a href="code/lecture14/l14_09_text_extract.py">l14_09_text_extract.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture14/fig_gpr.png"><img src="figures/lecture14/fig_gpr.png" alt="地缘政治风险与贸易 GPR index 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 82 帧 · 地缘政治风险与贸易 GPR index · 程序 <a href="code/lecture14/l14_10_gpr.py">l14_10_gpr.py</a></figcaption>
+      </figure>
+
+
+
+
+    <h3 id="lecture11">Lecture 11 · 大语言模型样本（11 个程序，全部离线可跑）</h3>
+    <p class="note">运行方式：<code>pip install -r code/lecture11/requirements.txt</code> →
+       <code>cd code/lecture11 &amp;&amp; python run_all.py</code>；
+       数据写入 <code>data/lecture11/</code>，图片写入 <code>figures/lecture11/</code>。
+       <b>不需要 API Key、不需要联网</b>：<code>_common_l11.py</code> 里的 <code>LocalChatModel</code>
+       模仿 OpenAI 的消息结构，把 <code>model=</code> 换成真模型即接真实 API。</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>帧</th><th>主题</th><th>程序</th><th>数据</th></tr></thead>
+      <tbody>
+        <tr><td class="num">12</td><td>GPT 谱系与缩放定律 Lineage and scaling</td><td><code>l11_01_tokenize.py</code></td><td><code>l11_gpt_lineage.csv</code> <code>l11_token_counts.csv</code></td></tr>
+        <tr><td class="num">19</td><td>温度与上下文窗口 Temperature and context</td><td><code>l11_02_temperature.py</code></td><td><code>l11_temperature.csv</code> <code>l11_next_token.csv</code></td></tr>
+        <tr><td class="num">27</td><td>四阶段流水线与 DPO</td><td><code>l11_03_dpo.py</code></td><td><code>l11_preference.csv</code> <code>l11_dpo_curve.csv</code></td></tr>
+        <tr><td class="num">32</td><td>测试时计算 Test-time compute</td><td><code>l11_03_dpo.py</code></td><td><code>l11_test_time.csv</code></td></tr>
+        <tr><td class="num">36</td><td>评测：同样的准确率</td><td><code>l11_04_eval.py</code></td><td><code>l11_eval.csv</code> <code>l11_eval_profiles.csv</code></td></tr>
+        <tr><td class="num">44</td><td>少样本、长文档与文案 A/B</td><td><code>l11_05_prompt.py</code></td><td><code>l11_fewshot.csv</code> <code>l11_longdoc.csv</code> <code>l11_copy_ab.csv</code></td></tr>
+        <tr><td class="num">49</td><td>写步骤 vs 多采样</td><td><code>l11_06_cot.py</code></td><td><code>l11_cot_detail.csv</code> <code>l11_selfconsistency.csv</code></td></tr>
+        <tr><td class="num">60</td><td>一次 Agent 轨迹 Agent trace</td><td><code>l11_07_tools.py</code></td><td><code>l11_agent_trace.csv</code></td></tr>
+        <tr><td class="num">67</td><td>检索质量决定回答</td><td><code>l11_08_rag.py</code></td><td><code>l11_rag_results.csv</code> <code>l11_rag_curve.csv</code></td></tr>
+        <tr><td class="num">70</td><td>两种检索与成本前沿</td><td><code>l11_09_hybrid.py</code></td><td><code>l11_retrieval_summary.csv</code> <code>l11_cost.csv</code></td></tr>
+        <tr><td class="num">85</td><td>成本与选型矩阵 Cost and model choice</td><td><code>l11_09_hybrid.py</code></td><td><code>l11_cost.csv</code> <code>l11_model_choice.csv</code></td></tr>
+        <tr><td class="num">92</td><td>护栏是权衡 Guardrail trade-off</td><td><code>l11_10_hallucination.py</code></td><td><code>l11_hallucination.csv</code> <code>l11_guardrail.csv</code></td></tr>
+      </tbody>
+    </table></div>
+
+    <h4>Lecture 11 示例图片 Figures</h4>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture11/fig_gpt_lineage.png"><img src="figures/lecture11/fig_gpt_lineage.png" alt="GPT 谱系与缩放定律 Lineage and scaling 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 12 帧 · GPT 谱系与缩放定律 Lineage and scaling · 程序 <a href="code/lecture11/l11_01_tokenize.py">l11_01_tokenize.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture11/fig_context.png"><img src="figures/lecture11/fig_context.png" alt="温度与上下文窗口 Temperature and context 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 19 帧 · 温度与上下文窗口 Temperature and context · 程序 <a href="code/lecture11/l11_02_temperature.py">l11_02_temperature.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture11/fig_rlhf.png"><img src="figures/lecture11/fig_rlhf.png" alt="四阶段流水线与 DPO 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 27 帧 · 四阶段流水线与 DPO · 程序 <a href="code/lecture11/l11_03_dpo.py">l11_03_dpo.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture11/fig_test_time.png"><img src="figures/lecture11/fig_test_time.png" alt="测试时计算 Test-time compute 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 32 帧 · 测试时计算 Test-time compute · 程序 <a href="code/lecture11/l11_03_dpo.py">l11_03_dpo.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture11/fig_eval.png"><img src="figures/lecture11/fig_eval.png" alt="评测：同样的准确率 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 36 帧 · 评测：同样的准确率 · 程序 <a href="code/lecture11/l11_04_eval.py">l11_04_eval.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture11/fig_fewshot.png"><img src="figures/lecture11/fig_fewshot.png" alt="少样本、长文档与文案 A/B 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 44 帧 · 少样本、长文档与文案 A/B · 程序 <a href="code/lecture11/l11_05_prompt.py">l11_05_prompt.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture11/fig_cot.png"><img src="figures/lecture11/fig_cot.png" alt="写步骤 vs 多采样 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 49 帧 · 写步骤 vs 多采样 · 程序 <a href="code/lecture11/l11_06_cot.py">l11_06_cot.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture11/fig_agent.png"><img src="figures/lecture11/fig_agent.png" alt="一次 Agent 轨迹 Agent trace 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 60 帧 · 一次 Agent 轨迹 Agent trace · 程序 <a href="code/lecture11/l11_07_tools.py">l11_07_tools.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture11/fig_rag_quality.png"><img src="figures/lecture11/fig_rag_quality.png" alt="检索质量决定回答 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 67 帧 · 检索质量决定回答 · 程序 <a href="code/lecture11/l11_08_rag.py">l11_08_rag.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture11/fig_retrieval.png"><img src="figures/lecture11/fig_retrieval.png" alt="两种检索与成本前沿 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 70 帧 · 两种检索与成本前沿 · 程序 <a href="code/lecture11/l11_09_hybrid.py">l11_09_hybrid.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture11/fig_cost.png"><img src="figures/lecture11/fig_cost.png" alt="成本与选型矩阵 Cost and model choice 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 85 帧 · 成本与选型矩阵 Cost and model choice · 程序 <a href="code/lecture11/l11_09_hybrid.py">l11_09_hybrid.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture11/fig_guardrail.png"><img src="figures/lecture11/fig_guardrail.png" alt="护栏是权衡 Guardrail trade-off 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 92 帧 · 护栏是权衡 Guardrail trade-off · 程序 <a href="code/lecture11/l11_10_hallucination.py">l11_10_hallucination.py</a></figcaption>
+      </figure>
+
+    <h3 id="lecture12">Lecture 12 · 因果推断样本（11 个程序，逐行英文注释）</h3>
+    <p class="note">运行方式：<code>pip install -r code/lecture12/requirements.txt</code> →
+       <code>cd code/lecture12 &amp;&amp; python run_all.py</code>；
+       数据写入 <code>data/lecture12/</code>，图片写入 <code>figures/lecture12/</code>。
+       本讲<b>不新增依赖</b>（statsmodels / scipy / scikit-learn 已装）；
+       DML 与因果森林都手写，<code>dowhy</code> / <code>econml</code> / <code>causalml</code> 与 R 只作工具栈介绍。</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>帧</th><th>主题</th><th>程序</th><th>数据</th></tr></thead>
+      <tbody>
+        <tr><td class="num">13</td><td>相关不等于因果 Association vs causation</td><td><code>l12_02_potential.py</code></td><td><code>l12_potential.csv</code> <code>l12_bias_decomp.csv</code></td></tr>
+        <tr><td class="num">23</td><td>辛普森悖论 Simpson paradox</td><td><code>l12_01_simpson.py</code></td><td><code>l12_simpson.csv</code> <code>l12_simpson_slopes.csv</code></td></tr>
+        <tr><td class="num">35</td><td>完美医生 Perfect doctor</td><td><code>l12_02_potential.py</code></td><td><code>l12_perfect_doctor.csv</code></td></tr>
+        <tr><td class="num">39</td><td>四种分配机制 Assignment mechanisms</td><td><code>l12_02_potential.py</code></td><td>—</td></tr>
+        <tr><td class="num">47</td><td>功效曲线与 MDE Power curve</td><td><code>l12_03_power.py</code></td><td><code>l12_experiment.csv</code> <code>l12_power_curve.csv</code></td></tr>
+        <tr><td class="num">49</td><td>多重比较的假阳性 Multiple testing</td><td><code>l12_03_power.py</code></td><td><code>l12_multiple_testing.csv</code></td></tr>
+        <tr><td class="num">59</td><td>匹配前后的平衡 Balance</td><td><code>l12_04_psm.py</code></td><td><code>l12_balance.csv</code> <code>l12_balance_ps.csv</code></td></tr>
+        <tr><td class="num">63</td><td>DID 的事件研究 Event study</td><td><code>l12_05_did.py</code></td><td><code>l12_did_panel.csv</code> <code>l12_event_study.csv</code></td></tr>
+        <tr><td class="num">67</td><td>IV 与 OLS 的差距 IV vs OLS</td><td><code>l12_06_iv.py</code></td><td><code>l12_iv.csv</code> <code>l12_iv_compare.csv</code> <code>l12_weak_iv.csv</code></td></tr>
+        <tr><td class="num">70</td><td>断点两侧的跳跃 Regression discontinuity</td><td><code>l12_07_rd.py</code></td><td><code>l12_rd.csv</code> <code>l12_rd_bandwidth.csv</code></td></tr>
+        <tr><td class="num">78</td><td>四类人与四种口径 Compliance types</td><td><code>l12_08_late.py</code></td><td><code>l12_compliance.csv</code> <code>l12_late.csv</code></td></tr>
+        <tr><td class="num">82</td><td>对撞点 Collider</td><td><code>l12_08_late.py</code></td><td>—</td></tr>
+        <tr><td class="num">89</td><td>DML 与真值的距离 Double ML</td><td><code>l12_09_dml.py</code></td><td><code>l12_dml.csv</code></td></tr>
+        <tr><td class="num">91</td><td>CATE 分布与定向 CATE targeting</td><td><code>l12_10_causal_forest.py</code></td><td><code>l12_cate.csv</code> <code>l12_cate_summary.csv</code></td></tr>
+      </tbody>
+    </table></div>
+
+    <h4>Lecture 12 示例图片 Figures</h4>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture12/fig_bias_decomp.png"><img src="figures/lecture12/fig_bias_decomp.png" alt="相关不等于因果 Association vs causation 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 13 帧 · 相关不等于因果 Association vs causation · 程序 <a href="code/lecture12/l12_02_potential.py">l12_02_potential.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture12/fig_simpson.png"><img src="figures/lecture12/fig_simpson.png" alt="辛普森悖论 Simpson paradox 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 23 帧 · 辛普森悖论 Simpson paradox · 程序 <a href="code/lecture12/l12_01_simpson.py">l12_01_simpson.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture12/fig_perfect_doctor.png"><img src="figures/lecture12/fig_perfect_doctor.png" alt="完美医生 Perfect doctor 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 35 帧 · 完美医生 Perfect doctor · 程序 <a href="code/lecture12/l12_02_potential.py">l12_02_potential.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture12/fig_assignment.png"><img src="figures/lecture12/fig_assignment.png" alt="四种分配机制 Assignment mechanisms 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 39 帧 · 四种分配机制 Assignment mechanisms · 程序 <a href="code/lecture12/l12_02_potential.py">l12_02_potential.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture12/fig_power_curve.png"><img src="figures/lecture12/fig_power_curve.png" alt="功效曲线与 MDE Power curve 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 47 帧 · 功效曲线与 MDE Power curve · 程序 <a href="code/lecture12/l12_03_power.py">l12_03_power.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture12/fig_multiple_testing.png"><img src="figures/lecture12/fig_multiple_testing.png" alt="多重比较的假阳性 Multiple testing 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 49 帧 · 多重比较的假阳性 Multiple testing · 程序 <a href="code/lecture12/l12_03_power.py">l12_03_power.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture12/fig_balance.png"><img src="figures/lecture12/fig_balance.png" alt="匹配前后的平衡 Balance 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 59 帧 · 匹配前后的平衡 Balance · 程序 <a href="code/lecture12/l12_04_psm.py">l12_04_psm.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture12/fig_event_study.png"><img src="figures/lecture12/fig_event_study.png" alt="DID 的事件研究 Event study 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 63 帧 · DID 的事件研究 Event study · 程序 <a href="code/lecture12/l12_05_did.py">l12_05_did.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture12/fig_iv_compare.png"><img src="figures/lecture12/fig_iv_compare.png" alt="IV 与 OLS 的差距 IV vs OLS 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 67 帧 · IV 与 OLS 的差距 IV vs OLS · 程序 <a href="code/lecture12/l12_06_iv.py">l12_06_iv.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture12/fig_rd.png"><img src="figures/lecture12/fig_rd.png" alt="断点两侧的跳跃 Regression discontinuity 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 70 帧 · 断点两侧的跳跃 Regression discontinuity · 程序 <a href="code/lecture12/l12_07_rd.py">l12_07_rd.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture12/fig_compliance.png"><img src="figures/lecture12/fig_compliance.png" alt="四类人与四种口径 Compliance types 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 78 帧 · 四类人与四种口径 Compliance types · 程序 <a href="code/lecture12/l12_08_late.py">l12_08_late.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture12/fig_collider.png"><img src="figures/lecture12/fig_collider.png" alt="对撞点 Collider 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 82 帧 · 对撞点 Collider · 程序 <a href="code/lecture12/l12_08_late.py">l12_08_late.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture12/fig_dml.png"><img src="figures/lecture12/fig_dml.png" alt="DML 与真值的距离 Double ML 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 89 帧 · DML 与真值的距离 Double ML · 程序 <a href="code/lecture12/l12_09_dml.py">l12_09_dml.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture12/fig_cate.png"><img src="figures/lecture12/fig_cate.png" alt="CATE 分布与定向 CATE targeting 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 91 帧 · CATE 分布与定向 CATE targeting · 程序 <a href="code/lecture12/l12_10_causal_forest.py">l12_10_causal_forest.py</a></figcaption>
+      </figure>
+
+    <h3 id="lecture13">Lecture 13 · 金融中的大数据样本（11 个程序，逐行英文注释）</h3>
+    <p class="note">运行方式：<code>pip install -r code/lecture13/requirements.txt</code> →
+       <code>cd code/lecture13 &amp;&amp; python run_all.py</code>；
+       数据写入 <code>data/lecture13/</code>，图片写入 <code>figures/lecture13/</code>。
+       本讲<b>不新增依赖</b>（statsmodels / scipy / scikit-learn 已装）；
+       GARCH 与组合优化都手写，<code>arch</code> / <code>PyPortfolioOpt</code> 只作工具栈介绍。</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>帧</th><th>主题</th><th>程序</th><th>数据</th></tr></thead>
+      <tbody>
+        <tr><td class="num">12</td><td>收益率曲线与倒挂 Yield curve</td><td><code>l13_01_data.py</code></td><td><code>l13_yield_curve.csv</code></td></tr>
+        <tr><td class="num">15</td><td>收益率分布与厚尾 Return distribution</td><td><code>l13_01_data.py</code></td><td><code>l13_prices.csv</code></td></tr>
+        <tr><td class="num">20</td><td>隐含波动率微笑 IV smile</td><td><code>l13_02_arima.py</code></td><td><code>l13_option_chain.csv</code> <code>l13_option_chain_iv.csv</code></td></tr>
+        <tr><td class="num">28</td><td>数据质量四缺陷 Data quality</td><td><code>l13_01_data.py</code></td><td><code>l13_prices.csv</code></td></tr>
+        <tr><td class="num">40</td><td>ACF/PACF 三种过程 ACF and PACF</td><td><code>l13_02_arima.py</code></td><td>—</td></tr>
+        <tr><td class="num">43</td><td>ARIMA 预测与置信带 ARIMA forecast</td><td><code>l13_02_arima.py</code></td><td><code>l13_arima_orders.csv</code> <code>l13_market.csv</code></td></tr>
+        <tr><td class="num">48</td><td>单位根与伪回归 Unit root</td><td><code>l13_03_unit_root.py</code></td><td><code>l13_adf.csv</code> <code>l13_spurious.csv</code></td></tr>
+        <tr><td class="num">55</td><td>波动聚类与 GARCH 拟合 GARCH fit</td><td><code>l13_04_garch.py</code></td><td><code>l13_garch_params.csv</code> <code>l13_garch_vol.csv</code></td></tr>
+        <tr><td class="num">60</td><td>协整与配对价差 Cointegration</td><td><code>l13_05_var_coint.py</code></td><td><code>l13_spread.csv</code> <code>l13_var_params.csv</code></td></tr>
+        <tr><td class="num">65</td><td>因子暴露 beta exposure</td><td><code>l13_06_portfolio.py</code></td><td><code>l13_factor.csv</code></td></tr>
+        <tr><td class="num">69</td><td>有效前沿与约束 Efficient frontier</td><td><code>l13_06_portfolio.py</code></td><td><code>l13_efficient_frontier.csv</code></td></tr>
+        <tr><td class="num">75</td><td>回测净值与回撤 Equity curve</td><td><code>l13_07_backtest.py</code></td><td><code>l13_backtest_stats.csv</code> <code>l13_backtest_returns.csv</code></td></tr>
+        <tr><td class="num">82</td><td>情绪分组与 deflated Sharpe</td><td><code>l13_10_deflated_sharpe.py</code></td><td><code>l13_sentiment_groups.csv</code> <code>l13_deflated_sharpe.csv</code></td></tr>
+        <tr><td class="num">85</td><td>信用评分卡 Scorecard</td><td><code>l13_08_credit.py</code></td><td><code>l13_credit.csv</code> <code>l13_credit_metrics.csv</code> <code>l13_credit_scorecard.csv</code></td></tr>
+        <tr><td class="num">88</td><td>欺诈图与检测 Fraud graph</td><td><code>l13_09_gnn_fraud.py</code></td><td><code>l13_fraud_nodes.csv</code> <code>l13_fraud_compare.csv</code></td></tr>
+        <tr><td class="num">91</td><td>RAG 答案与引用 RAG answer</td><td><code>l13_10_deflated_sharpe.py</code></td><td><code>l13_filings.csv</code> <code>l13_rag_answer.csv</code></td></tr>
+      </tbody>
+    </table></div>
+
+    <h4>Lecture 13 示例图片 Figures</h4>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture13/fig_yield_curve.png"><img src="figures/lecture13/fig_yield_curve.png" alt="收益率曲线与倒挂 Yield curve 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 12 帧 · 收益率曲线与倒挂 Yield curve · 程序 <a href="code/lecture13/l13_01_data.py">l13_01_data.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture13/fig_return_dist.png"><img src="figures/lecture13/fig_return_dist.png" alt="收益率分布与厚尾 Return distribution 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 15 帧 · 收益率分布与厚尾 Return distribution · 程序 <a href="code/lecture13/l13_01_data.py">l13_01_data.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture13/fig_iv_smile.png"><img src="figures/lecture13/fig_iv_smile.png" alt="隐含波动率微笑 IV smile 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 20 帧 · 隐含波动率微笑 IV smile · 程序 <a href="code/lecture13/l13_02_arima.py">l13_02_arima.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture13/fig_data_quality.png"><img src="figures/lecture13/fig_data_quality.png" alt="数据质量四缺陷 Data quality 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 28 帧 · 数据质量四缺陷 Data quality · 程序 <a href="code/lecture13/l13_01_data.py">l13_01_data.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture13/fig_acf_pacf.png"><img src="figures/lecture13/fig_acf_pacf.png" alt="ACF/PACF 三种过程 ACF and PACF 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 40 帧 · ACF/PACF 三种过程 ACF and PACF · 程序 <a href="code/lecture13/l13_02_arima.py">l13_02_arima.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture13/fig_arima_forecast.png"><img src="figures/lecture13/fig_arima_forecast.png" alt="ARIMA 预测与置信带 ARIMA forecast 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 43 帧 · ARIMA 预测与置信带 ARIMA forecast · 程序 <a href="code/lecture13/l13_02_arima.py">l13_02_arima.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture13/fig_unit_root.png"><img src="figures/lecture13/fig_unit_root.png" alt="单位根与伪回归 Unit root 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 48 帧 · 单位根与伪回归 Unit root · 程序 <a href="code/lecture13/l13_03_unit_root.py">l13_03_unit_root.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture13/fig_garch_fit.png"><img src="figures/lecture13/fig_garch_fit.png" alt="波动聚类与 GARCH 拟合 GARCH fit 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 55 帧 · 波动聚类与 GARCH 拟合 GARCH fit · 程序 <a href="code/lecture13/l13_04_garch.py">l13_04_garch.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture13/fig_cointegration.png"><img src="figures/lecture13/fig_cointegration.png" alt="协整与配对价差 Cointegration 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 60 帧 · 协整与配对价差 Cointegration · 程序 <a href="code/lecture13/l13_05_var_coint.py">l13_05_var_coint.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture13/fig_factor_exposure.png"><img src="figures/lecture13/fig_factor_exposure.png" alt="因子暴露 beta exposure 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 65 帧 · 因子暴露 beta exposure · 程序 <a href="code/lecture13/l13_06_portfolio.py">l13_06_portfolio.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture13/fig_efficient_frontier.png"><img src="figures/lecture13/fig_efficient_frontier.png" alt="有效前沿与约束 Efficient frontier 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 69 帧 · 有效前沿与约束 Efficient frontier · 程序 <a href="code/lecture13/l13_06_portfolio.py">l13_06_portfolio.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture13/fig_equity_curve.png"><img src="figures/lecture13/fig_equity_curve.png" alt="回测净值与回撤 Equity curve 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 75 帧 · 回测净值与回撤 Equity curve · 程序 <a href="code/lecture13/l13_07_backtest.py">l13_07_backtest.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture13/fig_sentiment_groups.png"><img src="figures/lecture13/fig_sentiment_groups.png" alt="情绪分组与 deflated Sharpe 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 82 帧 · 情绪分组与 deflated Sharpe · 程序 <a href="code/lecture13/l13_10_deflated_sharpe.py">l13_10_deflated_sharpe.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture13/fig_credit_scorecard.png"><img src="figures/lecture13/fig_credit_scorecard.png" alt="信用评分卡 Scorecard 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 85 帧 · 信用评分卡 Scorecard · 程序 <a href="code/lecture13/l13_08_credit.py">l13_08_credit.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture13/fig_fraud_gnn.png"><img src="figures/lecture13/fig_fraud_gnn.png" alt="欺诈图与检测 Fraud graph 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 88 帧 · 欺诈图与检测 Fraud graph · 程序 <a href="code/lecture13/l13_09_gnn_fraud.py">l13_09_gnn_fraud.py</a></figcaption>
+      </figure>
+      <figure style="margin:0 0 26px">
+        <a href="figures/lecture13/fig_rag_answer.png"><img src="figures/lecture13/fig_rag_answer.png" alt="RAG 答案与引用 RAG answer 可视化" style="width:100%;border:1px solid #e3e6ea;border-radius:8px;background:#fff"></a>
+        <figcaption style="margin-top:8px;font-size:14px;color:#66717d">第 91 帧 · RAG 答案与引用 RAG answer · 程序 <a href="code/lecture13/l13_10_deflated_sharpe.py">l13_10_deflated_sharpe.py</a></figcaption>
+      </figure>
+
+    <h3>如何运行 How to Run</h3>
+    <pre style="background:#f7f3f2;border:1px solid #e3e6ea;border-radius:8px;padding:14px;overflow-x:auto;font-size:13.5px"><code># 1) 安装依赖（Python 3.8+；本课程用 3.9 实测）
+pip install -r code/requirements.txt
+pip install -r code/lecture03/requirements.txt
+pip install -r code/lecture04/requirements.txt
+pip install -r code/lecture05/requirements.txt
+
+# 2) Lecture 2：数据类型样本（逐行英文注释）
+cd code
+python run_all.py
+
+# 3) Lecture 3：数据整备样本（逐行英文注释）
+cd lecture03
+python run_all.py
+
+# 4) Lecture 4：描述统计与可视化样本（逐行英文注释）
+cd ../lecture04
+python run_all.py
+
+# 5) Lecture 5：机器学习入门样本（逐行英文注释）
+cd ../lecture05
+python run_all.py
+
+# 6) Lecture 6：逻辑回归与线性分类器样本（逐行英文注释）
+cd ../lecture06
+python run_all.py
+
+# 7) Lecture 7：监督学习算法族样本（逐行英文注释）
+cd ../lecture07
+python run_all.py
+
+# 8) Lecture 8：无监督学习样本（逐行英文注释）
+cd ../lecture08
+python run_all.py
+
+# 9) Lecture 9：深度学习样本（逐行英文注释）
+cd ../lecture09
+python run_all.py
+
+# 10) Lecture 10：文本与 NLP 样本（逐行英文注释）
+cd ../lecture10
+python run_all.py
+
+# 15) Lecture 15：营销中的大数据样本（逐行英文注释）
+cd ../lecture15
+python run_all.py
+
+# 14) Lecture 14：国际贸易中的大数据样本（逐行英文注释）
+cd ../lecture14
+python run_all.py
+
+# 13) Lecture 13：金融中的大数据样本（逐行英文注释）
+cd ../lecture13
+python run_all.py
+
+# 12) Lecture 12：因果推断样本（逐行英文注释）
+cd ../lecture12
+python run_all.py
+
+# 11) Lecture 11：大语言模型样本（离线可跑，无需 Key）
+cd ../lecture11
+python run_all.py</code></pre>
+    <p class="note">八个讲次的随机种子都固定（L2 为 20260917、L3 为 20260317、L4 为 20260417、L5 为 20260506、L6 为 20260603、L7 为 20260708、L8 为 20260909、L9 为 20261010、L10 为 20261111、L15 为 20261216、L14 为 20270113、L13 为 20270220、L12 为 20270301、L11 为 20270210），
+       因此每次运行得到<b>完全相同</b>的样本与图片。Lecture 5 的梯度提升同时使用 XGBoost 与 LightGBM；
+       若未安装这两个包，程序会打印提示并跳过对应模型，其余流程不受影响。</p>
+
+    <h3>说明 Notes</h3>
+    <ul>
+      <li><b>逐行注释</b>：Lecture 2、Lecture 3 与 Lecture 4 的程序为<b>逐行英文注释</b>；
+          Lecture 5 的机器学习程序为<b>逐行英文注释</b>，便于与 scikit-learn 官方文档和英文术语对照；
+          Lecture 6 的线性模型程序同样是<b>逐行英文注释</b>，术语中英对照见
+          <a href="lecture-06.html#glossary">Lecture 6 术语表（79 条）</a>；
+          Lecture 7 的算法族程序也是<b>逐行英文注释</b>，术语见
+          <a href="lecture-07.html#glossary7">Lecture 7 术语表（72 条）</a>与
+          <a href="files/Glossary-L6-L7.docx">L6+L7 合并术语总表（151 条）</a>；
+          Lecture 8 的无监督程序也是<b>逐行英文注释</b>，术语见
+          <a href="lecture-08.html#glossary8">Lecture 8 术语表（72 条）</a>与
+          <a href="files/Glossary-L6-L8.docx">L6–L8 合并术语总表（223 条）</a>；
+          Lecture 9 的深度学习程序也是<b>逐行英文注释</b>，术语见
+          <a href="lecture-09.html#glossary9">Lecture 9 术语表（77 条）</a>与
+          <a href="files/Glossary-L6-L9.docx">L6–L9 合并术语总表（300 条）</a>；
+          Lecture 10 的文本程序同样是<b>逐行英文注释</b>，术语见
+          <a href="lecture-10.html#glossary10">Lecture 10 术语表（81 条）</a>与
+          <a href="files/Glossary-L6-L10.docx">L6–L10 合并术语总表（381 条）</a>；
+          Lecture 15 的营销程序同样是<b>逐行英文注释</b>，术语见
+          <a href="lecture-15.html#glossary15">Lecture 15 术语表（85 条）</a>；
+          Lecture 14 的贸易程序同样是<b>逐行英文注释</b>，术语见
+          <a href="lecture-14.html#glossary14">Lecture 14 术语表（84 条）</a>；
+          Lecture 13 的金融程序同样是<b>逐行英文注释</b>，术语见
+          <a href="lecture-13.html#glossary13">Lecture 13 术语表（82 条）</a>；
+          Lecture 12 的因果程序同样是<b>逐行英文注释</b>，术语见
+          <a href="lecture-12.html#glossary12">Lecture 12 术语表（84 条）</a>；
+          Lecture 11 的大模型程序<b>不需要 API Key</b>（本地 <code>LocalChatModel</code>），术语见
+          <a href="lecture-11.html#glossary11">Lecture 11 术语表（81 条）</a>；
+          全课合并版见 <a href="files/Glossary-L6-L15.docx">L6–L15 跨讲总表（797 条）</a>。</li>
+      <li><b>数据来源</b>：全部样本由程序<b>合成</b>（模拟订单、客户、收入、城市面板、语料、网络等），不包含任何真实个人数据，可自由用于教学与项目 1；</li>
+      <li><b>与课件对应</b>：L2 图片对应第 10、12、13、15–20、23 帧；L3 图片对应第 15、22、29、30、38、41、46、52、57、62、68、72 帧；</li>
+      <li><b>拓展建议</b>：把 <code>l3_01_quality_profile.py</code> 的数据源换成你自己的表，即可直接得到项目 1 所需的数据质量报告。</li>
+    </ul>
+  </div>
+</main>
+
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h5>大数据分析［2026 国际商务］</h5>
+        <p style="margin:.3em 0;color:#c9d2dc">Big Data Analytics · 2026 秋季学期</p>
+        <p style="margin:.3em 0;color:#c9d2dc">深圳大学 Shenzhen University</p>
+      </div>
+      <div>
+        <h5>快速链接</h5>
+        <ul>
+          <li><a href="syllabus.html">课程大纲 Syllabus</a></li>
+          <li><a href="lecture-01.html">第一章课件（Lecture 1）</a></li>
+          <li><a href="lecture-02.html">第二章课件（Lecture 2 Data Sourcing）</a></li>
+          <li><a href="lecture-03.html">第三章课件（Lecture 3 Data Preparation）</a></li>
+          <li><a href="lecture-04.html">第四章课件（Lecture 4 Data Description and Visualization）</a></li>
+          <li><a href="lecture-05.html">第五章课件（Lecture 5 Introduction to Machine Learning）</a></li>
+          <li><a href="lecture-06.html">第六章课件（Lecture 6 Logistic Regression and Linear Classifier）</a></li>
+          <li><a href="lecture-07.html">第七章课件（Lecture 7 Supervised Learning Algorithms）</a></li>
+          <li><a href="lecture-08.html">第八章课件（Lecture 8 Unsupervised Learning）</a></li>
+          <li><a href="lecture-09.html">第九章课件（Lecture 9 Deep Learning in Business Analytics）</a></li>
+          <li><a href="lecture-10.html">第十章课件（Lecture 10 Text Data and Natural Language Processing）</a></li>
+          <li><a href="lecture-11.html">第十一章课件（Lecture 11 ChatGPT and LLMs）</a></li>
+          <li><a href="lecture-12.html">第十二章课件（Lecture 12 Causal Inference）</a></li>
+          <li><a href="lecture-13.html">第十三章课件（Lecture 13 Big Data in Finance）</a></li>
+          <li><a href="lecture-14.html">第十四章课件（Lecture 14 Big Data in International Trade）</a></li>
+          <li><a href="lecture-15.html">第十五章课件（Lecture 15 Big Data in Marketing）</a></li>
+          <li><a href="projects.html">课程项目指南与评分规则</a></li>
+          <li><a href="code.html">样本数据与可视化程序</a></li>
+          <li><a href="files/Syllabus-Big-Data-Analytics-2026.pdf">大纲 PDF</a></li>
+          <li><a href="files/Syllabus-Big-Data-Analytics-2026.docx">大纲 Word</a></li>
+          <li><a href="files/Course-Projects-2026-Guidelines.docx">项目指南 Word</a></li>
+          <li><a href="files/Course-Projects-2026-Guidelines.pdf">项目指南 PDF</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>联系 Contact</h5>
+        <ul>
+          <li>戴谢尔 (Xieer Dai, David)</li>
+          <li><a href="mailto:Xieer.dai@szu.edu.cn">Xieer.dai@szu.edu.cn</a></li>
+          <li>办公室：1310 明德楼（答疑预约制）</li>
+          <li>上课：星期四 11–12 节 · 四方楼南 209</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine">
+      课程主页 <a href="https://elysium4eva.github.io/bigdata">elysium4eva.github.io/bigdata</a> ·
+      GitHub <a href="https://github.com/elysium4eva">@elysium4eva</a> ·
+      课件采用 LaTeX Beamer（深圳大学主题）制作 ·
+      最后更新 2026-09-23
+    </div>
+  </div>
+</footer>
+</body>
+</html>

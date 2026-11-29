@@ -1,0 +1,1 @@
+.card .row:first-child { border-bottom: 1rpx solid #eef1f5; }

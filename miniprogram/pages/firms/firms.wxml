@@ -1,0 +1,34 @@
+<view class="page">
+  <view class="hero">
+    <text class="t">三家样例企业 · 端到端报告</text>
+    <text class="s">公开知名企业 · 跨行业 · 综合分 = 所选重点市场 5 维等权平均</text>
+  </view>
+
+  <view class="readbar">
+    <text class="li">· 分数越高 = 本批 8 国中相对越不利；仅为相对排序演示。</text>
+    <text class="li">· 企业信息为公开常识级描述，仅用于口径演示。</text>
+    <text class="li">· 关注提示由分数机械映射，不含具体法律结论、处罚事实或未核实数字。</text>
+  </view>
+
+  <view class="card" wx:for="{{firms}}" wx:key="key">
+    <view class="row">
+      <text style="font-weight:600;color:#1d3c6e">{{item.name}}</text>
+      <text style="font-size:40rpx;font-weight:600;color:#1d3c6e">{{item.overallText}}</text>
+    </view>
+    <text class="small muted">{{item.industry}}｜{{item.scope}}</text>
+    <text class="small" style="display:block;margin-top:12rpx">重点市场：{{item.marketText}}</text>
+    <text class="small muted" style="display:block;margin-top:8rpx">重点维度：{{item.topics}}</text>
+    <view class="row" style="margin-top:12rpx">
+      <text class="small muted">最高维度 {{item.topDim}}</text>
+      <text class="small" data-iso="{{item.firstIso}}" bindtap="goCountry">查看 {{item.firstMarket}} 明细 ›</text>
+    </view>
+  </view>
+
+  <view class="note">
+    横向对比：三家综合分接近，说明当前 5 维口径的区分度有限；这一观察应写进报告「局限与稳健性」，由本人判断是否调整口径。教学演示，不构成法律意见或可对外发布的风险评级。
+  </view>
+  <view class="navbtns" style="margin-top:20rpx">
+    <view class="navbtn" bindtap="goIndex">返回地图</view>
+    <view class="navbtn" bindtap="goAbout">方法与证据</view>
+  </view>
+</view>

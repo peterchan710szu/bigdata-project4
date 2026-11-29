@@ -1,0 +1,19 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/detail/detail",
+    "pages/firms/firms",
+    "pages/about/about",
+    "pages/watch/watch"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#1d3c6e",
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "出海合规风险平台",
+    "backgroundColor": "#f4f6fa",
+    "backgroundTextStyle": "light",
+    "enablePullDownRefresh": false
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

@@ -1,0 +1,276 @@
+{
+  "meta": {
+    "fetch_at": "2026-11-09 11:36:17 UTC",
+    "endpoint": "https://comtradeapi.un.org/public/v1/preview/C/A/HS",
+    "source_citation": "Source: UN Comtrade.",
+    "source_home": "https://comtradeplus.un.org/",
+    "license_note": "UN Comtrade 数据版权归联合国统计司（UNSD）。按其 Policy on use and re-dissemination 与 Re-dissemination of data：允许在少量表格 / 图表 / 可视化中发表有限量数据（含教学、非商业用途，无需另行许可），须标注 'Source: UN Comtrade.'；不得整体再分发原始数据集。本文件只存 8 国 × 3 年汇总数值与请求元数据。",
+    "scope": "reporter=156 中国 / flow=X 出口 / cmd=TOTAL / HS(H6) / 年度 / partner2=0 / customs=C00 / mot=0 / primaryValue=USD FOB",
+    "caveats": [
+      "海关总署 stats.customs.gov.cn 实测 HTTP 412（反爬），未取得数据；按本人授权改用 UN Comtrade 替代，不混用两套统计口径。",
+      "UN Comtrade 公开预览端点单次只允许 1 个 period；多伙伴用逗号列表，逐年分开请求。",
+      "API 返回 isReported=false / isAggregate=true，为 Comtrade 聚合口径，与中国海关直接上报口径可能不一致；仅用于选国的相对规模说明，不作为精确贸易统计对外引用。",
+      "2025 年度值可能随各国报送继续修订；已同时保留 2023–2025 三年序列便于核对。",
+      "中国→印度（partnerCode=356）在预览端点 2023/2024/2025 逐年返回 count=0，镜像口径（印度上报自中国进口）亦无数据；该国份额留空，不填造数字。"
+    ],
+    "customs_probe": {
+      "url": "http://stats.customs.gov.cn/",
+      "http": "412"
+    }
+  },
+  "years": {
+    "2023": {
+      "world_usd": 3379747834884.0,
+      "partners": {
+        "USA": {
+          "name": "美国",
+          "comtrade_code": "842",
+          "usd": 501220722660.0,
+          "share_pct": 14.83
+        },
+        "DEU": {
+          "name": "德国",
+          "comtrade_code": "276",
+          "usd": 100565204356.0,
+          "share_pct": 2.98
+        },
+        "VNM": {
+          "name": "越南",
+          "comtrade_code": "704",
+          "usd": 137607205249.0,
+          "share_pct": 4.07
+        },
+        "IND": {
+          "name": "印度",
+          "comtrade_code": "356",
+          "usd": null,
+          "share_pct": null
+        },
+        "BRA": {
+          "name": "巴西",
+          "comtrade_code": "076",
+          "usd": 59105409511.0,
+          "share_pct": 1.75
+        },
+        "ARE": {
+          "name": "阿联酋",
+          "comtrade_code": "784",
+          "usd": 55683130074.0,
+          "share_pct": 1.65
+        },
+        "MEX": {
+          "name": "墨西哥",
+          "comtrade_code": "484",
+          "usd": 81463411165.0,
+          "share_pct": 2.41
+        },
+        "RUS": {
+          "name": "俄罗斯",
+          "comtrade_code": "643",
+          "usd": 110935409106.0,
+          "share_pct": 3.28
+        }
+      }
+    },
+    "2024": {
+      "world_usd": 3576543293842.0,
+      "partners": {
+        "USA": {
+          "name": "美国",
+          "comtrade_code": "842",
+          "usd": 525648764497.0,
+          "share_pct": 14.7
+        },
+        "DEU": {
+          "name": "德国",
+          "comtrade_code": "276",
+          "usd": 107059114975.0,
+          "share_pct": 2.99
+        },
+        "VNM": {
+          "name": "越南",
+          "comtrade_code": "704",
+          "usd": 161851260645.0,
+          "share_pct": 4.53
+        },
+        "IND": {
+          "name": "印度",
+          "comtrade_code": "356",
+          "usd": null,
+          "share_pct": null
+        },
+        "BRA": {
+          "name": "巴西",
+          "comtrade_code": "076",
+          "usd": 72073827084.0,
+          "share_pct": 2.02
+        },
+        "ARE": {
+          "name": "阿联酋",
+          "comtrade_code": "784",
+          "usd": 65592681317.0,
+          "share_pct": 1.83
+        },
+        "MEX": {
+          "name": "墨西哥",
+          "comtrade_code": "484",
+          "usd": 90229344099.0,
+          "share_pct": 2.52
+        },
+        "RUS": {
+          "name": "俄罗斯",
+          "comtrade_code": "643",
+          "usd": 115275861485.0,
+          "share_pct": 3.22
+        }
+      }
+    },
+    "2025": {
+      "world_usd": 3776380766122.0,
+      "partners": {
+        "USA": {
+          "name": "美国",
+          "comtrade_code": "842",
+          "usd": 420998963675.0,
+          "share_pct": 11.15
+        },
+        "DEU": {
+          "name": "德国",
+          "comtrade_code": "276",
+          "usd": 118302858287.0,
+          "share_pct": 3.13
+        },
+        "VNM": {
+          "name": "越南",
+          "comtrade_code": "704",
+          "usd": 198629477120.0,
+          "share_pct": 5.26
+        },
+        "IND": {
+          "name": "印度",
+          "comtrade_code": "356",
+          "usd": null,
+          "share_pct": null
+        },
+        "BRA": {
+          "name": "巴西",
+          "comtrade_code": "076",
+          "usd": 71604384689.0,
+          "share_pct": 1.9
+        },
+        "ARE": {
+          "name": "阿联酋",
+          "comtrade_code": "784",
+          "usd": 72902934584.0,
+          "share_pct": 1.93
+        },
+        "MEX": {
+          "name": "墨西哥",
+          "comtrade_code": "484",
+          "usd": 89190202227.0,
+          "share_pct": 2.36
+        },
+        "RUS": {
+          "name": "俄罗斯",
+          "comtrade_code": "643",
+          "usd": 103457523832.0,
+          "share_pct": 2.74
+        }
+      }
+    }
+  },
+  "india_checks": [
+    {
+      "year": "2023",
+      "http": "200",
+      "count": 0,
+      "rows": 0,
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=156&period=2023&partnerCode=356&cmdCode=TOTAL&flowCode=X&partner2Code=0&customsCode=C00&motCode=0&maxRecords=50"
+    },
+    {
+      "year": "2024",
+      "http": "200",
+      "count": 0,
+      "rows": 0,
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=156&period=2024&partnerCode=356&cmdCode=TOTAL&flowCode=X&partner2Code=0&customsCode=C00&motCode=0&maxRecords=50"
+    },
+    {
+      "year": "2025",
+      "http": "200",
+      "count": 0,
+      "rows": 0,
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=156&period=2025&partnerCode=356&cmdCode=TOTAL&flowCode=X&partner2Code=0&customsCode=C00&motCode=0&maxRecords=50"
+    }
+  ],
+  "raw_requests": [
+    {
+      "year": "2023",
+      "http": "200",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=156&period=2023&partnerCode=0,842,276,704,356,076,784,484,643&cmdCode=TOTAL&flowCode=X&partner2Code=0&customsCode=C00&motCode=0&maxRecords=50",
+      "count": 8,
+      "error": "",
+      "returned_codes": [
+        "000",
+        "076",
+        "276",
+        "484",
+        "643",
+        "704",
+        "784",
+        "842"
+      ]
+    },
+    {
+      "year": "2024",
+      "http": "200",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=156&period=2024&partnerCode=0,842,276,704,356,076,784,484,643&cmdCode=TOTAL&flowCode=X&partner2Code=0&customsCode=C00&motCode=0&maxRecords=50",
+      "count": 8,
+      "error": "",
+      "returned_codes": [
+        "000",
+        "076",
+        "276",
+        "484",
+        "643",
+        "704",
+        "784",
+        "842"
+      ]
+    },
+    {
+      "year": "2025",
+      "http": "200",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=156&period=2025&partnerCode=0,842,276,704,356,076,784,484,643&cmdCode=TOTAL&flowCode=X&partner2Code=0&customsCode=C00&motCode=0&maxRecords=50",
+      "count": 8,
+      "error": "",
+      "returned_codes": [
+        "000",
+        "076",
+        "276",
+        "484",
+        "643",
+        "704",
+        "784",
+        "842"
+      ]
+    }
+  ],
+  "summary": {
+    "latest_year": "2025",
+    "world_usd": 3776380766122.0,
+    "covered": [
+      "USA",
+      "DEU",
+      "VNM",
+      "BRA",
+      "ARE",
+      "MEX",
+      "RUS"
+    ],
+    "missing": [
+      "IND"
+    ],
+    "covered_sum_usd": 1075086344414.0,
+    "covered_share_pct": 28.47
+  }
+}

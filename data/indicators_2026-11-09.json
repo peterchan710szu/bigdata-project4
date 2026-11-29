@@ -1,0 +1,826 @@
+{
+  "fetched_at": "2026-11-09 13:59:10 +0800",
+  "purpose": "评分台账底层数据；数值来自真实 HTTP 请求，无推测值",
+  "countries": [
+    {
+      "name_zh": "美国",
+      "iso3": "USA"
+    },
+    {
+      "name_zh": "德国",
+      "iso3": "DEU"
+    },
+    {
+      "name_zh": "越南",
+      "iso3": "VNM"
+    },
+    {
+      "name_zh": "印度",
+      "iso3": "IND"
+    },
+    {
+      "name_zh": "巴西",
+      "iso3": "BRA"
+    },
+    {
+      "name_zh": "阿联酋",
+      "iso3": "ARE"
+    },
+    {
+      "name_zh": "墨西哥",
+      "iso3": "MEX"
+    },
+    {
+      "name_zh": "俄罗斯",
+      "iso3": "RUS"
+    }
+  ],
+  "worldbank": {
+    "base_url": "https://api.worldbank.org/v2/country/{iso}/indicator/{ind}?format=json&per_page=200&date=2015:2025",
+    "lastupdated": "2026-10-08",
+    "indicators": {
+      "SP.POP.TOTL": {
+        "name_zh": "总人口",
+        "unit": "人",
+        "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/SP.POP.TOTL?format=json&per_page=200&date=2015:2025",
+        "transport": "urllib"
+      },
+      "NY.GDP.MKTP.CD": {
+        "name_zh": "GDP（现价美元）",
+        "unit": "美元",
+        "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NY.GDP.MKTP.CD?format=json&per_page=200&date=2015:2025",
+        "transport": "urllib"
+      },
+      "BN.KLT.DINV.CD": {
+        "name_zh": "外国直接投资净流入（BoP）",
+        "unit": "美元",
+        "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BN.KLT.DINV.CD?format=json&per_page=200&date=2015:2025",
+        "transport": "urllib"
+      },
+      "NE.TRD.GNFS.ZS": {
+        "name_zh": "货物与服务贸易占 GDP 比重",
+        "unit": "%",
+        "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=200&date=2015:2025",
+        "transport": "urllib"
+      },
+      "FP.CPI.TOTL.ZG": {
+        "name_zh": "CPI 年通胀率",
+        "unit": "%",
+        "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/FP.CPI.TOTL.ZG?format=json&per_page=200&date=2015:2025",
+        "transport": "urllib"
+      },
+      "SL.UEM.TOTL.ZS": {
+        "name_zh": "失业率（ILO 估计）",
+        "unit": "%",
+        "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/SL.UEM.TOTL.ZS?format=json&per_page=200&date=2015:2025",
+        "transport": "urllib"
+      },
+      "PA.NUS.FCRF": {
+        "name_zh": "官方汇率（本币/美元）",
+        "unit": "本币/美元",
+        "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/PA.NUS.FCRF?format=json&per_page=200&date=2015:2025",
+        "transport": "urllib"
+      },
+      "BX.KLT.DINV.WD.GD.ZS": {
+        "name_zh": "FDI 净流入占 GDP 比重",
+        "unit": "%",
+        "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=200&date=2015:2025",
+        "transport": "urllib"
+      }
+    },
+    "records": [
+      {
+        "iso3": "ARE",
+        "indicator": "SP.POP.TOTL",
+        "indicator_name": "总人口",
+        "unit": "人",
+        "year": "2025",
+        "value": 11513149,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/SP.POP.TOTL?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "BRA",
+        "indicator": "SP.POP.TOTL",
+        "indicator_name": "总人口",
+        "unit": "人",
+        "year": "2025",
+        "value": 212812405,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/SP.POP.TOTL?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "DEU",
+        "indicator": "SP.POP.TOTL",
+        "indicator_name": "总人口",
+        "unit": "人",
+        "year": "2025",
+        "value": 83491249,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/SP.POP.TOTL?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "IND",
+        "indicator": "SP.POP.TOTL",
+        "indicator_name": "总人口",
+        "unit": "人",
+        "year": "2025",
+        "value": 1463865525,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/SP.POP.TOTL?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "MEX",
+        "indicator": "SP.POP.TOTL",
+        "indicator_name": "总人口",
+        "unit": "人",
+        "year": "2025",
+        "value": 131946900,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/SP.POP.TOTL?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "RUS",
+        "indicator": "SP.POP.TOTL",
+        "indicator_name": "总人口",
+        "unit": "人",
+        "year": "2025",
+        "value": 143513328,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/SP.POP.TOTL?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "USA",
+        "indicator": "SP.POP.TOTL",
+        "indicator_name": "总人口",
+        "unit": "人",
+        "year": "2025",
+        "value": 341784857,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/SP.POP.TOTL?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "VNM",
+        "indicator": "SP.POP.TOTL",
+        "indicator_name": "总人口",
+        "unit": "人",
+        "year": "2025",
+        "value": 101598527,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/SP.POP.TOTL?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "ARE",
+        "indicator": "NY.GDP.MKTP.CD",
+        "indicator_name": "GDP（现价美元）",
+        "unit": "美元",
+        "year": "2024",
+        "value": 552324919095.872,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NY.GDP.MKTP.CD?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "BRA",
+        "indicator": "NY.GDP.MKTP.CD",
+        "indicator_name": "GDP（现价美元）",
+        "unit": "美元",
+        "year": "2025",
+        "value": 2279920092492.13,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NY.GDP.MKTP.CD?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "DEU",
+        "indicator": "NY.GDP.MKTP.CD",
+        "indicator_name": "GDP（现价美元）",
+        "unit": "美元",
+        "year": "2025",
+        "value": 5050922925047.05,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NY.GDP.MKTP.CD?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "IND",
+        "indicator": "NY.GDP.MKTP.CD",
+        "indicator_name": "GDP（现价美元）",
+        "unit": "美元",
+        "year": "2025",
+        "value": 3956067115771.63,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NY.GDP.MKTP.CD?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "MEX",
+        "indicator": "NY.GDP.MKTP.CD",
+        "indicator_name": "GDP（现价美元）",
+        "unit": "美元",
+        "year": "2025",
+        "value": 1832641364775.52,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NY.GDP.MKTP.CD?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "RUS",
+        "indicator": "NY.GDP.MKTP.CD",
+        "indicator_name": "GDP（现价美元）",
+        "unit": "美元",
+        "year": "2025",
+        "value": 2561310169358.74,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NY.GDP.MKTP.CD?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "USA",
+        "indicator": "NY.GDP.MKTP.CD",
+        "indicator_name": "GDP（现价美元）",
+        "unit": "美元",
+        "year": "2025",
+        "value": 30769700000000,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NY.GDP.MKTP.CD?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "VNM",
+        "indicator": "NY.GDP.MKTP.CD",
+        "indicator_name": "GDP（现价美元）",
+        "unit": "美元",
+        "year": "2025",
+        "value": 514697215165.065,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NY.GDP.MKTP.CD?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "ARE",
+        "indicator": "BN.KLT.DINV.CD",
+        "indicator_name": "外国直接投资净流入（BoP）",
+        "unit": "美元",
+        "year": "2025",
+        "value": 15109979577.9442,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BN.KLT.DINV.CD?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "BRA",
+        "indicator": "BN.KLT.DINV.CD",
+        "indicator_name": "外国直接投资净流入（BoP）",
+        "unit": "美元",
+        "year": "2025",
+        "value": -47500511485.57,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BN.KLT.DINV.CD?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "DEU",
+        "indicator": "BN.KLT.DINV.CD",
+        "indicator_name": "外国直接投资净流入（BoP）",
+        "unit": "美元",
+        "year": "2025",
+        "value": 12935546500.4321,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BN.KLT.DINV.CD?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "IND",
+        "indicator": "BN.KLT.DINV.CD",
+        "indicator_name": "外国直接投资净流入（BoP）",
+        "unit": "美元",
+        "year": "2025",
+        "value": -2584699798.01102,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BN.KLT.DINV.CD?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "MEX",
+        "indicator": "BN.KLT.DINV.CD",
+        "indicator_name": "外国直接投资净流入（BoP）",
+        "unit": "美元",
+        "year": "2025",
+        "value": -31603016285,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BN.KLT.DINV.CD?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "RUS",
+        "indicator": "BN.KLT.DINV.CD",
+        "indicator_name": "外国直接投资净流入（BoP）",
+        "unit": "美元",
+        "year": "2025",
+        "value": -16592410000,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BN.KLT.DINV.CD?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "USA",
+        "indicator": "BN.KLT.DINV.CD",
+        "indicator_name": "外国直接投资净流入（BoP）",
+        "unit": "美元",
+        "year": "2025",
+        "value": 82578000000,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BN.KLT.DINV.CD?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "VNM",
+        "indicator": "BN.KLT.DINV.CD",
+        "indicator_name": "外国直接投资净流入（BoP）",
+        "unit": "美元",
+        "year": "2025",
+        "value": -21290000000,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BN.KLT.DINV.CD?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "ARE",
+        "indicator": "NE.TRD.GNFS.ZS",
+        "indicator_name": "货物与服务贸易占 GDP 比重",
+        "unit": "%",
+        "year": "2023",
+        "value": 199.044950127107,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "BRA",
+        "indicator": "NE.TRD.GNFS.ZS",
+        "indicator_name": "货物与服务贸易占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 35.2914822615074,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "DEU",
+        "indicator": "NE.TRD.GNFS.ZS",
+        "indicator_name": "货物与服务贸易占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 78.5128112199127,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "IND",
+        "indicator": "NE.TRD.GNFS.ZS",
+        "indicator_name": "货物与服务贸易占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 46.2682006859907,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "MEX",
+        "indicator": "NE.TRD.GNFS.ZS",
+        "indicator_name": "货物与服务贸易占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 79.9239525815655,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "RUS",
+        "indicator": "NE.TRD.GNFS.ZS",
+        "indicator_name": "货物与服务贸易占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 33.7100508676248,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "USA",
+        "indicator": "NE.TRD.GNFS.ZS",
+        "indicator_name": "货物与服务贸易占 GDP 比重",
+        "unit": "%",
+        "year": "2024",
+        "value": 25.0160172978284,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "VNM",
+        "indicator": "NE.TRD.GNFS.ZS",
+        "indicator_name": "货物与服务贸易占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 190.336808817292,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "ARE",
+        "indicator": "FP.CPI.TOTL.ZG",
+        "indicator_name": "CPI 年通胀率",
+        "unit": "%",
+        "year": "2025",
+        "value": 1.250865245598,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/FP.CPI.TOTL.ZG?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "BRA",
+        "indicator": "FP.CPI.TOTL.ZG",
+        "indicator_name": "CPI 年通胀率",
+        "unit": "%",
+        "year": "2025",
+        "value": 5.01675279604836,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/FP.CPI.TOTL.ZG?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "DEU",
+        "indicator": "FP.CPI.TOTL.ZG",
+        "indicator_name": "CPI 年通胀率",
+        "unit": "%",
+        "year": "2025",
+        "value": 2.17178770949721,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/FP.CPI.TOTL.ZG?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "IND",
+        "indicator": "FP.CPI.TOTL.ZG",
+        "indicator_name": "CPI 年通胀率",
+        "unit": "%",
+        "year": "2025",
+        "value": 2.39884954182294,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/FP.CPI.TOTL.ZG?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "MEX",
+        "indicator": "FP.CPI.TOTL.ZG",
+        "indicator_name": "CPI 年通胀率",
+        "unit": "%",
+        "year": "2025",
+        "value": 3.80957950037393,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/FP.CPI.TOTL.ZG?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "RUS",
+        "indicator": "FP.CPI.TOTL.ZG",
+        "indicator_name": "CPI 年通胀率",
+        "unit": "%",
+        "year": "2025",
+        "value": 8.71986939402666,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/FP.CPI.TOTL.ZG?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "USA",
+        "indicator": "FP.CPI.TOTL.ZG",
+        "indicator_name": "CPI 年通胀率",
+        "unit": "%",
+        "year": "2024",
+        "value": 2.94952520485207,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/FP.CPI.TOTL.ZG?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "VNM",
+        "indicator": "FP.CPI.TOTL.ZG",
+        "indicator_name": "CPI 年通胀率",
+        "unit": "%",
+        "year": "2025",
+        "value": 3.30999314219739,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/FP.CPI.TOTL.ZG?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "ARE",
+        "indicator": "SL.UEM.TOTL.ZS",
+        "indicator_name": "失业率（ILO 估计）",
+        "unit": "%",
+        "year": "2025",
+        "value": 2.174,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/SL.UEM.TOTL.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "BRA",
+        "indicator": "SL.UEM.TOTL.ZS",
+        "indicator_name": "失业率（ILO 估计）",
+        "unit": "%",
+        "year": "2025",
+        "value": 5.97,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/SL.UEM.TOTL.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "DEU",
+        "indicator": "SL.UEM.TOTL.ZS",
+        "indicator_name": "失业率（ILO 估计）",
+        "unit": "%",
+        "year": "2025",
+        "value": 3.711,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/SL.UEM.TOTL.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "IND",
+        "indicator": "SL.UEM.TOTL.ZS",
+        "indicator_name": "失业率（ILO 估计）",
+        "unit": "%",
+        "year": "2025",
+        "value": 4.219,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/SL.UEM.TOTL.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "MEX",
+        "indicator": "SL.UEM.TOTL.ZS",
+        "indicator_name": "失业率（ILO 估计）",
+        "unit": "%",
+        "year": "2025",
+        "value": 2.673,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/SL.UEM.TOTL.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "RUS",
+        "indicator": "SL.UEM.TOTL.ZS",
+        "indicator_name": "失业率（ILO 估计）",
+        "unit": "%",
+        "year": "2025",
+        "value": 2.133,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/SL.UEM.TOTL.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "USA",
+        "indicator": "SL.UEM.TOTL.ZS",
+        "indicator_name": "失业率（ILO 估计）",
+        "unit": "%",
+        "year": "2025",
+        "value": 4.198,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/SL.UEM.TOTL.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "VNM",
+        "indicator": "SL.UEM.TOTL.ZS",
+        "indicator_name": "失业率（ILO 估计）",
+        "unit": "%",
+        "year": "2025",
+        "value": 1.523,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/SL.UEM.TOTL.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "ARE",
+        "indicator": "PA.NUS.FCRF",
+        "indicator_name": "官方汇率（本币/美元）",
+        "unit": "本币/美元",
+        "year": "2025",
+        "value": 3.6725,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/PA.NUS.FCRF?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "BRA",
+        "indicator": "PA.NUS.FCRF",
+        "indicator_name": "官方汇率（本币/美元）",
+        "unit": "本币/美元",
+        "year": "2025",
+        "value": 5.58728623856661,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/PA.NUS.FCRF?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "DEU",
+        "indicator": "PA.NUS.FCRF",
+        "indicator_name": "官方汇率（本币/美元）",
+        "unit": "本币/美元",
+        "year": "2025",
+        "value": 0.88496895841236,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/PA.NUS.FCRF?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "IND",
+        "indicator": "PA.NUS.FCRF",
+        "indicator_name": "官方汇率（本币/美元）",
+        "unit": "本币/美元",
+        "year": "2025",
+        "value": 87.1584483507393,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/PA.NUS.FCRF?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "MEX",
+        "indicator": "PA.NUS.FCRF",
+        "indicator_name": "官方汇率（本币/美元）",
+        "unit": "本币/美元",
+        "year": "2025",
+        "value": 19.2375083333333,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/PA.NUS.FCRF?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "RUS",
+        "indicator": "PA.NUS.FCRF",
+        "indicator_name": "官方汇率（本币/美元）",
+        "unit": "本币/美元",
+        "year": "2025",
+        "value": 83.6525,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/PA.NUS.FCRF?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "USA",
+        "indicator": "PA.NUS.FCRF",
+        "indicator_name": "官方汇率（本币/美元）",
+        "unit": "本币/美元",
+        "year": "2025",
+        "value": 1,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/PA.NUS.FCRF?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "VNM",
+        "indicator": "PA.NUS.FCRF",
+        "indicator_name": "官方汇率（本币/美元）",
+        "unit": "本币/美元",
+        "year": "2024",
+        "value": 24164.8858333333,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/PA.NUS.FCRF?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "ARE",
+        "indicator": "BX.KLT.DINV.WD.GD.ZS",
+        "indicator_name": "FDI 净流入占 GDP 比重",
+        "unit": "%",
+        "year": "2024",
+        "value": 8.26177302526361,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "BRA",
+        "indicator": "BX.KLT.DINV.WD.GD.ZS",
+        "indicator_name": "FDI 净流入占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 3.40696865505948,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "DEU",
+        "indicator": "BX.KLT.DINV.WD.GD.ZS",
+        "indicator_name": "FDI 净流入占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 1.88462297077009,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "IND",
+        "indicator": "BX.KLT.DINV.WD.GD.ZS",
+        "indicator_name": "FDI 净流入占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 1.03111732367627,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "MEX",
+        "indicator": "BX.KLT.DINV.WD.GD.ZS",
+        "indicator_name": "FDI 净流入占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 2.43265355818599,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "RUS",
+        "indicator": "BX.KLT.DINV.WD.GD.ZS",
+        "indicator_name": "FDI 净流入占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 0.434796227853504,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "USA",
+        "indicator": "BX.KLT.DINV.WD.GD.ZS",
+        "indicator_name": "FDI 净流入占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 0.997793283652424,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      },
+      {
+        "iso3": "VNM",
+        "indicator": "BX.KLT.DINV.WD.GD.ZS",
+        "indicator_name": "FDI 净流入占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 4.27241480079657,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=200&date=2015:2025",
+        "api_lastupdated": "2026-10-08"
+      }
+    ],
+    "errors": []
+  },
+  "mofcom": {
+    "url": "https://trb.mofcom.gov.cn/index.html",
+    "errors": [],
+    "transport": "curl",
+    "urllib_error": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1032)>",
+    "bytes": 29283,
+    "last_modified": "",
+    "keyword_hits": {
+      "反倾销": 20,
+      "反补贴": 5,
+      "保障措施": 6,
+      "2026": 47,
+      "公告": 10,
+      "调查": 35
+    },
+    "country_hits": {
+      "美国": 12,
+      "德国": 0,
+      "越南": 3,
+      "印度": 2,
+      "巴西": 3,
+      "阿联酋": 0,
+      "墨西哥": 2,
+      "俄罗斯": 0
+    },
+    "note": "仅首页样本，不代表全量公告库；用于演示「文本 → 数值」链路，不作风险结论"
+  }
+}

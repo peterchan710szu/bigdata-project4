@@ -1,0 +1,37 @@
+<view class="page">
+  <view class="hero">
+    <text class="t">{{country.name}} · 五维风险明细</text>
+    <text class="s">{{country.iso3}} · {{country.capital}} · 综合分 {{overallText}} / 100（{{country.n}} 维有效）</text>
+  </view>
+
+  <view class="card">
+    <picker mode="selector" range="{{countryNames}}" value="{{pickIndex}}" bindchange="onPick">
+      <view class="btn-main">切换目标市场：{{country.name}}</view>
+    </picker>
+  </view>
+
+  <view class="readbar">
+    <text class="li">· 分数越高 = 本批 8 国中相对越不利；0 = 最有利，100 = 最不利。</text>
+    <text class="li">· 点任意维度展开「原始值 → min/max → 方向 → 得分」的完整复算过程。</text>
+    <text class="li">· NA = 该国无数据，不等于 0 分。</text>
+  </view>
+
+  <view class="card" wx:for="{{rows}}" wx:key="dim">
+    <view class="row" data-i="{{index}}" bindtap="toggle">
+      <text>{{item.dim}}</text>
+      <text style="color:{{item.color}};font-weight:600">{{item.scoreText}} 分</text>
+    </view>
+    <text class="small muted">{{item.hint}}</text>
+    <view wx:if="{{item.open}}" class="calcbox">
+      <text class="calc">{{item.calc}}</text>
+    </view>
+  </view>
+
+  <view class="note">
+    口径、方向与权重已定稿；所有指标为公开代理变量，不是法律风险的直接度量，不构成法律意见。
+  </view>
+  <view class="navbtns" style="margin-top:20rpx">
+    <view class="navbtn" bindtap="goIndex">返回地图</view>
+    <view class="navbtn" bindtap="goFirms">样例企业</view>
+  </view>
+</view>

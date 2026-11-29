@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-11-09T06:39:40.706784+00:00",
+  "snapshot": "20261109T063940Z.json",
+  "baseline": "20261109T063831Z.json",
+  "key_count": 148,
+  "diff": {
+    "added": {},
+    "removed": {},
+    "changed": {}
+  },
+  "replay_summary": {
+    "announcement_days": 44,
+    "opensanctions_delta": {
+      "DEL": 1,
+      "ADD": 1,
+      "MOD": 1
+    }
+  }
+}

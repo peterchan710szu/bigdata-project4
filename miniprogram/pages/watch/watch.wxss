@@ -1,0 +1,6 @@
+.wrow{display:flex;justify-content:space-between;align-items:flex-start;padding:18rpx 0;border-bottom:1rpx solid #eef1f5;gap:16rpx}
+.wrow:last-child{border-bottom:0}
+.wleft{flex:1;min-width:0}
+.wname{font-size:27rpx;font-weight:600;color:#1c2733}
+.wright{text-align:right;flex-shrink:0}
+.wtot{font-size:34rpx;font-weight:700;display:block;line-height:1.3}

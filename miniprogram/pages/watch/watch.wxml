@@ -1,0 +1,47 @@
+<view class="page">
+  <view class="hero">
+    <text class="t">扩展观察 · {{meta.count}} 国风险线索</text>
+    <text class="s">OpenSanctions 三大清单官方 statistics.json · 抓取 {{meta.fetched}}</text>
+    <text class="s">计数线索，非 0–100 评分；不进 8 国 × 5 维台账</text>
+  </view>
+
+  <view class="readbar">
+    <text class="h2">这一层怎么读</text>
+    <text class="li">· 数值 = 三大制裁清单中该国相关目标数（个），不是分数。</text>
+    <text class="li">· 0 = 三大清单无该国记录，不等于没有法律风险。</text>
+    <text class="li">· 评分图层的灰色 / NA 国家，仍可能有值得提示的线索。</text>
+    <text class="li">· 本层不归一化、不设权重、不算综合分，不与评分相加或换算。</text>
+  </view>
+
+  <view class="tabs">
+    <block wx:for="{{groups}}" wx:key="*this">
+      <view class="tab {{cur === item ? 'on' : ''}}" data-v="{{item}}" bindtap="onTab">{{item}}</view>
+    </block>
+  </view>
+
+  <view class="card">
+    <text class="h2">{{cur}} · {{list.length}} 国（按合计降序）</text>
+    <text class="small muted">官方统计覆盖 {{meta.statistics_regions}} 个地区，从中选 {{meta.count}} 个主权国家</text>
+    <view class="wrow" wx:for="{{list}}" wx:key="iso2">
+      <view class="wleft">
+        <text class="wname">{{item.idx}}. {{item.name}} </text>
+        <text class="small muted">{{item.iso2Upper}} · {{item.group}}</text>
+        <text class="small muted" style="display:block">{{item.why}} ｜ {{item.date}}</text>
+      </view>
+      <view class="wright">
+        <text class="wtot" style="color:{{item.color}}">{{item.total}}</text>
+        <text class="small muted">UN {{item.un}} / OFAC {{item.ofac}} / EU {{item.eu}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="note">
+    国家版图合规：官方统计中的 hk / mo / tw 等条目按国家标准整组排除，不作为独立国家进入观察名单。
+    网页端另有 ECharts 逐国填色观察层（分段色阶、可切换四个清单指标）与「刷新数据 / 上次更新时间」；
+    本小程序为静态快照展示，实时校验与事件重放请在网页端查看。
+  </view>
+  <view class="navbtns" style="margin-top:20rpx">
+    <view class="navbtn" bindtap="goIndex">返回地图</view>
+    <view class="navbtn" bindtap="goAbout">方法与证据</view>
+  </view>
+</view>

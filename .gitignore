@@ -1,0 +1,17 @@
+# Python / 编辑器缓存
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.tmp
+.risk-score-ledger.ref
+
+# 提交包的解压副本（与根目录 zip 内容重复）
+提交材料/
+
+# 非交付的过程草稿与旧清单（本地保留，不入库）
+00-最终交付清单.md
+01-teacher-email-draft.md
+
+# 本机上传辅助文件
+.github-upload/

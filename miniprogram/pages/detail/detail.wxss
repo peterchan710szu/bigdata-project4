@@ -1,0 +1,2 @@
+.calcbox { margin-top: 16rpx; background: #f7f9fc; border: 1rpx solid #e2e8f0; border-radius: 10rpx; padding: 18rpx; }
+.calc { font-size: 23rpx; white-space: pre-line; color: #41546e; line-height: 1.9; }

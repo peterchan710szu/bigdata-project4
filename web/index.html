@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全球企业出海法律合规风险自动更新平台 · 课程项目四</title>
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--ink:#1c2733;--muted:#637083;--line:#e2e8f0;--p:#1d3c6e;--p2:#2f5597;--red:#b91c1c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC",-apple-system,Segoe UI,sans-serif;font-size:14px;line-height:1.7}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+a{color:var(--p2)}
+.hero{background:var(--p);color:#fff;padding:38px 0 30px}
+.hero h1{font-size:28px;margin:8px 0 8px;font-weight:600;letter-spacing:.5px}
+.kicker{font-size:12px;opacity:.8;letter-spacing:1px}
+.sub{font-size:14px;opacity:.9;max-width:860px;margin:0 0 18px}
+.badges{display:flex;gap:10px;flex-wrap:wrap}
+.badge{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:4px 13px;font-size:12px}
+.notice{background:#fff8e6;border:1px solid #f0dca8;color:#7a5800;border-radius:8px;padding:12px 16px;margin:22px 0;font-size:13px}
+.nav{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 22px;padding:14px 0;border-bottom:1px solid var(--line)}
+.nav a{text-decoration:none;font-size:13px;padding:6px 12px;border-radius:6px;color:var(--p2);background:#eaf0f8}
+.nav a:hover{background:#dbe6f5}
+section{margin:0 0 34px}
+h2{font-size:19px;margin:0 0 6px;font-weight:600;color:var(--p)}
+h2 .no{font-size:12px;color:var(--muted);font-weight:400;margin-right:10px}
+.lead{color:var(--muted);font-size:13px;margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.grid2{display:grid;grid-template-columns:330px 1fr;gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+label.f{display:block;font-size:12px;color:var(--muted);margin:0 0 5px}
+select,textarea,input[type=text]{width:100%;border:1px solid #ccd6e3;border-radius:6px;padding:9px 10px;font-size:13px;font-family:inherit;background:#fff;color:var(--ink)}
+textarea{resize:vertical;min-height:64px}
+.fld{margin-bottom:16px}
+.mkbox{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 10px;border:1px solid #ccd6e3;border-radius:6px;padding:10px;background:#fbfcfe}
+.mkbox label{font-size:13px;display:flex;gap:6px;align-items:center;cursor:pointer}
+.btn{background:var(--p2);color:#fff;border:0;border-radius:6px;padding:10px 20px;font-size:14px;cursor:pointer;font-family:inherit}
+.btn:hover{background:#244680}
+.btn.ghost{background:#eef2f8;color:var(--p2)}
+.score-hero{display:flex;align-items:center;gap:22px;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:16px}
+.big{font-size:52px;font-weight:600;line-height:1;color:var(--p)}
+.big small{font-size:16px;color:var(--muted);font-weight:400}
+.score-hero .txt{font-size:13px;color:var(--muted)}
+.dimrow{display:grid;grid-template-columns:120px 1fr 52px;gap:10px;align-items:center;margin:9px 0;font-size:13px}
+.bar{height:14px;background:#eef1f5;border-radius:7px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:7px}
+.mkrow{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px}
+.chip{border:1px solid var(--line);border-radius:16px;padding:4px 12px;font-size:12px;background:#fafbfd}
+.alert{border-left:3px solid #ccc;background:#fafbfd;padding:8px 12px;margin:7px 0;font-size:13px;border-radius:0 6px 6px 0}
+.alert.高{border-color:#d64545;background:#fdf2f2}
+.alert.中{border-color:#d99a2b;background:#fffaf0}
+.alert.低{border-color:#3a9d68;background:#f2faf5}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:4px;background:#eef2f8;color:var(--p2);margin-right:6px}
+.muted{color:var(--muted)}
+.small{font-size:12px}
+.red{color:var(--red)}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th{background:var(--p2);color:#fff;font-weight:500;text-align:left;padding:9px 10px;font-size:12px}
+td{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.heat td.c{cursor:pointer;text-align:center;font-weight:600;font-size:14px;user-select:none}
+.heat td.c:hover{outline:2px solid var(--p2)}
+.heat td.nm{background:#f7f9fc;font-weight:600;white-space:nowrap}
+.calc{background:#f7f9fc;border:1px solid var(--line);border-radius:8px;padding:16px;margin-top:14px;font-size:13px}
+.calc h3{margin:0 0 10px;font-size:15px;color:var(--p)}
+.calc ol{margin:0 0 12px;padding-left:20px}
+.calc ol li{margin:3px 0}
+.kv{display:grid;grid-template-columns:repeat(2,1fr);gap:4px 18px;font-size:12px;color:var(--muted)}
+.firmcard{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;cursor:pointer}
+.firmcard:hover{border-color:var(--p2)}
+.firmcard h3{margin:0 0 4px;font-size:16px;color:var(--p)}
+.firmcard .fs{font-size:30px;font-weight:600;color:var(--p);margin:8px 0 2px}
+.firmcard .mk{font-size:12px;color:var(--muted)}
+.ev{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-bottom:10px}
+.ev.hl{border-left:4px solid #d64545}
+.ev-h{font-weight:600;color:var(--p);font-size:14px;margin-bottom:5px}
+.ev-b{font-size:13px}
+code{background:#f0f3f8;border-radius:3px;padding:1px 5px;font-size:12px;word-break:break-all}
+.dir{display:inline-block;padding:1px 9px;border-radius:4px;font-size:12px}
+.dir.pos{background:#e8f0fb;color:#1d4f91}
+.dir.neg{background:#fdeee0;color:#a5530c}
+.grade{display:inline-block;padding:1px 8px;border-radius:4px;font-size:12px;background:#e8f5ee;color:#146c43}
+.grade.gB{background:#fff6dd;color:#8a6100}
+.grade.gAm{background:#eef2f8;color:#41546e}
+.grade.gBm{background:#fdeee0;color:#a5530c}
+.formula{background:#0f2540;color:#dbe8f7;border-radius:8px;padding:14px 18px;font-family:Consolas,monospace;font-size:13px;line-height:1.9;margin:12px 0}
+.dirdemo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+.dirdemo>div{border:1px solid var(--line);border-radius:8px;padding:14px;background:#fff}
+.dirdemo h4{margin:0 0 8px;font-size:14px;color:var(--p)}
+.checklist{padding-left:22px;font-size:13px}
+.checklist li{margin:7px 0}
+/* 课堂口述增补：业务命中 / 处置清单 / 规则库 / 交付说明 */
+.biz{background:#eef6ff;border:1px solid #cfe0f5;border-radius:8px;padding:10px 12px;margin:12px 0;font-size:12.5px}
+.biz b{color:var(--p)}
+.biz .kw{display:inline-block;background:#dbe9fb;border-radius:4px;padding:0 6px;margin:0 3px 2px 0;font-size:11.5px;color:#1d4f91}
+.plan{border:1px solid var(--line);border-radius:8px;margin:8px 0;overflow:hidden}
+.plan-h{background:#f7f9fc;padding:8px 12px;font-size:13px;font-weight:600;color:var(--p);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.plan-b{padding:10px 12px;font-size:12.5px}
+.plan-b ul{margin:4px 0 8px;padding-left:20px}
+.plan-b li{margin:2px 0}
+.plan-meta{display:grid;grid-template-columns:1fr 1fr;gap:3px 16px;color:var(--muted);font-size:12px;border-top:1px dashed var(--line);padding-top:8px}
+.rulefilters{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end;margin-bottom:12px}
+.rulefilters .fld{margin:0;flex:1;min-width:140px}
+.rulewrap{max-height:430px;overflow:auto;border:1px solid var(--line);border-radius:8px}
+.rulewrap table{font-size:12px}
+.rulewrap thead th{position:sticky;top:0;z-index:1}
+.rulewrap td{vertical-align:top}
+.kind{display:inline-block;padding:1px 7px;border-radius:4px;font-size:11px;background:#eef2f8;color:var(--p2);white-space:nowrap}
+.kind.n1{background:#fdeee0;color:#a5530c}.kind.n2{background:#e8f5ee;color:#146c43}
+.detailbox{border:1px dashed #b9c9de;background:#fafcff;border-radius:8px;padding:12px 14px;margin-top:12px;font-size:12.5px}
+.scopegrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.rsrc{font-size:12px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:12px}
+.readbar{background:#eef4fc;border:1px solid #cfe0f5;border-radius:8px;padding:14px 18px;margin:0 0 22px;font-size:13px}
+.readbar b{color:var(--p)}
+.readbar ul{margin:6px 0 0;padding-left:20px}
+.readbar li{margin:2px 0}
+.mapframe{width:100%;height:1500px;border:0;border-radius:10px}
+@media(max-width:860px){.grid2,.grid3,.dirdemo{grid-template-columns:1fr}.hero h1{font-size:22px}.mapframe{height:1180px}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="kicker">深圳大学 · 大数据分析 2026 秋 · 课程项目四 · 教学演示原型</div>
+  <h1>全球企业出海法律合规风险自动更新平台</h1>
+  <p class="sub">输入企业名称<b>或描述经营业务</b>、选择目标市场 → 输出五维风险系数、逐国填色世界地图、法务关注提示与<b>合规处置清单</b>；底层是框架级全球合规规则 / 事件索引，数据管道按时间戳快照自动比对上游更新。</p>
+  <div class="badges">
+    <span class="badge">数据抓取：2026-11-09 14:30:33 +0800</span>
+    <span class="badge">OpenSanctions：2026-11-09T06:28:45</span>
+    <span class="badge">快照键：148</span>
+    <span class="badge">台账：39 / 40 行有真实分数</span>
+    <span class="badge">规则 / 事件索引：111 条</span>
+    <span class="badge">自动更新：快照 + diff + 定时管道</span>
+  </div>
+</div></header>
+
+<div class="wrap">
+  <div class="notice"><b>使用前必读</b>：本平台为课程原型，五个维度全部使用<b>公开代理变量</b>，不是法律风险的直接度量，分数是「本批 8 国相对位置」，<b>不构成法律意见，也不可作为对外发布的风险评级</b>。口径、方向与权重已按五维定义定稿。所有数字来自 <code>data/risk-score-ledger.xlsx</code>，可逐格手工复算。</div>
+  <div class="readbar">
+    <b>分数怎么读（30 秒版）</b>
+    <ul>
+      <li><b>0–100 分，分数越高 = 该维度在本批 8 国中相对越不利</b>；100 是本批最不利，0 是最有利。</li>
+      <li>这是<b>同一批 8 国之间的相对排序</b>，不是绝对风险值，也不是可对外发布的风险评级。</li>
+      <li>五个指标单位不同（次／天／1–5 分／%），先做 min–max 归一化才能比较；<b>物流航运的 LPI「越高越安全」，已翻转</b>。</li>
+      <li><b>NA = 该国无数据，不等于 0 分</b>；综合分按有效维数平均。</li>
+    </ul>
+  </div>
+  <nav class="nav">
+    <a href="#query">① 风险查询</a><a href="#map">◎ 世界地图</a><a href="#matrix">② 国别 × 维度矩阵</a>
+    <a href="#firms">③ 样例企业报告</a><a href="#updates">④ 自动更新证据</a>
+    <a href="#rules">⑤ 全球合规规则库</a><a href="#method">⑥ 方法与口径</a>
+    <a href="#delivery">⑦ 本地化 / 自动发布</a><a href="#ai">⑧ AI 使用声明与复现</a>
+  </nav>
+
+  <section id="query">
+    <h2><span class="no">01</span>风险查询 · 输入企业或描述业务即可感知各国风险</h2>
+    <p class="lead">对应课堂口述 P21：「一个公司输入它的名字，或者说描述它的业务，就可以感知到它在各个国家的风险」。
+      选企业、<b>改写经营内容</b>、勾选目标市场，即生成五维画像 + 法务关注提示 + <b>合规处置清单</b>。
+      经营内容通过公开的关键词规则表<b>调整关注维度的阅读优先级</b>，<b>不改变任何分数、方向与权重</b>（分数唯一真源仍是台账 40 行）。</p>
+    <div class="grid2">
+      <div class="card">
+        <div class="fld"><label class="f">企业（公开知名企业，本人已确认）</label>
+          <select id="firmSel"></select></div>
+        <div class="fld"><label class="f">经营内容和范围（可直接改写，输入即生效）</label>
+          <textarea id="scope" placeholder="例：动力电池出口、海外建厂、跨境结算"></textarea>
+          <p class="small muted" style="margin:5px 0 0">也可只填业务描述、不选企业：命中关键词即给出该业务应优先关注的维度与对应国家的分数。</p></div>
+        <div class="fld"><label class="f">重点目标市场（可多选，勾选即生效）</label>
+          <div class="mkbox" id="mkbox"></div></div>
+        <button class="btn" id="runBtn">生成风险画像</button>
+        <p class="small muted" style="margin:12px 0 0">选企业会自动带出建议市场（仅覆盖本批 8 个目标市场）；改勾选、改文本即刻重算。</p>
+        <details class="detailbox" style="margin-top:12px">
+          <summary style="cursor:pointer;color:var(--p);font-weight:600">查看「业务描述 → 关注维度」规则表（教学演示用，本人可复核调整）</summary>
+          <div id="bizRules" style="margin-top:8px"></div>
+        </details>
+      </div>
+      <div class="card" id="result"></div>
+    </div>
+  </section>
+
+  <section id="map">
+    <h2><span class="no">MAP</span>世界地图 · 各风险维度可视化（逐国填色）</h2>
+    <p class="lead">形式对齐老师示范作业：<b>ECharts + 连续色阶逐国填色</b>，左右双地图可分别切换 5 个维度或综合分；切到<b>扩展观察层</b>可看 8 国之外 24 个国家的官方清单线索（三清单合计 / UN / OFAC SDN / EU FSF 四个指标分段对比）；顶栏<b>「刷新数据」</b>会真实校验公开源并逐键 diff 快照，「上次更新时间」与刷新日志同步更新，<b>「临时事件验证」</b>可注入真实公告重放、当场看到分数跳变。<b>点任一国家</b>联动五维雷达、逐维复算过程与排行榜，下方可看真实公告按日重放的分数变化。<a href="map.html" target="_blank" rel="noopener">在新窗口全屏打开 ↗</a></p>
+    <div class="card" style="padding:0;overflow:hidden">
+      <iframe class="mapframe" src="map.html?embed=1" title="合规世界地图逐国填色" loading="lazy"></iframe>
+    </div>
+    <p class="small muted" style="margin-top:10px"><b>两层数据的边界</b>：评分层仍是 <code>risk-score-ledger.xlsx</code> 的 8 国 × 5 维 40 行 0–100 分；扩展观察层是 OpenSanctions 官方 <code>statistics.json</code> 的按国目标数（<b>计数线索，非评分</b>），不归一化、不设权重、不进台账，用于回答「灰色国家 / NA 是否就没风险」。刷新中的临时事件为真实公告的历史重放，<b>不是实时新事件</b>；网络不可达时页面如实标注离线，不伪造成功。详见 <code>02-data-source-audit.md</code> 与 <code>06-地图合规与实现说明.md</code>。</p>
+    <p class="small muted" style="margin-top:10px"><b>合规说明</b>：中国大陆、台湾省、香港、澳门、南海诸岛与九段线采用<b>阿里云 DataV.GeoAtlas（边界源自高德地图，课程白名单）</b>，按国家标准画法绘制；其余国家轮廓仅作地理示意、不作境界依据。官方统计中的 hk / mo / tw 等条目按国家版图标准整组排除，不作为独立国家出现在观察名单。未使用 Google / OSM / Mapbox / 境外瓦片服务，也未照搬课程示例 Plotly 内置的境外世界国界；<b>不内置任何 API key</b>。ECharts 与边界数据已内嵌，离线双击与 GitHub Pages 均可打开。详见 <code>06-地图合规与实现说明.md</code>。</p>
+  </section>
+
+  <section id="matrix">
+    <h2><span class="no">02</span>国别 × 维度风险矩阵</h2>
+    <p class="lead">8 国 × 5 维共 40 格，颜色越红表示本批相对风险越高。<b>点击任意格</b>可展开该分数从原始值到得分的完整计算过程（与台账 F→R 列一致）。</p>
+    <div class="card">
+      <table class="heat" id="heat"></table>
+      <div class="calc" id="calc"><h3>点击上方任意分数格查看计算过程</h3>
+        <p class="muted" style="margin:0">例如「越南 × 贸易合规」：首页命中 3 次 → 同维 8 国 min=0、max=12 → (3−0)/(12−0)=0.25 → <b>25.0 分</b>。</p></div>
+    </div>
+    <p class="small muted" style="margin-top:10px"><b>为什么保留矩阵</b>：世界地图（上一节）展示地理分布与整体格局，矩阵则可精确到「国家 × 维度」并逐格展开原始值 → min/max → 方向 → 得分，信息量更大、便于中期检查手工复算。两者数据同源，均由 <code>data/risk-score-ledger.xlsx</code> 生成。</p>
+  </section>
+
+  <section id="firms">
+    <h2><span class="no">03</span>三家样例企业 · 端到端报告</h2>
+    <p class="lead">点击卡片即把该企业与其重点市场载入上方查询区。文字版报告见 <code>05-样例企业端到端报告.md</code>。企业信息为公开常识级描述，仅用于口径演示；建议文本由分数机械映射，不含具体法律结论。</p>
+    <div class="grid3" id="firmcards"></div>
+  </section>
+
+  <section id="updates">
+    <h2><span class="no">04</span>「自动更新」证据链</h2>
+    <p class="lead">全部来自真实抓取与官方增量文件，无模拟数据。完整日志见 <code>data/CHANGELOG.md</code>。</p>
+    <div class="ev"><div class="ev-h">时间戳快照 + 逐键 diff</div>
+      <div class="ev-b">本次快照 <code>20261109T063940Z.json</code>，基线 <code>20261109T063831Z.json</code>，
+      共 <b>148</b> 个键。与上一份相比：新增 0 / 删除 0 / 数值变化 0。
+      <span class="muted">两次快照完全一致属正常结果，如实记录，不伪造变更。</span></div></div>
+<div class="ev"><div class="ev-h">上游确实在变 · 官方增量文件</div>
+      <div class="ev-b">OpenSanctions <code>un_sc_sanctions</code> 版本 <code>20261107160106-oqu</code>，
+      逐条操作 <b>{&#x27;DEL&#x27;: 1, &#x27;ADD&#x27;: 1, &#x27;MOD&#x27;: 1}</b>（ADD / DEL / MOD），格式 JSON Lines（每行一条 ADD/DEL/MOD 操作）。
+      <span class="muted">仅保留聚合计数，未落盘任何实体标识或姓名</span></div></div>
+<div class="ev hl"><div class="ev-h">真实分数跳变 · 2026-10-08</div>
+      <div class="ev-b">当日新增 <b>3</b> 条公告，最大分数变化 <b class="red">42.9 分</b>。
+      各国变化：<code>{&#x27;美国&#x27;: 0.0, &#x27;德国&#x27;: 0.0, &#x27;越南&#x27;: 0.0, &#x27;印度&#x27;: 0.0, &#x27;巴西&#x27;: 42.9, &#x27;阿联酋&#x27;: 0.0, &#x27;墨西哥&#x27;: 0.0, &#x27;俄罗斯&#x27;: 0.0}</code>。<br>
+      公告标题：巴西对华丙烯酸异辛酯发起反倾销调查；巴西对华镀锌低碳钢丝六角网发起反倾销调查<br>
+      <span class="muted">真实公告按日累积后该日分数发生变化，非模拟数据；已排除国名命中累计不足 10 次的小样本期</span></div></div>
+<div class="ev"><div class="ev-h">变更检测 · 历史重放</div>
+      <div class="ev-b">把真实公告切成「截至 2026-11-05」与「截至 2026-11-06」两份视图做 diff，
+      检出 <b>2</b> 个新公告键：<code>mofcom/announcement/2026-56、mofcom/announcement/2026-57</code>。
+      <span class="muted">用同一批真实公告的两个日期切片构造，属历史重放验证；不是实时抓到的新变更。</span></div></div>
+<div class="ev"><div class="ev-h">年度序列重放 · 数据更新 → 分数更新</div>
+      <div class="ev-b">World Bank <code>BX.KLT.DINV.WD.GD.ZS</code> 共 23 行真实年度切片
+      （2015 / 2020 / 2025），同一国家分数随年份变化。公告按日重放覆盖 44 个有公告的日期。<br>
+      <span class="muted">稳健性观察：11-06 新增的第 56/57 号公告标题不含 8 个目标国中文名，分数未变——并非每次更新都触发跳变。</span></div></div>
+  </section>
+
+  <section id="rules">
+    <h2><span class="no">05</span>全球合规规则 / 事件索引（框架级法律数据库）</h2>
+    <p class="lead">对应课堂口述 P21：「你先得获取一个全球的、大致的这样一个法律数据库」，以及「你只要关注主要的这个出口市场就行了」。
+      本索引把<b>已真实抓取、许可清晰</b>的公开源结构化为规则变动 / 清单 / 指标口径条目，覆盖 8 个评分市场 + 24 个扩展观察国 + 全球级数据集；
+      <b>不是完整法条库</b>，不含任何法条全文、判例或当地语言法规，也未编造生效日期与处罚事实。</p>
+    <div class="card">
+      <div class="rulefilters">
+        <div class="fld"><label class="f">条目类型</label><select id="rKind"></select></div>
+        <div class="fld"><label class="f">风险维度</label><select id="rDim"></select></div>
+        <div class="fld"><label class="f">国家 / 地区</label><select id="rCountry"></select></div>
+        <div class="fld" style="flex:2"><label class="f">关键词（标题 / 来源 / 说明）</label><input type="text" id="rKw" placeholder="例：反倾销、巴西、制裁"></div>
+        <button class="btn ghost" id="rReset" style="height:36px">重置</button>
+      </div>
+      <div class="biz" id="ruleStat"></div>
+      <div class="rulewrap"><table id="ruleTable"></table></div>
+      <p class="small muted" style="margin:10px 0 0">为保持<b>完全离线与零外链</b>，来源 URL 以纯文本给出（可复制到浏览器核验），不加载任何外部资源、不内置 API key。
+        点开每条的「说明」可看该条目的边界备注与官方来源。原始索引见 <code>data/legal_rules.json</code>，生成脚本 <code>code/build_legal_rules.py</code>。</p>
+    </div>
+    <div class="scopegrid" style="margin-top:14px">
+      <div class="card"><h3 style="margin:0 0 8px;font-size:15px;color:var(--p)">数据源与许可（本索引收录）</h3><div id="ruleSources"></div></div>
+      <div class="card"><h3 style="margin:0 0 8px;font-size:15px;color:var(--p)">未覆盖维度 · 框架扩展位</h3>
+        <p class="small muted" style="margin:0 0 8px">课堂口述 P22–P23 提到出海合规的外延远大于出口管制；以下维度<b>未纳入本批 40 行评分</b>，
+          只保留扩展位，<b>不填造任何数据</b>。</p>
+        <div id="notCovered"></div></div>
+    </div>
+    <p class="small muted" style="margin-top:10px"><b>口径边界</b>：规则库只用于检索与变化监测，<b>不直接参与 0–100 分计算</b>；
+      分数唯一真源为 <code>data/risk-score-ledger.xlsx</code> 的 40 行。索引由已落盘实抓结果派生，
+      首页公告若无日期则留空并注明，不推测。完整边界见 <code>02-data-source-audit.md</code> 与 <code>04-口径与方向决策说明.md</code>。</p>
+  </section>
+
+  <section id="method">
+    <h2><span class="no">06</span>方法与口径</h2>
+    <p class="lead">方向由指标定义决定，不是主观偏好；代理变量按「可信 × 可采集」筛选。完整依据见 <code>04-口径与方向决策说明.md</code>。</p>
+    <div class="card">
+      <h3 style="margin:0 0 8px;font-size:15px;color:var(--p)">归一化与方向（大白话）</h3>
+      <div class="formula">归一化 = clamp((x − min) / (max − min), 0, 1)<br>正向维度：得分 = 归一化 × 100<br>负向维度：得分 = (1 − 归一化) × 100</div>
+      <div class="dirdemo">
+        <div><h4>正向 · 数字越大越危险</h4><p class="small" style="margin:0">贸易救济公告里该国被提到 <b>12 次</b> &gt; <b>0 次</b> → 摩擦更密集 → 分数更高。计数 / 耗时类指标都属此类。</p></div>
+        <div><h4>负向 · 数字越大越安全（必须翻转）</h4><p class="small" style="margin:0">LPI 物流绩效：德国 <b>4.1</b>（最好）、俄罗斯 <b>2.6</b>（最差）。<b>不翻转会得出「德国风险最高」的荒谬结论</b>，故用 1 − 归一化。</p></div>
+      </div>
+      <p class="small muted">五个指标单位不同（次 / 天 / 1–5 分 / %），必须先归一化才能比较；min / max 由同维度 8 国真实数据自动求得。NA = 该国无数据，不得解释为 0 分。</p>
+    </div>
+    <div class="card" style="margin-top:14px;overflow-x:auto">
+      <h3 style="margin:0 0 8px;font-size:15px;color:var(--p)">五维口径与可信度分级</h3>
+      <table class="mt"><thead><tr><th>维度</th><th>选定代理变量</th><th>数值变大意味着</th>
+      <th>方向</th><th>可信度</th><th>可采集</th><th>必须写进报告的局限</th></tr></thead>
+      <tbody><tr><td><b>贸易合规</b></td><td>商务部贸易救济局首页该国中文名命中次数</td>
+          <td>公告文本里提到该国越多 → 贸易救济摩擦越密集</td><td><span class="dir pos">正向</span></td>
+          <td><span class="grade gB">B</span></td>
+          <td>A · 每日可抓</td><td class="small">仅首页样本、非全量公告库；已另抽 70 条结构化公告用于 diff，正式版应扩全量正文</td></tr>
+<tr><td><b>地缘政治合规</b></td><td>三大制裁清单按国目标数合计（UN / OFAC SDN / EU FSF）</td>
+          <td>涉制裁实体越密集 → 地缘政治暴露越高</td><td><span class="dir pos">正向</span></td>
+          <td><span class="grade gA">A</span></td>
+          <td>A · 每日 index + 官方 delta</td><td class="small">衡量目标市场涉制裁实体密度，非中国企业自身风险</td></tr>
+<tr><td><b>合同法务</b></td><td>World Bank 开办企业所需天数 IC.FRM.DURS</td>
+          <td>设立耗时越长 → 制度摩擦越大</td><td><span class="dir pos">正向</span></td>
+          <td><span class="grade gAm">A−</span></td>
+          <td>A · keyless API</td><td class="small">制度摩擦代理，非合同法务风险直接度量；阿联酋缺值 → 1 个 NA，不填推测值；WGI 法治指标已下架</td></tr>
+<tr><td><b>物流航运合规</b></td><td>World Bank 物流绩效指数 LPI 总体得分 LP.LPI.OVRL.XQ</td>
+          <td>LPI 越高 → 通关与物流越顺畅 → 风险越低</td><td><span class="dir neg">负向</span></td>
+          <td><span class="grade gA">A</span></td>
+          <td>A · keyless API</td><td class="small">2022 版有滞后；阶段 0 曾因门户 403 误判「只能人工下载」，已勘误</td></tr>
+<tr><td><b>资本流动及结算</b></td><td>World Bank FDI 净流入占 GDP 比重 BX.KLT.DINV.WD.GD.ZS</td>
+          <td>跨境资本敞口越大 → 需关注的结算合规事项越多</td><td><span class="dir pos">正向</span></td>
+          <td><span class="grade gBm">B−</span></td>
+          <td>A · keyless API</td><td class="small">语义最弱：是资本敞口而非资本管制强度；方向敏感性见 04 文档第 4 节，不得当作对外风险评级</td></tr></tbody></table>
+      <p class="small muted" style="margin-top:12px">筛选原则：只从「已实抓成功、许可清晰、可自动更新」的池子里选。被排除项：WGI 六项治理指标（已从标准 API 下架）、GDELT（429 限流）、资本管制指数（无公开 API）、需注册 key 的 WTO API。B 级局限不隐藏，直接写入报告「局限与稳健性」。</p>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <h3 style="margin:0 0 8px;font-size:15px;color:var(--p)">稳健性：弱代理的方向敏感性</h3>
+      <p class="small" style="margin:0">资本流动维（FDI/GDP）语义最弱。若从「资本敞口」改解释为「资本开放度」而翻转方向，同一批真实数据下：阿联酋 <b>100.0 → 0.0</b>，俄罗斯 <b>0.0 → 100.0</b>，美国 <b>7.2 → 92.8</b>。结论随口径明显变化，故本平台分数<b>只能作相对排序演示</b>。这一对照正是报告「结果验证 / 局限与稳健性」的关键证据。</p>
+    </div>
+    <div class="scopegrid" style="margin-top:14px">
+      <div class="card"><h3 style="margin:0 0 8px;font-size:15px;color:var(--p)">「风险」的定义（对齐课堂口述 P23）</h3>
+        <p class="small" style="margin:0 0 8px">老师：「不需要你了解所有各个地方的法律，而是<b>法律对你的业务造成损失的不确定性</b>」；
+          「主要目的是评估<b>法律变化或规则变化</b>给你现有业务带来的风险」。</p>
+        <p class="small" style="margin:0 0 8px">据此本平台把两者分开：<b>0–100 分 = 暴露基线</b>（静态相对位置），
+          <b>公告 / 清单版本变化导致的分数跳变 = 风险事件</b>（动态 delta）。后者由真实公告按日重放验证：
+          2026-10-08 巴西 3 条反倾销公告 → 贸易合规 0 → <b>42.9 分</b>；11-06 第 56/57 号公告 → 分数不变（诚实负例）。</p>
+        <p class="small muted" style="margin:0">因此本报告<b>不把静态分数当作「法律变化风险」的充分度量</b>；这一差距如实写入「局限与稳健性」，属本人论述范围。</p>
+      </div>
+      <div class="card"><h3 style="margin:0 0 8px;font-size:15px;color:var(--p)">目标市场选择依据（课堂口述 P21）</h3>
+        <p class="small muted" style="margin:0 0 8px">老师：「很多的国家它不是主要的出口目的地……你只要关注主要的这个出口市场就行了」。</p>
+        <ul id="scopeBasis" class="checklist" style="font-size:12.5px"></ul>
+      </div>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <h3 style="margin:0 0 8px;font-size:15px;color:var(--p)">主要出口市场规模（UN Comtrade 实抓）</h3>
+      <p class="small" style="margin:0 0 8px">下表全部数值来自 <b>UN Comtrade 公开预览端点</b>逐年实抓（HTTP 200），落盘于
+        <code>data/trade_scope_2026-11-09.json</code>，生成脚本 <code>code/fetch_trade_partners.py</code>；
+        <b>零编造、零估算</b>。海关总署站点返回 HTTP 412 未取得数据，故以其替代，不混用两套口径。</p>
+      <div class="rulewrap" style="overflow-x:auto">
+        <table id="tradeTable" style="font-size:12px"><thead><tr>
+          <th>目标市场</th><th>ISO3</th><th>Comtrade 伙伴码</th>
+          <th>2023 出口额（亿美元）</th><th>2024 出口额（亿美元）</th><th>2025 出口额（亿美元）</th>
+          <th>2025 占中国出口总额</th><th>2023→2025 变化</th>
+        </tr></thead><tbody id="tradeBody"></tbody></table>
+      </div>
+      <p class="small muted" style="margin:8px 0 0" id="tradeNote"></p>
+      <p class="small muted" style="margin:6px 0 0">
+        <b>引用格式</b>：Source: UN Comtrade.（UN Comtrade Database，
+        <code>https://comtradeplus.un.org/</code>；reporter=156 中国 / flow=X 出口 / cmd=TOTAL /
+        HS / 年度 / USD FOB；抓取日 <span id="tradeFetch"></span>；2023–2025 年度值）。
+        许可：数据版权归联合国统计司（UNSD），按其 Policy on use and re-dissemination，
+        允许在少量表格 / 图表中发表有限量数据用于教学、非商业用途且须标注来源；
+        本平台仅引用 8 国 × 3 年汇总值，<b>不整体再分发原始记录</b>。
+      </p>
+    </div>
+  </section>
+
+  <section id="delivery">
+    <h2><span class="no">07</span>本地化 / 实时更新与自动发布 / 交付形态</h2>
+    <p class="lead">所有数据与依赖本地落盘，按课堂口述的「实时更新、自动发布」要求提供定时管道与刷新验证。</p>
+    <div class="scopegrid">
+      <div class="card"><h3 style="margin:0 0 8px;font-size:15px;color:var(--p)">本地化与信息安全</h3>
+        <ul class="checklist" style="font-size:12.5px">
+          <li>所有语料、规则索引、ECharts 库、合规 GeoJSON、台账数据<b>全部本地落盘并内嵌</b>，<code>file://</code> 双击与 GitHub Pages 均可离线打开。</li>
+          <li>不使用云端大模型处理企业名称 / 经营内容；查询与关键词匹配<b>全部在浏览器本地完成</b>，输入不出本机、不写 localStorage。</li>
+          <li>「刷新数据」仅访问 <b>World Bank keyless 公开 API</b> 作连通性与数值校验，请求 URL 不含任何企业标识；断网时如实标注离线，不伪造成功。</li>
+          <li>零 API key、零境外瓦片、零外部脚本 / 样式；来源 URL 在规则库中以纯文本给出，不加载外部资源。</li>
+          <li>老师允许「调用其他的一些数据库，只要能满足它的功能」；本平台只调用公开、免费、可署名的开放数据源，许可见 <code>02-data-source-audit.md</code>。</li>
+        </ul>
+      </div>
+      <div class="card"><h3 style="margin:0 0 8px;font-size:15px;color:var(--p)">实时更新与「自动发布」</h3>
+        <ul class="checklist" style="font-size:12.5px">
+          <li><b>本地演示</b>：地图页「⟳ 刷新数据」→ 2 个真实 HTTP 校验（状态 / 耗时 / 源 lastupdated / 数值 diff）+ 148 键快照逐键 diff + 时间戳与刷新日志。</li>
+          <li><b>线上自动发布</b>：<code>.github/workflows/auto-update.yml</code> 定时（每日）或手动触发 → 实抓 → 快照 diff → 重建网页 / 小程序数据 → 有变化自动提交，GitHub Pages 随之更新；CHANGELOG 留痕。</li>
+          <li><b>小程序</b>：随管道重建内嵌数据快照；真机发布仍需微信开发者工具上传与审核，教学原型<b>不含云端后台</b>，不声称已上线。</li>
+          <li>「临时事件验证」注入的是<b>真实公告的历史重放</b>（2026-10-08 巴西 +42.9 / 11-06 分数不变），用于证明「变化 → 分数」链路，不是实时新事件。</li>
+          <li>老师：「我并没有要求你这个程序要细到什么程度……把控主要的一些风险合规的变化动态就可以了」；本平台以此为范围，不宣称覆盖全部法规。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="ai">
+    <h2><span class="no">08</span>AI 使用声明 · 复现</h2>
+    <div>
+      <div class="card"><h3 style="margin:0 0 8px;font-size:15px;color:var(--p)">AI 使用声明（摘要）</h3>
+        <p class="small" style="margin:0 0 10px"><b>工具</b>：WorkBuddy（Tencent Hunyuan Hy），2026-11-09。<br>
+        <b>用途</b>：资料检索、数据源实抓、Python 代码、图表与网页生成、Markdown / PDF 排版、Prompt 留痕。<br>
+        <b>未使用 AI 的部分</b>：选题与题目细化、五维口径与权重的最终定稿、风险系数公式、流程设计、验证方案、报告核心论述；人工核验（手工复算 1 个分数、抽查 30 条）。<br>
+        <b>人工核验方式</b>：台账 <code>50 人工核验表</code>；网页矩阵每格可展开复算；网页与台账数字同源。<br>
+        <b>完整留痕</b>：<code>prompts/2026-11-09.md</code>（10 次记录：工具 / 版本 / 日期 / ≥3 条关键提示词 / 核验方式 / 未用 AI 部分）。<br>
+        <b>承诺书</b>：同文件文末《原创性与 AI 使用承诺书》，由本人核实后亲笔签署。</p>
+        <h3 style="margin:14px 0 8px;font-size:15px;color:var(--p)">复现</h3>
+        <div class="formula" style="font-size:12px">python code/fetch_risk_sources.py<br>python code/snapshot_pipeline.py<br>python code/fetch_watchlist.py<br>python code/build_legal_rules.py<br>python code/build_ledger.py<br>python code/build_web.py<br>python code/build_map.py<br>python code/build_miniprogram_data.py<br>python code/build_report.py<br>python code/verify_web.py &amp;&amp; python code/verify_map.py</div>
+        <p class="small muted" style="margin:0">依赖：Python 标准库 + 系统 curl + openpyxl / matplotlib / Pillow，无需 API key；PDF 用本机 Microsoft Edge 打印。网页由 Python 生成，ECharts 与合规边界、台账数据全部内嵌，<code>file://</code> 双击与 GitHub Pages 均可离线打开。</p>
+      </div>
+    </div>
+  </section>
+</div>
+<footer><div class="wrap">
+  深圳大学《大数据分析》2026 秋 · 项目四教学原型　｜　数据抓取 2026-11-09 14:30:33 +0800　｜　生成 2026-11-10 14:30<br>
+  数据来源与许可：World Bank Open Data（免费·须署名）、OpenSanctions（CC BY-NC 4.0·限非商业·须署名）、商务部贸易救济局（政府公开信息·注明来源）、<b>UN Comtrade（选国依据出口额；数据版权归联合国统计司，仅引用少量汇总值并标注 Source: UN Comtrade，不整体再分发）</b>、阿里云 DataV.GeoAtlas（边界源自高德）、Apache ECharts 5.x（Apache-2.0）。<br>
+  本页所有分数为公开代理变量的相对排序，不构成法律意见或可对外发布的风险评级。
+</div></footer>
+
+<script>
+const D = {"meta": {"generated": "2026-11-10 14:30", "fetch_stamp": "2026-11-09 14:30:33 +0800", "os_run": "2026-11-09T06:28:45", "wb_lastupdated": "2026-10-08", "key_count": 148, "snapshot": "20261109T063940Z.json", "baseline": "20261109T063831Z.json", "diff_added": 0, "diff_removed": 0, "diff_changed": 0, "announcements": 70, "scored": 39, "na": 1, "replay_days": 44, "wb_replay_rows": 23}, "countries": [{"iso3": "USA", "name": "美国"}, {"iso3": "DEU", "name": "德国"}, {"iso3": "VNM", "name": "越南"}, {"iso3": "IND", "name": "印度"}, {"iso3": "BRA", "name": "巴西"}, {"iso3": "ARE", "name": "阿联酋"}, {"iso3": "MEX", "name": "墨西哥"}, {"iso3": "RUS", "name": "俄罗斯"}], "dimensions": ["贸易合规", "地缘政治合规", "合同法务", "物流航运合规", "资本流动及结算"], "cells": [{"seq": 1, "name": "美国", "iso3": "USA", "dim": "贸易合规", "metric": "商务部贸易救济局首页「该国中文名」出现次数", "value": 12, "unit": "次", "period": "2026-11-09", "date": "2026-11-09", "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页样本）", "license": "政府公开信息 · 注明来源 · 控频抓取", "freq": "随站点更新（首页）", "lo": 0, "hi": 12, "direction": "正向", "norm": 1, "weight": 1, "score": 100, "grade": "B", "state": "已算（真实数据）", "note": "仅首页样本，非全量公告库；另已结构化抽出 70 条公告（编号/标题/日期/链接）用于快照 diff。"}, {"seq": 2, "name": "美国", "iso3": "USA", "dim": "地缘政治合规", "metric": "三大制裁清单中该国相关目标数合计（UN + OFAC SDN + EU FSF）", "value": 121, "unit": "个", "period": "2026-11-09", "date": "2026-11-09", "source": "OpenSanctions statistics.json（按国 targets.countries）", "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名", "freq": "每日（index run_time）", "lo": 32, "hi": 7715, "direction": "正向", "norm": 0.01158401666015879, "weight": 1, "score": 1.2, "grade": "A", "state": "已算（真实数据）", "note": "[分项 UN 12 / OFAC 91 / EU 18] 无需下载全量实体；按国计数为公开统计值。衡量该市场与制裁清单实体的关联密度，是代理变量。"}, {"seq": 3, "name": "美国", "iso3": "USA", "dim": "合同法务", "metric": "开办企业所需天数（IC.FRM.DURS）", "value": 15.70630932, "unit": "天", "period": "2024", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "lastupdated=2026-10-08", "lo": 11.35605431, "hi": 30.88023186, "direction": "正向", "norm": 0.222813739470424, "weight": 1, "score": 22.3, "grade": "A", "state": "已算（真实数据）", "note": "制度摩擦代理变量，非合同法务风险直接度量；WGI 法治指标已下架，正式口径须由本人确认后替换。"}, {"seq": 4, "name": "美国", "iso3": "USA", "dim": "物流航运合规", "metric": "物流绩效指数 LPI 总体得分（LP.LPI.OVRL.XQ）", "value": 3.8, "unit": "1-5 分", "period": "2022", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "2022 年版；lastupdated=2026-10-08", "lo": 2.6, "hi": 4.1, "direction": "负向", "norm": 0.2, "weight": 1, "score": 20, "grade": "A", "state": "已算（真实数据）", "note": "阶段 0 曾据 LPI 门户 403 误判「只能人工下载」，实为标准 API 可用（本轮勘误）。LPI 越高物流越顺畅，故按负向计分。"}, {"seq": 5, "name": "美国", "iso3": "USA", "dim": "资本流动及结算", "metric": "FDI 净流入占 GDP 比重（BX.KLT.DINV.WD.GD.ZS）", "value": 0.997793283652424, "unit": "%", "period": "2025", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "lastupdated=2026-10-08", "lo": 0.434796227853504, "hi": 8.26177302526361, "direction": "正向", "norm": 0.07193033407039254, "weight": 1, "score": 7.2, "grade": "A", "state": "已算（真实数据）", "note": "公开宏观代理变量，衡量跨境资本敞口；不是资本管制强度的直接度量，属代理变量局限。"}, {"seq": 6, "name": "德国", "iso3": "DEU", "dim": "贸易合规", "metric": "商务部贸易救济局首页「该国中文名」出现次数", "value": 0, "unit": "次", "period": "2026-11-09", "date": "2026-11-09", "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页样本）", "license": "政府公开信息 · 注明来源 · 控频抓取", "freq": "随站点更新（首页）", "lo": 0, "hi": 12, "direction": "正向", "norm": 0, "weight": 1, "score": 0, "grade": "B", "state": "已算（真实数据）", "note": "仅首页样本，非全量公告库；另已结构化抽出 70 条公告（编号/标题/日期/链接）用于快照 diff。"}, {"seq": 7, "name": "德国", "iso3": "DEU", "dim": "地缘政治合规", "metric": "三大制裁清单中该国相关目标数合计（UN + OFAC SDN + EU FSF）", "value": 177, "unit": "个", "period": "2026-11-09", "date": "2026-11-09", "source": "OpenSanctions statistics.json（按国 targets.countries）", "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名", "freq": "每日（index run_time）", "lo": 32, "hi": 7715, "direction": "正向", "norm": 0.01887283613171938, "weight": 1, "score": 1.9, "grade": "A", "state": "已算（真实数据）", "note": "[分项 UN 7 / OFAC 148 / EU 22] 无需下载全量实体；按国计数为公开统计值。衡量该市场与制裁清单实体的关联密度，是代理变量。"}, {"seq": 8, "name": "德国", "iso3": "DEU", "dim": "合同法务", "metric": "开办企业所需天数（IC.FRM.DURS）", "value": 23.97075272, "unit": "天", "period": "2025", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "lastupdated=2026-10-08", "lo": 11.35605431, "hi": 30.88023186, "direction": "正向", "norm": 0.6461065198620878, "weight": 1, "score": 64.6, "grade": "A", "state": "已算（真实数据）", "note": "制度摩擦代理变量，非合同法务风险直接度量；WGI 法治指标已下架，正式口径须由本人确认后替换。"}, {"seq": 9, "name": "德国", "iso3": "DEU", "dim": "物流航运合规", "metric": "物流绩效指数 LPI 总体得分（LP.LPI.OVRL.XQ）", "value": 4.1, "unit": "1-5 分", "period": "2022", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "2022 年版；lastupdated=2026-10-08", "lo": 2.6, "hi": 4.1, "direction": "负向", "norm": 0, "weight": 1, "score": 0, "grade": "A", "state": "已算（真实数据）", "note": "阶段 0 曾据 LPI 门户 403 误判「只能人工下载」，实为标准 API 可用（本轮勘误）。LPI 越高物流越顺畅，故按负向计分。"}, {"seq": 10, "name": "德国", "iso3": "DEU", "dim": "资本流动及结算", "metric": "FDI 净流入占 GDP 比重（BX.KLT.DINV.WD.GD.ZS）", "value": 1.88462297077009, "unit": "%", "period": "2025", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "lastupdated=2026-10-08", "lo": 0.434796227853504, "hi": 8.26177302526361, "direction": "正向", "norm": 0.1852345778508407, "weight": 1, "score": 18.5, "grade": "A", "state": "已算（真实数据）", "note": "公开宏观代理变量，衡量跨境资本敞口；不是资本管制强度的直接度量，属代理变量局限。"}, {"seq": 11, "name": "越南", "iso3": "VNM", "dim": "贸易合规", "metric": "商务部贸易救济局首页「该国中文名」出现次数", "value": 3, "unit": "次", "period": "2026-11-09", "date": "2026-11-09", "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页样本）", "license": "政府公开信息 · 注明来源 · 控频抓取", "freq": "随站点更新（首页）", "lo": 0, "hi": 12, "direction": "正向", "norm": 0.25, "weight": 1, "score": 25, "grade": "B", "state": "已算（真实数据）", "note": "仅首页样本，非全量公告库；另已结构化抽出 70 条公告（编号/标题/日期/链接）用于快照 diff。"}, {"seq": 12, "name": "越南", "iso3": "VNM", "dim": "地缘政治合规", "metric": "三大制裁清单中该国相关目标数合计（UN + OFAC SDN + EU FSF）", "value": 34, "unit": "个", "period": "2026-11-09", "date": "2026-11-09", "source": "OpenSanctions statistics.json（按国 targets.countries）", "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名", "freq": "每日（index run_time）", "lo": 32, "hi": 7715, "direction": "正向", "norm": 0.0002603149811271639, "weight": 1, "score": 0, "grade": "A", "state": "已算（真实数据）", "note": "[分项 UN 1 / OFAC 30 / EU 3] 无需下载全量实体；按国计数为公开统计值。衡量该市场与制裁清单实体的关联密度，是代理变量。"}, {"seq": 13, "name": "越南", "iso3": "VNM", "dim": "合同法务", "metric": "开办企业所需天数（IC.FRM.DURS）", "value": 13.15211105, "unit": "天", "period": "2023", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "lastupdated=2026-10-08", "lo": 11.35605431, "hi": 30.88023186, "direction": "正向", "norm": 0.09199141604815006, "weight": 1, "score": 9.2, "grade": "A", "state": "已算（真实数据）", "note": "制度摩擦代理变量，非合同法务风险直接度量；WGI 法治指标已下架，正式口径须由本人确认后替换。"}, {"seq": 14, "name": "越南", "iso3": "VNM", "dim": "物流航运合规", "metric": "物流绩效指数 LPI 总体得分（LP.LPI.OVRL.XQ）", "value": 3.3, "unit": "1-5 分", "period": "2022", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "2022 年版；lastupdated=2026-10-08", "lo": 2.6, "hi": 4.1, "direction": "负向", "norm": 0.5333333333333334, "weight": 1, "score": 53.3, "grade": "A", "state": "已算（真实数据）", "note": "阶段 0 曾据 LPI 门户 403 误判「只能人工下载」，实为标准 API 可用（本轮勘误）。LPI 越高物流越顺畅，故按负向计分。"}, {"seq": 15, "name": "越南", "iso3": "VNM", "dim": "资本流动及结算", "metric": "FDI 净流入占 GDP 比重（BX.KLT.DINV.WD.GD.ZS）", "value": 4.27241480079657, "unit": "%", "period": "2025", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "lastupdated=2026-10-08", "lo": 0.434796227853504, "hi": 8.26177302526361, "direction": "正向", "norm": 0.4903066244188827, "weight": 1, "score": 49, "grade": "A", "state": "已算（真实数据）", "note": "公开宏观代理变量，衡量跨境资本敞口；不是资本管制强度的直接度量，属代理变量局限。"}, {"seq": 16, "name": "印度", "iso3": "IND", "dim": "贸易合规", "metric": "商务部贸易救济局首页「该国中文名」出现次数", "value": 2, "unit": "次", "period": "2026-11-09", "date": "2026-11-09", "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页样本）", "license": "政府公开信息 · 注明来源 · 控频抓取", "freq": "随站点更新（首页）", "lo": 0, "hi": 12, "direction": "正向", "norm": 0.1666666666666667, "weight": 1, "score": 16.7, "grade": "B", "state": "已算（真实数据）", "note": "仅首页样本，非全量公告库；另已结构化抽出 70 条公告（编号/标题/日期/链接）用于快照 diff。"}, {"seq": 17, "name": "印度", "iso3": "IND", "dim": "地缘政治合规", "metric": "三大制裁清单中该国相关目标数合计（UN + OFAC SDN + EU FSF）", "value": 214, "unit": "个", "period": "2026-11-09", "date": "2026-11-09", "source": "OpenSanctions statistics.json（按国 targets.countries）", "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名", "freq": "每日（index run_time）", "lo": 32, "hi": 7715, "direction": "正向", "norm": 0.02368866328257191, "weight": 1, "score": 2.4, "grade": "A", "state": "已算（真实数据）", "note": "[分项 UN 2 / OFAC 204 / EU 8] 无需下载全量实体；按国计数为公开统计值。衡量该市场与制裁清单实体的关联密度，是代理变量。"}, {"seq": 18, "name": "印度", "iso3": "IND", "dim": "合同法务", "metric": "开办企业所需天数（IC.FRM.DURS）", "value": 11.35605431, "unit": "天", "period": "2025", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "lastupdated=2026-10-08", "lo": 11.35605431, "hi": 30.88023186, "direction": "正向", "norm": 0, "weight": 1, "score": 0, "grade": "A", "state": "已算（真实数据）", "note": "制度摩擦代理变量，非合同法务风险直接度量；WGI 法治指标已下架，正式口径须由本人确认后替换。"}, {"seq": 19, "name": "印度", "iso3": "IND", "dim": "物流航运合规", "metric": "物流绩效指数 LPI 总体得分（LP.LPI.OVRL.XQ）", "value": 3.4, "unit": "1-5 分", "period": "2022", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "2022 年版；lastupdated=2026-10-08", "lo": 2.6, "hi": 4.1, "direction": "负向", "norm": 0.4666666666666667, "weight": 1, "score": 46.7, "grade": "A", "state": "已算（真实数据）", "note": "阶段 0 曾据 LPI 门户 403 误判「只能人工下载」，实为标准 API 可用（本轮勘误）。LPI 越高物流越顺畅，故按负向计分。"}, {"seq": 20, "name": "印度", "iso3": "IND", "dim": "资本流动及结算", "metric": "FDI 净流入占 GDP 比重（BX.KLT.DINV.WD.GD.ZS）", "value": 1.03111732367627, "unit": "%", "period": "2025", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "lastupdated=2026-10-08", "lo": 0.434796227853504, "hi": 8.26177302526361, "direction": "正向", "norm": 0.07618792175544518, "weight": 1, "score": 7.6, "grade": "A", "state": "已算（真实数据）", "note": "公开宏观代理变量，衡量跨境资本敞口；不是资本管制强度的直接度量，属代理变量局限。"}, {"seq": 21, "name": "巴西", "iso3": "BRA", "dim": "贸易合规", "metric": "商务部贸易救济局首页「该国中文名」出现次数", "value": 3, "unit": "次", "period": "2026-11-09", "date": "2026-11-09", "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页样本）", "license": "政府公开信息 · 注明来源 · 控频抓取", "freq": "随站点更新（首页）", "lo": 0, "hi": 12, "direction": "正向", "norm": 0.25, "weight": 1, "score": 25, "grade": "B", "state": "已算（真实数据）", "note": "仅首页样本，非全量公告库；另已结构化抽出 70 条公告（编号/标题/日期/链接）用于快照 diff。"}, {"seq": 22, "name": "巴西", "iso3": "BRA", "dim": "地缘政治合规", "metric": "三大制裁清单中该国相关目标数合计（UN + OFAC SDN + EU FSF）", "value": 32, "unit": "个", "period": "2026-11-09", "date": "2026-11-09", "source": "OpenSanctions statistics.json（按国 targets.countries）", "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名", "freq": "每日（index run_time）", "lo": 32, "hi": 7715, "direction": "正向", "norm": 0, "weight": 1, "score": 0, "grade": "A", "state": "已算（真实数据）", "note": "[分项 UN 0 / OFAC 32 / EU 0] 无需下载全量实体；按国计数为公开统计值。衡量该市场与制裁清单实体的关联密度，是代理变量。"}, {"seq": 23, "name": "巴西", "iso3": "BRA", "dim": "合同法务", "metric": "开办企业所需天数（IC.FRM.DURS）", "value": 30.88023186, "unit": "天", "period": "2025", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "lastupdated=2026-10-08", "lo": 11.35605431, "hi": 30.88023186, "direction": "正向", "norm": 1, "weight": 1, "score": 100, "grade": "A", "state": "已算（真实数据）", "note": "制度摩擦代理变量，非合同法务风险直接度量；WGI 法治指标已下架，正式口径须由本人确认后替换。"}, {"seq": 24, "name": "巴西", "iso3": "BRA", "dim": "物流航运合规", "metric": "物流绩效指数 LPI 总体得分（LP.LPI.OVRL.XQ）", "value": 3.2, "unit": "1-5 分", "period": "2022", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "2022 年版；lastupdated=2026-10-08", "lo": 2.6, "hi": 4.1, "direction": "负向", "norm": 0.5999999999999999, "weight": 1, "score": 60, "grade": "A", "state": "已算（真实数据）", "note": "阶段 0 曾据 LPI 门户 403 误判「只能人工下载」，实为标准 API 可用（本轮勘误）。LPI 越高物流越顺畅，故按负向计分。"}, {"seq": 25, "name": "巴西", "iso3": "BRA", "dim": "资本流动及结算", "metric": "FDI 净流入占 GDP 比重（BX.KLT.DINV.WD.GD.ZS）", "value": 3.40696865505948, "unit": "%", "period": "2025", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "lastupdated=2026-10-08", "lo": 0.434796227853504, "hi": 8.26177302526361, "direction": "正向", "norm": 0.379734411399999, "weight": 1, "score": 38, "grade": "A", "state": "已算（真实数据）", "note": "公开宏观代理变量，衡量跨境资本敞口；不是资本管制强度的直接度量，属代理变量局限。"}, {"seq": 26, "name": "阿联酋", "iso3": "ARE", "dim": "贸易合规", "metric": "商务部贸易救济局首页「该国中文名」出现次数", "value": 0, "unit": "次", "period": "2026-11-09", "date": "2026-11-09", "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页样本）", "license": "政府公开信息 · 注明来源 · 控频抓取", "freq": "随站点更新（首页）", "lo": 0, "hi": 12, "direction": "正向", "norm": 0, "weight": 1, "score": 0, "grade": "B", "state": "已算（真实数据）", "note": "仅首页样本，非全量公告库；另已结构化抽出 70 条公告（编号/标题/日期/链接）用于快照 diff。"}, {"seq": 27, "name": "阿联酋", "iso3": "ARE", "dim": "地缘政治合规", "metric": "三大制裁清单中该国相关目标数合计（UN + OFAC SDN + EU FSF）", "value": 816, "unit": "个", "period": "2026-11-09", "date": "2026-11-09", "source": "OpenSanctions statistics.json（按国 targets.countries）", "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名", "freq": "每日（index run_time）", "lo": 32, "hi": 7715, "direction": "正向", "norm": 0.1020434726018482, "weight": 1, "score": 10.2, "grade": "A", "state": "已算（真实数据）", "note": "[分项 UN 5 / OFAC 769 / EU 42] 无需下载全量实体；按国计数为公开统计值。衡量该市场与制裁清单实体的关联密度，是代理变量。"}, {"seq": 28, "name": "阿联酋", "iso3": "ARE", "dim": "合同法务", "metric": "开办企业所需天数（IC.FRM.DURS）", "value": null, "unit": "天", "period": null, "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "lastupdated=2026-10-08", "lo": 11.35605431, "hi": 30.88023186, "direction": "正向", "norm": null, "weight": null, "score": "NA", "grade": "A", "state": "NA · 缺该国数据", "note": "[NA 原因] World Bank 该指标无此国数据（未填充推测值）；制度摩擦代理变量，非合同法务风险直接度量；WGI 法治指标已下架，正式口径须由本人确认后替换。"}, {"seq": 29, "name": "阿联酋", "iso3": "ARE", "dim": "物流航运合规", "metric": "物流绩效指数 LPI 总体得分（LP.LPI.OVRL.XQ）", "value": 4, "unit": "1-5 分", "period": "2022", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "2022 年版；lastupdated=2026-10-08", "lo": 2.6, "hi": 4.1, "direction": "负向", "norm": 0.06666666666666643, "weight": 1, "score": 6.7, "grade": "A", "state": "已算（真实数据）", "note": "阶段 0 曾据 LPI 门户 403 误判「只能人工下载」，实为标准 API 可用（本轮勘误）。LPI 越高物流越顺畅，故按负向计分。"}, {"seq": 30, "name": "阿联酋", "iso3": "ARE", "dim": "资本流动及结算", "metric": "FDI 净流入占 GDP 比重（BX.KLT.DINV.WD.GD.ZS）", "value": 8.26177302526361, "unit": "%", "period": "2024", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "lastupdated=2026-10-08", "lo": 0.434796227853504, "hi": 8.26177302526361, "direction": "正向", "norm": 1, "weight": 1, "score": 100, "grade": "A", "state": "已算（真实数据）", "note": "公开宏观代理变量，衡量跨境资本敞口；不是资本管制强度的直接度量，属代理变量局限。"}, {"seq": 31, "name": "墨西哥", "iso3": "MEX", "dim": "贸易合规", "metric": "商务部贸易救济局首页「该国中文名」出现次数", "value": 2, "unit": "次", "period": "2026-11-09", "date": "2026-11-09", "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页样本）", "license": "政府公开信息 · 注明来源 · 控频抓取", "freq": "随站点更新（首页）", "lo": 0, "hi": 12, "direction": "正向", "norm": 0.1666666666666667, "weight": 1, "score": 16.7, "grade": "B", "state": "已算（真实数据）", "note": "仅首页样本，非全量公告库；另已结构化抽出 70 条公告（编号/标题/日期/链接）用于快照 diff。"}, {"seq": 32, "name": "墨西哥", "iso3": "MEX", "dim": "地缘政治合规", "metric": "三大制裁清单中该国相关目标数合计（UN + OFAC SDN + EU FSF）", "value": 1262, "unit": "个", "period": "2026-11-09", "date": "2026-11-09", "source": "OpenSanctions statistics.json（按国 targets.countries）", "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名", "freq": "每日（index run_time）", "lo": 32, "hi": 7715, "direction": "正向", "norm": 0.1600937133932058, "weight": 1, "score": 16, "grade": "A", "state": "已算（真实数据）", "note": "[分项 UN 0 / OFAC 1262 / EU 0] 无需下载全量实体；按国计数为公开统计值。衡量该市场与制裁清单实体的关联密度，是代理变量。"}, {"seq": 33, "name": "墨西哥", "iso3": "MEX", "dim": "合同法务", "metric": "开办企业所需天数（IC.FRM.DURS）", "value": 18.03323746, "unit": "天", "period": "2023", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "lastupdated=2026-10-08", "lo": 11.35605431, "hi": 30.88023186, "direction": "正向", "norm": 0.3419956171213983, "weight": 1, "score": 34.2, "grade": "A", "state": "已算（真实数据）", "note": "制度摩擦代理变量，非合同法务风险直接度量；WGI 法治指标已下架，正式口径须由本人确认后替换。"}, {"seq": 34, "name": "墨西哥", "iso3": "MEX", "dim": "物流航运合规", "metric": "物流绩效指数 LPI 总体得分（LP.LPI.OVRL.XQ）", "value": 2.9, "unit": "1-5 分", "period": "2022", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "2022 年版；lastupdated=2026-10-08", "lo": 2.6, "hi": 4.1, "direction": "负向", "norm": 0.8, "weight": 1, "score": 80, "grade": "A", "state": "已算（真实数据）", "note": "阶段 0 曾据 LPI 门户 403 误判「只能人工下载」，实为标准 API 可用（本轮勘误）。LPI 越高物流越顺畅，故按负向计分。"}, {"seq": 35, "name": "墨西哥", "iso3": "MEX", "dim": "资本流动及结算", "metric": "FDI 净流入占 GDP 比重（BX.KLT.DINV.WD.GD.ZS）", "value": 2.43265355818599, "unit": "%", "period": "2025", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "lastupdated=2026-10-08", "lo": 0.434796227853504, "hi": 8.26177302526361, "direction": "正向", "norm": 0.2552527472668072, "weight": 1, "score": 25.5, "grade": "A", "state": "已算（真实数据）", "note": "公开宏观代理变量，衡量跨境资本敞口；不是资本管制强度的直接度量，属代理变量局限。"}, {"seq": 36, "name": "俄罗斯", "iso3": "RUS", "dim": "贸易合规", "metric": "商务部贸易救济局首页「该国中文名」出现次数", "value": 0, "unit": "次", "period": "2026-11-09", "date": "2026-11-09", "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页样本）", "license": "政府公开信息 · 注明来源 · 控频抓取", "freq": "随站点更新（首页）", "lo": 0, "hi": 12, "direction": "正向", "norm": 0, "weight": 1, "score": 0, "grade": "B", "state": "已算（真实数据）", "note": "仅首页样本，非全量公告库；另已结构化抽出 70 条公告（编号/标题/日期/链接）用于快照 diff。"}, {"seq": 37, "name": "俄罗斯", "iso3": "RUS", "dim": "地缘政治合规", "metric": "三大制裁清单中该国相关目标数合计（UN + OFAC SDN + EU FSF）", "value": 7715, "unit": "个", "period": "2026-11-09", "date": "2026-11-09", "source": "OpenSanctions statistics.json（按国 targets.countries）", "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名", "freq": "每日（index run_time）", "lo": 32, "hi": 7715, "direction": "正向", "norm": 1, "weight": 1, "score": 100, "grade": "A", "state": "已算（真实数据）", "note": "[分项 UN 12 / OFAC 5599 / EU 2104] 无需下载全量实体；按国计数为公开统计值。衡量该市场与制裁清单实体的关联密度，是代理变量。"}, {"seq": 38, "name": "俄罗斯", "iso3": "RUS", "dim": "合同法务", "metric": "开办企业所需天数（IC.FRM.DURS）", "value": 22.53418922, "unit": "天", "period": "2019", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "lastupdated=2026-10-08", "lo": 11.35605431, "hi": 30.88023186, "direction": "正向", "norm": 0.5725278251221394, "weight": 1, "score": 57.3, "grade": "A", "state": "已算（真实数据）", "note": "制度摩擦代理变量，非合同法务风险直接度量；WGI 法治指标已下架，正式口径须由本人确认后替换。"}, {"seq": 39, "name": "俄罗斯", "iso3": "RUS", "dim": "物流航运合规", "metric": "物流绩效指数 LPI 总体得分（LP.LPI.OVRL.XQ）", "value": 2.6, "unit": "1-5 分", "period": "2022", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "2022 年版；lastupdated=2026-10-08", "lo": 2.6, "hi": 4.1, "direction": "负向", "norm": 1, "weight": 1, "score": 100, "grade": "A", "state": "已算（真实数据）", "note": "阶段 0 曾据 LPI 门户 403 误判「只能人工下载」，实为标准 API 可用（本轮勘误）。LPI 越高物流越顺畅，故按负向计分。"}, {"seq": 40, "name": "俄罗斯", "iso3": "RUS", "dim": "资本流动及结算", "metric": "FDI 净流入占 GDP 比重（BX.KLT.DINV.WD.GD.ZS）", "value": 0.434796227853504, "unit": "%", "period": "2025", "date": "2026-11-09", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "lastupdated=2026-10-08", "lo": 0.434796227853504, "hi": 8.26177302526361, "direction": "正向", "norm": 0, "weight": 1, "score": 0, "grade": "A", "state": "已算（真实数据）", "note": "公开宏观代理变量，衡量跨境资本敞口；不是资本管制强度的直接度量，属代理变量局限。"}], "method": [{"dim": "贸易合规", "proxy": "商务部贸易救济局首页该国中文名命中次数", "semantic": "公告文本里提到该国越多 → 贸易救济摩擦越密集", "direction": "正向", "grade": "B", "collect": "A · 每日可抓", "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页样本）", "license": "政府公开信息 · 注明来源 · 控频抓取", "freq": "随站点更新", "why": "政府一手中文公告，是「文本→风险系数」的真实语料", "limit": "仅首页样本、非全量公告库；已另抽 70 条结构化公告用于 diff，正式版应扩全量正文"}, {"dim": "地缘政治合规", "proxy": "三大制裁清单按国目标数合计（UN / OFAC SDN / EU FSF）", "semantic": "涉制裁实体越密集 → 地缘政治暴露越高", "direction": "正向", "grade": "A", "collect": "A · 每日 index + 官方 delta", "source": "OpenSanctions statistics.json（按国 targets.countries）", "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名", "freq": "每日", "why": "官方统计值，三大清单覆盖，版本与增量可追溯", "limit": "衡量目标市场涉制裁实体密度，非中国企业自身风险"}, {"dim": "合同法务", "proxy": "World Bank 开办企业所需天数 IC.FRM.DURS", "semantic": "设立耗时越长 → 制度摩擦越大", "direction": "正向", "grade": "A−", "collect": "A · keyless API", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "随 API 更新", "why": "官方指标，8 国中 7 国有值，语义清晰", "limit": "制度摩擦代理，非合同法务风险直接度量；阿联酋缺值 → 1 个 NA，不填推测值；WGI 法治指标已下架"}, {"dim": "物流航运合规", "proxy": "World Bank 物流绩效指数 LPI 总体得分 LP.LPI.OVRL.XQ", "semantic": "LPI 越高 → 通关与物流越顺畅 → 风险越低", "direction": "负向", "grade": "A", "collect": "A · keyless API", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "2022 年版", "why": "官方指标，8 国全覆盖，方向由指标定义唯一确定（越高越好，必须翻转）", "limit": "2022 版有滞后；阶段 0 曾因门户 403 误判「只能人工下载」，已勘误"}, {"dim": "资本流动及结算", "proxy": "World Bank FDI 净流入占 GDP 比重 BX.KLT.DINV.WD.GD.ZS", "semantic": "跨境资本敞口越大 → 需关注的结算合规事项越多", "direction": "正向", "grade": "B−", "collect": "A · keyless API", "source": "World Bank Open Data API", "license": "World Bank 开放数据 · 免费 · 须署名", "freq": "随 API 更新", "why": "官方宏观序列，8 国齐全，且有 2015/2020/2025 年度重放可做验证", "limit": "语义最弱：是资本敞口而非资本管制强度；方向敏感性见 04 文档第 4 节，不得当作对外风险评级"}], "firms": [{"key": "byd", "name": "比亚迪 BYD", "industry": "新能源汽车 / 动力电池", "scope": "整车与动力电池出口、海外本地化建厂", "markets": ["DEU", "BRA"], "topics": "贸易合规 / 地缘政治合规", "note": "建议市场仅取本批 8 个目标市场中的德国、巴西；原建议含匈牙利，本批未覆盖"}, {"key": "shein", "name": "SHEIN", "industry": "跨境电商平台", "scope": "跨境零售平台、小额包裹、平台与消费者合规", "markets": ["USA", "DEU", "BRA"], "topics": "贸易合规 / 合同法务 / 资本流动及结算", "note": "平台型业务同时触发多个维度，适合检验 5 维口径是否可区分"}, {"key": "haier", "name": "海尔智家", "industry": "家电制造 / 海外并购", "scope": "家电出口、海外并购与多国本地化经营", "markets": ["USA", "DEU", "VNM"], "topics": "合同法务 / 物流航运合规 / 资本流动及结算", "note": "与前述两家行业跨度大，可检验平台对「通用行业」是否有效"}], "firm_profiles": {"byd": {"key": "byd", "name": "比亚迪 BYD", "industry": "新能源汽车 / 动力电池", "scope": "整车与动力电池出口、海外本地化建厂", "markets": [{"iso3": "DEU", "name": "德国", "score": 17.0, "n_dim": 5}, {"iso3": "BRA", "name": "巴西", "score": 44.6, "n_dim": 5}], "by_dim": {"贸易合规": 12.5, "地缘政治合规": 0.9, "合同法务": 82.3, "物流航运合规": 30.0, "资本流动及结算": 28.2}, "overall": 30.8, "alerts": [{"dim": "贸易合规", "score": 12.5, "level": "低", "advice": "相对位置较低，保持定期更新即可", "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页样本）"}, {"dim": "地缘政治合规", "score": 0.9, "level": "低", "advice": "相对位置较低，保持定期更新即可", "source": "OpenSanctions statistics.json（按国 targets.countries）"}, {"dim": "合同法务", "score": 82.3, "level": "高", "advice": "本批 8 国相对位置偏高，建议优先核对最新公告 / 数据", "source": "World Bank Open Data API"}, {"dim": "物流航运合规", "score": 30.0, "level": "低", "advice": "相对位置较低，保持定期更新即可", "source": "World Bank Open Data API"}, {"dim": "资本流动及结算", "score": 28.2, "level": "低", "advice": "相对位置较低，保持定期更新即可", "source": "World Bank Open Data API"}], "na_dims": [], "highest": {"iso3": "BRA", "name": "巴西", "score": 44.6, "n_dim": 5}, "topics": "贸易合规 / 地缘政治合规", "note": "建议市场仅取本批 8 个目标市场中的德国、巴西；原建议含匈牙利，本批未覆盖"}, "shein": {"key": "shein", "name": "SHEIN", "industry": "跨境电商平台", "scope": "跨境零售平台、小额包裹、平台与消费者合规", "markets": [{"iso3": "USA", "name": "美国", "score": 30.1, "n_dim": 5}, {"iso3": "DEU", "name": "德国", "score": 17.0, "n_dim": 5}, {"iso3": "BRA", "name": "巴西", "score": 44.6, "n_dim": 5}], "by_dim": {"贸易合规": 41.7, "地缘政治合规": 1.0, "合同法务": 62.3, "物流航运合规": 26.7, "资本流动及结算": 21.2}, "overall": 30.6, "alerts": [{"dim": "贸易合规", "score": 41.7, "level": "中", "advice": "建议纳入常规监控，下次快照后复核", "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页样本）"}, {"dim": "地缘政治合规", "score": 1.0, "level": "低", "advice": "相对位置较低，保持定期更新即可", "source": "OpenSanctions statistics.json（按国 targets.countries）"}, {"dim": "合同法务", "score": 62.3, "level": "中", "advice": "建议纳入常规监控，下次快照后复核", "source": "World Bank Open Data API"}, {"dim": "物流航运合规", "score": 26.7, "level": "低", "advice": "相对位置较低，保持定期更新即可", "source": "World Bank Open Data API"}, {"dim": "资本流动及结算", "score": 21.2, "level": "低", "advice": "相对位置较低，保持定期更新即可", "source": "World Bank Open Data API"}], "na_dims": [], "highest": {"iso3": "BRA", "name": "巴西", "score": 44.6, "n_dim": 5}, "topics": "贸易合规 / 合同法务 / 资本流动及结算", "note": "平台型业务同时触发多个维度，适合检验 5 维口径是否可区分"}, "haier": {"key": "haier", "name": "海尔智家", "industry": "家电制造 / 海外并购", "scope": "家电出口、海外并购与多国本地化经营", "markets": [{"iso3": "USA", "name": "美国", "score": 30.1, "n_dim": 5}, {"iso3": "DEU", "name": "德国", "score": 17.0, "n_dim": 5}, {"iso3": "VNM", "name": "越南", "score": 27.3, "n_dim": 5}], "by_dim": {"贸易合规": 41.7, "地缘政治合规": 1.0, "合同法务": 32.0, "物流航运合规": 24.4, "资本流动及结算": 24.9}, "overall": 24.8, "alerts": [{"dim": "贸易合规", "score": 41.7, "level": "中", "advice": "建议纳入常规监控，下次快照后复核", "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页样本）"}, {"dim": "地缘政治合规", "score": 1.0, "level": "低", "advice": "相对位置较低，保持定期更新即可", "source": "OpenSanctions statistics.json（按国 targets.countries）"}, {"dim": "合同法务", "score": 32.0, "level": "低", "advice": "相对位置较低，保持定期更新即可", "source": "World Bank Open Data API"}, {"dim": "物流航运合规", "score": 24.4, "level": "低", "advice": "相对位置较低，保持定期更新即可", "source": "World Bank Open Data API"}, {"dim": "资本流动及结算", "score": 24.9, "level": "低", "advice": "相对位置较低，保持定期更新即可", "source": "World Bank Open Data API"}], "na_dims": [], "highest": {"iso3": "USA", "name": "美国", "score": 30.1, "n_dim": 5}, "topics": "合同法务 / 物流航运合规 / 资本流动及结算", "note": "与前述两家行业跨度大，可检验平台对「通用行业」是否有效"}}, "business_rules": [{"dim": "贸易合规", "keys": ["出口", "进口", "报关", "关税", "贸易救济", "反倾销", "反补贴", "配额", "原产地", "海关", "跨境电商", "零售平台", "货代"], "why": "涉及货物/服务跨境流动，贸易救济公告与关税规则变动直接影响业务"}, {"dim": "地缘政治合规", "keys": ["制裁", "出口管制", "管制", "实体清单", "芯片", "半导体", "军工", "双用途", "能源", "敏感技术", "动力电池", "整车"], "why": "涉及受管制技术或敏感地区，制裁清单变化可能改变可交易对手范围"}, {"dim": "合同法务", "keys": ["设立", "子公司", "建厂", "本地化", "并购", "合资", "经销", "代理", "合同", "用工", "注册", "实体", "平台与消费者"], "why": "涉及在当地设立实体或签订长期合同，制度摩擦影响设立与履约成本"}, {"dim": "物流航运合规", "keys": ["物流", "航运", "海运", "空运", "仓储", "清关", "供应链", "港口", "运输", "小额包裹", "货代"], "why": "涉及跨境物流执行，通关效率与航运限制影响交付"}, {"dim": "资本流动及结算", "keys": ["结算", "跨境支付", "外汇", "融资", "投资", "并购", "资金", "汇款", "资本", "上市", "分红"], "why": "涉及资金跨境，结算与资本流动规则变化影响回款与资金安排"}], "action_plan": {"贸易合规": {"monitor": "商务部贸易救济局公告、WTO 贸易救济通报", "trigger": "目标市场出现含本国 / 本品类关键词的新公告；或本维度分数单次跳变 ≥ 20 分", "freq": "每日（公告源可日更）", "owner": "外贸合规岗 · 业务负责人", "levels": {"高": ["核对最新公告标题 / 涉案品类是否覆盖本企业出口清单", "在新规则确认前提请业务负责人复核报价与税则归类", "把该市场列入下一轮快照的重点 diff 观察名单"], "中": ["把该市场公告源加入常规监测清单", "下次快照后复核本维度分数是否变化"], "低": ["保持现有监测频率，无需额外动作"]}}, "地缘政治合规": {"monitor": "OpenSanctions 三大清单每日版本与官方 delta", "trigger": "清单版本更新且目标国按国目标数变化；或交易对手命中名单", "freq": "每日（清单每日发版）", "owner": "合规岗 · 法务", "levels": {"高": ["核对交易对手 / 最终用户是否在最新清单内（由合规岗执行）", "把新增目标国列入扩展观察层，跟踪按国计数变化", "在内部流程中留存本次清单版本与核对记录"], "中": ["订阅清单版本变更提醒", "下次快照后复核按国计数"], "低": ["保持现有监测频率，无需额外动作"]}}, "合同法务": {"monitor": "World Bank 开办企业指标、目标国官方商事登记公开信息", "trigger": "指标年度值更新；或当地设立 / 合同规则发生公开变动", "freq": "按数据源更新频率（年度 / 随 API）", "owner": "法务 · 海外业务负责人", "levels": {"高": ["核对当地设立流程与所需材料清单是否变化", "提请法务复核长期合同模板与争议解决条款", "把制度摩擦变化写入下一期风险快照说明"], "中": ["纳入季度复核清单", "下次快照后复算本维度分数"], "低": ["保持定期更新即可"]}}, "物流航运合规": {"monitor": "World Bank LPI、目标国海关与航运公开通告", "trigger": "LPI 版本更新；或出现航线 / 港口 / 清关规则变动公告", "freq": "按数据源更新频率（LPI 2022 版）", "owner": "供应链 · 物流负责人", "levels": {"高": ["核对通关时效与航线可用性", "提请供应链准备备选物流路径", "把变动公告存入规则库并标注日期与来源"], "中": ["纳入月度物流复核", "下次快照后复核 LPI 翻转后的分数"], "低": ["保持定期更新即可"]}}, "资本流动及结算": {"monitor": "World Bank FDI / 宏观序列、目标国外汇与结算公开规则", "trigger": "年度指标更新；或结算 / 外汇规则出现公开变动", "freq": "按数据源更新频率（年度）", "owner": "财务 · 资金岗", "levels": {"高": ["核对收付款路径与币种安排是否受影响", "提请财务复核跨境资金计划的备选方案", "注意本维度为弱代理，不得据此对外作风险评级"], "中": ["纳入季度资金复核", "下次快照后复算本维度分数"], "低": ["保持定期更新即可"]}}}, "scope_basis": ["按老师口述 P21，很多国家不是主要出口目的地，本批只保留 8 个重点市场（5 维 × 8 国 = 40 行台账）。", "规模依据（Source: UN Comtrade，2025 年年度值，抓取日 2026-11-09）：中国出口总额 37,764 亿美元；本批 8 国中数据可得的 7 国合计 10,751 亿美元，占中国出口总额 28.47%。", "按份额排序：美国 11.15%、越南 5.26%、德国 3.13%、俄罗斯 2.74%、墨西哥 2.36%、阿联酋 1.93%、巴西 1.9%；印度在该公开端点逐年返回 0 条，份额留空、不填造数字（见下表）。", "区域覆盖：北美（美国、墨西哥）、欧盟（德国）、东盟（越南）、南亚（印度）、拉美（巴西）、中东（阿联酋）、欧亚（俄罗斯）；兼顾主要出口目的地与贸易救济 / 制裁事件相对高发、便于验证「自动更新 → 分数跳变」的市场。", "口径与许可：reporter=156 中国 / flow=X 出口 / cmd=TOTAL / HS / 年度 / USD FOB；API 返回 isReported=false、isAggregate=true，属 Comtrade 聚合口径，与中国海关直接上报口径可能不一致，仅作相对规模说明。海关总署 stats.customs.gov.cn 实测 HTTP 412 未取得数据，按本人授权改用 UN Comtrade 替代、不混用两套口径。数据版权归联合国统计司，仅引用少量汇总值并标注 Source: UN Comtrade，不整体再分发原始记录。", "上述贸易数字只用于说明「为何选这 8 国」，不进入 40 行评分、不参与归一化、不改变任何系数与权重。", "8 国之外另设 24 国「扩展观察层」（官方清单计数线索，非评分），回应「灰色国家是否就没有风险」的疑问。"], "trade_scope": {"rows": [{"iso3": "USA", "name": "美国", "code": "842", "series": [{"year": "2023", "yi": 5012}, {"year": "2024", "yi": 5256}, {"year": "2025", "yi": 4210}], "share": 11.15, "trend": -16.0}, {"iso3": "VNM", "name": "越南", "code": "704", "series": [{"year": "2023", "yi": 1376}, {"year": "2024", "yi": 1619}, {"year": "2025", "yi": 1986}], "share": 5.26, "trend": 44.3}, {"iso3": "DEU", "name": "德国", "code": "276", "series": [{"year": "2023", "yi": 1006}, {"year": "2024", "yi": 1071}, {"year": "2025", "yi": 1183}], "share": 3.13, "trend": 17.6}, {"iso3": "RUS", "name": "俄罗斯", "code": "643", "series": [{"year": "2023", "yi": 1109}, {"year": "2024", "yi": 1153}, {"year": "2025", "yi": 1035}], "share": 2.74, "trend": -6.7}, {"iso3": "MEX", "name": "墨西哥", "code": "484", "series": [{"year": "2023", "yi": 815}, {"year": "2024", "yi": 902}, {"year": "2025", "yi": 892}], "share": 2.36, "trend": 9.4}, {"iso3": "ARE", "name": "阿联酋", "code": "784", "series": [{"year": "2023", "yi": 557}, {"year": "2024", "yi": 656}, {"year": "2025", "yi": 729}], "share": 1.93, "trend": 30.9}, {"iso3": "BRA", "name": "巴西", "code": "076", "series": [{"year": "2023", "yi": 591}, {"year": "2024", "yi": 721}, {"year": "2025", "yi": 716}], "share": 1.9, "trend": 21.2}, {"iso3": "IND", "name": "印度", "code": "356", "series": [{"year": "2023", "yi": null}, {"year": "2024", "yi": null}, {"year": "2025", "yi": null}], "share": null, "trend": null}], "latest_year": "2025", "world_yi": 37764, "covered_count": 7, "covered_share": 28.47, "fetch": "2026-11-09", "citation": "Source: UN Comtrade.", "citation_url": "https://comtradeplus.un.org/", "license": "UN Comtrade 数据版权归联合国统计司（UNSD）。按其 Policy on use and re-dissemination 与 Re-dissemination of data：允许在少量表格 / 图表 / 可视化中发表有限量数据（含教学、非商业用途，无需另行许可），须标注 'Source: UN Comtrade.'；不得整体再分发原始数据集。本文件只存 8 国 × 3 年汇总数值与请求元数据。", "caveats": ["海关总署 stats.customs.gov.cn 实测 HTTP 412（反爬），未取得数据；按本人授权改用 UN Comtrade 替代，不混用两套统计口径。", "UN Comtrade 公开预览端点单次只允许 1 个 period；多伙伴用逗号列表，逐年分开请求。", "API 返回 isReported=false / isAggregate=true，为 Comtrade 聚合口径，与中国海关直接上报口径可能不一致；仅用于选国的相对规模说明，不作为精确贸易统计对外引用。", "2025 年度值可能随各国报送继续修订；已同时保留 2023–2025 三年序列便于核对。", "中国→印度（partnerCode=356）在预览端点 2023/2024/2025 逐年返回 count=0，镜像口径（印度上报自中国进口）亦无数据；该国份额留空，不填造数字。"], "india_checks": [{"year": "2023", "http": "200", "count": 0, "rows": 0, "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=156&period=2023&partnerCode=356&cmdCode=TOTAL&flowCode=X&partner2Code=0&customsCode=C00&motCode=0&maxRecords=50"}, {"year": "2024", "http": "200", "count": 0, "rows": 0, "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=156&period=2024&partnerCode=356&cmdCode=TOTAL&flowCode=X&partner2Code=0&customsCode=C00&motCode=0&maxRecords=50"}, {"year": "2025", "http": "200", "count": 0, "rows": 0, "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=156&period=2025&partnerCode=356&cmdCode=TOTAL&flowCode=X&partner2Code=0&customsCode=C00&motCode=0&maxRecords=50"}]}, "rules": {"meta": {"generated": "2026-11-09 19:03", "title": "全球合规规则 / 事件索引（框架级）", "classroom_basis": "第七周课堂逐字稿 P21「先得获取一个全球的、大致的法律数据库」；P21「只要关注主要的出口市场」；P22「所有东西本地化」；P23「评估法律/规则变化带来的风险」", "scope_note": "本索引是「大致的、框架级」规则与规则变动索引：按老师口述，只优先覆盖主要出口市场（8 个评分市场）与 24 个扩展观察国，并保留全球级数据集 / 指标口径。它不是完整法条库，不含任何法条全文、判例或当地语言法规。", "boundary_note": "所有条目均由已落盘的真实抓取结果派生，未编造任何法律条文、生效日期或处罚事实；首页公告若无日期则留空并注明，不推测。规则库只用于检索与变化监测，不构成法律意见，也不直接参与 0–100 分计算（分数唯一真源为 xlsx 台账 40 行）。", "localization": "索引与网页全部本地内嵌（data/legal_rules.json → web/index.html），不调用云端大模型或境外法条服务，不上传任何企业名称 / 经营内容。", "rule_count": 111, "scored_markets": 8, "watch_countries": 24, "source_stamp": "2026-11-09 14:30"}, "sources": [{"id": "mofcom", "name": "商务部贸易救济局", "kind": "政府公开信息", "freq": "随站点更新", "license": "政府公开信息 · 注明来源 · 控频抓取", "url": "https://trb.mofcom.gov.cn/", "count": 70}, {"id": "opensanctions", "name": "OpenSanctions 三大清单官方统计", "kind": "官方清单 / 增量", "freq": "每日", "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名", "url": "https://data.opensanctions.org/datasets/latest/index.json", "count": 36}, {"id": "worldbank", "name": "World Bank Open Data API", "kind": "宏观指标口径", "freq": "随 API 更新", "license": "World Bank 开放数据 · 免费 · 须署名", "url": "https://api.worldbank.org/v2/", "count": 5}], "not_covered": [{"name": "知识产权 / 技术出口管制", "basis": "课堂口述 P22：知识产权、技术出口属出口管制外延", "status": "框架扩展位，未纳入本批 40 行评分，不填造数据"}, {"name": "数字服务 / AI 出口管制", "basis": "课堂口述 P22：数字服务、AI 相关出口管制", "status": "框架扩展位，未纳入本批 40 行评分，不填造数据"}, {"name": "投资审查 / 海外资产管理", "basis": "课堂口述 P22–P23：投资合规、海外资产", "status": "框架扩展位；本批仅有 FDI/GDP 宏观敞口作弱代理，不含审查规则"}, {"name": "海外劳工 / 当地用工", "basis": "课堂口述 P23：海外工厂的劳工合规", "status": "框架扩展位，未纳入本批 40 行评分，不填造数据"}, {"name": "环境保护 / 当地环保合规", "basis": "课堂口述 P23：环境保障合规", "status": "框架扩展位，未纳入本批 40 行评分，不填造数据"}, {"name": "数据跨境 / 隐私与信息安全", "basis": "课堂口述 P22：本地化与信息安全要求", "status": "本批在工程层落实（数据本地落盘、零外链），未作为风险维度计分"}, {"name": "反海外腐败 / 反贿赂", "basis": "出海合规常见外延，老师未点名，属框架可扩位", "status": "框架扩展位，未纳入本批 40 行评分，不填造数据"}], "items": [{"id": "R001", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "司法部新闻发言人就欧盟外国补贴调查相关做法构成不当域外管辖答记者问", "date": "", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/gzdt/art/2026/art_22d466a21d3f46aa95815e67fb47a160.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R002", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "司法部发布关于欧盟外国补贴调查相关做法构成不当域外管辖的公告", "date": "", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/gzdt/art/2026/art_3c3b92c29e3e4a948a6f9bcdabf0edf2.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R003", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "2025年进口贸易救济工作培训班在京举办", "date": "", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/gzdt/art/2025/art_01b608a4e51e4b53aafd8c735b2b1868.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R004", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "关于《贸易救济措施反规避调查规则（征求意见稿）》公开征求意见的通知", "date": "", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/gzdt/art/2025/art_ddaf84d81c4d486abfd25b3cee66a9d6.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R005", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "王新副局长主持召开相关猪肉及猪副产品反倾销案听证会", "date": "", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/tphspxw/art/2025/art_97d7badb2cbe46f58085450fbbd461ca.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R006", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "2025年全国贸易摩擦应对工作会议在京召开", "date": "", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/tphspxw/art/2025/art_6985a384d7824a829881790c75e6f13b.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R007", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "彭涛局长主持召开进口牛肉保障措施调查听证会", "date": "", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/tphspxw/art/2025/art_ded7b1540e8c49ae8ce99fd7887f2fa2.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R008", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "[第 2026年第56号 号] 商务部公告2026年第56号 公布对原产于欧盟、日本的进口乙叉降冰片烯发起反倾销立案调查", "date": "2026-11-06", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/myjjdc/art/2026/art_946fe34ebb45498fbce90690af16a908.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R009", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "[第 2026年第57号 号] 商务部公告2026年第57号 公布对原产于欧盟的进口对位芳纶长丝发起反倾销立案调查", "date": "2026-11-06", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/myjjdc/art/2026/art_5f87dbe4bd58453ab4a9d1a78def53de.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R010", "kind": "规则动态·公告", "country": "美国", "iso3": "USA", "dimension": "贸易合规", "title": "[第 2026年第55号 号] 商务部公告2026年第55号 公布对原产于美国的进口正丙醇所适用反补贴措施的期终复审裁定", "date": "2026-11-05", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/myjjdc/art/2026/art_3977c59690b444e4985a9485ba5bfab6.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R011", "kind": "规则动态·公告", "country": "美国", "iso3": "USA", "dimension": "贸易合规", "title": "[第 2026年第54号 号] 商务部公告2026年第54号 公布对原产于美国的进口正丙醇所适用反倾销措施的期终复审裁定", "date": "2026-11-05", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/myjjdc/art/2026/art_aea98a6ec07c4908bd83af2f3e9766f9.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R012", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "关于2026年度牛肉保障措施执行提示信息（十）", "date": "2026-11-03", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/myjjdc/art/2026/art_1b562014abcb4093b264030028031a8a.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R013", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "关于发放对硝基甲苯反倾销案调查问卷的通知", "date": "2026-10-26", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/myjjdc/art/2026/art_0d74d22765ec4490bce3ae60c7ffba83.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R014", "kind": "规则动态·公告", "country": "美国", "iso3": "USA", "dimension": "贸易合规", "title": "[第 2026年第41号 号] 商务部公告2026年第41号 公布延长对美国破坏全球产供链相关做法和措施贸易壁垒调查期限决定", "date": "2026-09-27", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mybldc/art/2026/art_a9e8355f3cf148eca2a0e32c0e3af70a.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R015", "kind": "规则动态·公告", "country": "美国", "iso3": "USA", "dimension": "贸易合规", "title": "[第 2026年第42号 号] 商务部公告2026年第42号 公布延长对美国阻碍绿色产品贸易相关做法和措施贸易壁垒调查期限决定", "date": "2026-09-27", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mybldc/art/2026/art_157356aa8f6844c5a0eec765fcefb4ed.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R016", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "关于发放相关进口打印复印办公设备对外贸易国家安全调查利害关系方问卷的通知", "date": "2026-08-31", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mybldc/art/2026/art_839692c0d02b49cdac0717b48df85a92.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R017", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "[第 2026年第33号 号] 商务部公告2026年第33号 公布对相关进口打印复印办公设备发起对外贸易国家安全立案调查", "date": "2026-08-05", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mybldc/art/2026/art_40aee10bbbef4c1a88e81e63b9a421bf.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R018", "kind": "规则动态·公告", "country": "美国", "iso3": "USA", "dimension": "贸易合规", "title": "关于发放对美国阻碍绿色产品贸易相关做法和措施贸易壁垒调查问卷和接收公众评论意见的通知", "date": "2026-04-15", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mybldc/art/2026/art_cf7b6978889b4f4694857574a305ce8b.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R019", "kind": "规则动态·公告", "country": "美国", "iso3": "USA", "dimension": "贸易合规", "title": "美国对华木制栅栏组件发起反倾销反补贴调查", "date": "2026-11-05", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/mddq/myjjaj/art/2026/art_8324ca5d5df9457d90f6b4d803b52f68.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R020", "kind": "规则动态·公告", "country": "美国", "iso3": "USA", "dimension": "贸易合规", "title": "美国对华胺类化合物发起反倾销反补贴调查", "date": "2026-10-21", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/mddq/myjjaj/art/2026/art_ee51d3dd616241b8bd86224043339f1b.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R021", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "新西兰决定不对铝型材采取保障措施", "date": "2026-10-21", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/mddq/myjjaj/art/2026/art_4677d55f6c8d448ba5887f0d42812c7c.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R022", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "美对华瓦楞纸披萨盒发起反倾销调查", "date": "2026-10-21", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/mddq/myjjaj/art/2026/art_a7415e079ba44018be8981c69ed21a68.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R023", "kind": "规则动态·公告", "country": "美国、越南", "iso3": "USA", "dimension": "贸易合规", "title": "美国对中国、越南和马来西亚空气压缩机反补贴调查作出初裁", "date": "2026-09-30", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/mddq/myjjaj/art/2026/art_bcb60a49aee44735979be5e78dc157ee.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R024", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "欧盟对华聚醚多元醇发起反倾销调查", "date": "2026-07-01", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/ozdqfb/art/2026/art_ec0186968a86475b9e0a4f25e618949d.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R025", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "欧盟对我聚对苯二甲酸-己二酸丁二醇酯等相关产品发起反倾销调查", "date": "2026-06-05", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/ozdqfb/art/2026/art_42bf746e305b4aab9e8e981bf4dbad7b.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R026", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "欧盟对我焊接钢丝网产品发起反倾销调查", "date": "2026-06-04", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/ozdqfb/art/2026/art_4a58524137d94ecaab196e4fa17c3535.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R027", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "欧盟对华烷基膦酸及其钠盐作出反倾销初裁", "date": "2026-05-14", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/ozdqfb/art/2026/art_f109e3ed32b14b18b5d1a6da72e5627c.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R028", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "欧盟对华聚酯纺粘无纺布作出反倾销初裁", "date": "2026-05-14", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/ozdqfb/art/2026/art_a747bcdf1a634dea993574dadc2f9044.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R029", "kind": "规则动态·公告", "country": "印度", "iso3": "IND", "dimension": "贸易合规", "title": "印度尼西亚对华高吸水性聚合物启动反倾销调查", "date": "2026-08-18", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/yfdqfb/art/2026/art_ef14e6f46de7409eb17351585b1201db.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R030", "kind": "规则动态·公告", "country": "印度", "iso3": "IND", "dimension": "贸易合规", "title": "印度对纯碱启动保障措施调查", "date": "2026-04-13", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/yfdqfb/art/2026/art_7e91aa678be14744b19b22666f86d36b.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R031", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "埃及对进口钢坯实施保障措施", "date": "2026-04-13", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/yfdqfb/art/2026/art_15bbfaf1fbee494d8e1e25d8f60f7a77.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R032", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "埃及对进口热轧板卷实施保障措施", "date": "2026-04-13", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/yfdqfb/art/2026/art_718615d475844a84a8292ba214bf1efb.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R033", "kind": "规则动态·公告", "country": "越南", "iso3": "VNM", "dimension": "贸易合规", "title": "越南对华热轧板卷反规避作出初裁", "date": "2026-04-10", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/yfdqfb/art/2026/art_dc142cec63be411f908b214941e10e52.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R034", "kind": "规则动态·公告", "country": "墨西哥", "iso3": "MEX", "dimension": "贸易合规", "title": "墨西哥对华成人自行车作出反倾销初裁", "date": "2026-10-16", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/lmdqfb/art/2026/art_d5ab99222c0946da8c72d65c1ecd4426.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R035", "kind": "规则动态·公告", "country": "巴西", "iso3": "BRA", "dimension": "贸易合规", "title": "巴西对华镁锭发起反倾销日落复审调查", "date": "2026-10-08", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/lmdqfb/art/2026/art_92f3670bbe75427b9f6b3dc8657a41e9.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R036", "kind": "规则动态·公告", "country": "巴西", "iso3": "BRA", "dimension": "贸易合规", "title": "巴西对华丙烯酸异辛酯发起反倾销调查", "date": "2026-10-08", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/lmdqfb/art/2026/art_313f1e58f14d4d3f8ead34888b5758d4.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R037", "kind": "规则动态·公告", "country": "巴西", "iso3": "BRA", "dimension": "贸易合规", "title": "巴西对华镀锌低碳钢丝六角网发起反倾销调查", "date": "2026-10-08", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/lmdqfb/art/2026/art_5f09f7dd149e440897cdd7228fc61a29.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R038", "kind": "规则动态·公告", "country": "墨西哥", "iso3": "MEX", "dimension": "贸易合规", "title": "墨西哥对华铝制炊具启动反倾销日落复审调查", "date": "2026-09-30", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/lmdqfb/art/2026/art_00e5b628858647a5a11298ed8f85e08f.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R039", "kind": "规则动态·公告", "country": "美国", "iso3": "USA", "dimension": "贸易合规", "title": "美国企业对特定挤出涂层磁线提起337调查申请", "date": "2026-09-30", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/mgdc/zxdt/art/2026/art_d23d068ca463449eb7071c9ac4a14987.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R040", "kind": "规则动态·公告", "country": "美国", "iso3": "USA", "dimension": "贸易合规", "title": "美国企业对特定垂直电力传输系统及其组成部分和下游计算机系统提起337调查申请", "date": "2026-09-10", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/mgdc/zxdt/art/2026/art_f7de204eeb6c4bbabdffde8da70fa2bc.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R041", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "外国企业对特定电动摇椅、滑动摇椅结构及其下游座椅单元提起337调查申请", "date": "2026-08-25", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/mgdc/zxdt/art/2026/art_ae519cc46eab4affb8b97efc0d73d3af.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R042", "kind": "规则动态·公告", "country": "美国", "iso3": "USA", "dimension": "贸易合规", "title": "美国企业对特定可穿戴式吸奶器、相关储奶容器及其组件提起337调查申请", "date": "2026-08-21", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/mgdc/zxdt/art/2026/art_f3b990a7670c4110b0124077883a3cc3.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R043", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "外国企业对特定二次圆柱形电池、电池组件及包含该组件的产品提起337调查申请", "date": "2026-08-03", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/mgdc/zxdt/art/2026/art_123aaecb57994e2fb872d7057b57e3bc.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R044", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "相关国家（地区）贸易救济措施公告网址（仅供参考）", "date": "2020-07-30", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/mymcyd/xgwz/art/2020/art_d8498dc3016f43ddb0a3ad4682430c1b.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R045", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "中方历年提案", "date": "2017-09-04", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/gztp/WTOfqxfbt/zflnta/art/2011/art_0a5a0205a9384bf9885ab14fd5e2645e.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R046", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "主席案文", "date": "2011-05-16", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/gztp/WTOfqxfbt/zxaw/art/2011/art_f08faeda1d124ecfbf667637d3e5db73.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R047", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "2010年4月 主席第二稿案文第九次磋商", "date": "2010-05-07", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/gztp/WTOfqxfbt/zflntafb/zxdegaw/art/2011/art_a6bb53dfb3a445c4a4452ded6af85d1f.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R048", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "2010年3月 主席第二稿案文第八次磋商", "date": "2010-03-07", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/gztp/WTOfqxfbt/zflntafb/zxdegaw/art/2011/art_cf773bc371a044d5adc467cfb73d3457.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R049", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "2010年1月 主席第二稿案文第七次磋商", "date": "2010-01-30", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/gztp/WTOfqxfbt/zflntafb/zxdegaw/art/2011/art_0fe1fbe7733d43a1907f86100600e76f.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R050", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "2011年对日本贸易政策审议关注", "date": "2011-05-12", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/gztp/lfyblh/art/2011/art_d1e785840b5a4c228db950478a660551.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R051", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "《区域全面经济伙伴关系协定》（RCEP）", "date": "2021-03-04", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/gztp/FTAmyjjtp/art/2021/art_605dfadfe949473a81b92b57a3f31663.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R052", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "中国-冰岛", "date": "2021-03-04", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/gztp/FTAmyjjtp/art/2021/art_49c80028435e4a0dbe740a137ca2caec.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R053", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "中国-新加坡（升级）", "date": "2021-03-04", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/gztp/FTAmyjjtp/art/2021/art_494087c217384686879e815cdfd99e9c.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R054", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "中国-瑞士", "date": "2021-03-04", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/gztp/FTAmyjjtp/art/2021/art_9d9e204649e347a5ba926993750f3ea6.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R055", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "中国-毛里求斯", "date": "2021-03-04", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/gztp/FTAmyjjtp/art/2021/art_d09f34c1aadf4edfaeea148fbfe19342.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R056", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "WTO发布2015年世界贸易报告", "date": "2015-11-03", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/gztp/dbhqydt/dbdt/art/2015/art_6dc175aae4da4206b4b73b77e477c2f2.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R057", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "WTO：G20国家贸易限制措施数量略有下降", "date": "2015-09-11", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/gztp/dbhqydt/dbdt/art/2015/art_c3366c05646149acb28ed579501d3834.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R058", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "WTO秘书处就各成员的数量限制措施发布报告", "date": "2015-09-11", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/gztp/dbhqydt/dbdt/art/2015/art_bfdc01540f7b4c248d935b99f7b81c7b.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R059", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "二十国集团贸易救济调查情况综述", "date": "2015-09-11", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/gztp/dbhqydt/dbdt/art/2015/art_52acfe5d14254700abeaf89c70c95a46.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R060", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "阿泽维多：WTO争端解决助力于遏制保护主义", "date": "2015-06-30", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/gztp/dbhqydt/dbdt/art/2015/art_3f6d0238a2e946f0add006ab3015a959.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R061", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "中泰贸易救济合作机制第6次会议在京召开", "date": "2023-09-11", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/myjjhzjz/art/2023/art_e3d1ec6524be4169a39dfd959550e849.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R062", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "中韩贸易救济合作机制第21次会议暨中韩自贸区贸易救济委员会第6次会议召开", "date": "2022-04-21", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/myjjhzjz/art/2022/art_e634ae8f02c0434da4607e745e74c0c6.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R063", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "中国埃及贸易救济合作机制召开第五次会议", "date": "2021-10-29", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/myjjhzjz/art/2021/art_a6f77260875247a5b86230c460d5ae2a.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R064", "kind": "规则动态·公告", "country": "越南", "iso3": "VNM", "dimension": "贸易合规", "title": "中国与越南召开首次贸易救济交流会议", "date": "2021-06-24", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/myjjhzjz/art/2021/art_5597e7da790b4b94b6c04e1466a610ac.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R065", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "中泰举行贸易救济合作机制第5次会议", "date": "2020-11-17", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/myjjhzjz/art/2020/art_59b4630b773d48b8a71464677a08ea64.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R066", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "2023年进口贸易救济工作业务培训班在四川省举办", "date": "2023-10-23", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/jlpx/art/2023/art_eb230a8783ca4afe80660660eaf724ea.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R067", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "2021年应对贸易摩擦培训班在浙江举办", "date": "2021-06-18", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/jlpx/art/2021/art_a1c4e7d52cc64efea3e703292b4c7955.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R068", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "2019年贸易救济与维护产业安全业务培训班在宁夏举办", "date": "2019-10-18", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/jlpx/art/2019/art_72ec55a4428246978682bc3d24566256.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R069", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "2019年度应对贸易摩擦培训班在四川举办", "date": "2019-08-16", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/jlpx/art/2019/art_9abcef10b0204175aa447d260df62d9b.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R070", "kind": "规则动态·公告", "country": "全球 / 未分国", "iso3": "", "dimension": "贸易合规", "title": "贸易救济与维护产业安全业务培训班在济南举办", "date": "2018-11-13", "source": "商务部贸易救济局 trb.mofcom.gov.cn（政府公开信息）", "url": "https://trb.mofcom.gov.cn/jlpx/art/2018/art_657c42d351204e178817cc47ef924f0f.html", "note": "首页结构化抽取样本；标题未含日期时以公告正文页为准，本索引不推测日期。命中目标国中文名时归入该国，否则归为全球/未分国；同一公告可被多国检索。"}, {"id": "R071", "kind": "清单·数据集", "country": "全球", "iso3": "", "dimension": "地缘政治合规", "title": "un_sc_sanctions · UN Security Council Consolidated Sanctions · 版本 20261109040104-mja", "date": "2026-10-29", "source": "OpenSanctions 官方 index.json / statistics.json（CC BY-NC 4.0，限非商业，须署名）", "url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261109040104-mja/statistics.json", "note": "官方统计覆盖 78 个国家/地区，目标数 1001、实体数 2910；本索引只落盘聚合计数，不落盘任何实体姓名或标识。"}, {"id": "R072", "kind": "清单·数据集", "country": "全球", "iso3": "", "dimension": "地缘政治合规", "title": "us_ofac_sdn · US OFAC Specially Designated Nationals (SDN) List · 版本 20261109061005-ehm", "date": "2026-11-06", "source": "OpenSanctions 官方 index.json / statistics.json（CC BY-NC 4.0，限非商业，须署名）", "url": "https://data.opensanctions.org/artifacts/us_ofac_sdn/20261109061005-ehm/statistics.json", "note": "官方统计覆盖 195 个国家/地区，目标数 20541、实体数 72987；本索引只落盘聚合计数，不落盘任何实体姓名或标识。"}, {"id": "R073", "kind": "清单·数据集", "country": "全球", "iso3": "", "dimension": "地缘政治合规", "title": "eu_fsf · EU Financial Sanctions Files (FSF) · 版本 20261107065707-cjr", "date": "2026-10-26", "source": "OpenSanctions 官方 index.json / statistics.json（CC BY-NC 4.0，限非商业，须署名）", "url": "https://data.opensanctions.org/artifacts/eu_fsf/20261107065707-cjr/statistics.json", "note": "官方统计覆盖 114 个国家/地区，目标数 6163、实体数 16045；本索引只落盘聚合计数，不落盘任何实体姓名或标识。"}, {"id": "R074", "kind": "清单·增量文件", "country": "全球", "iso3": "", "dimension": "地缘政治合规", "title": "OpenSanctions un_sc_sanctions 官方 entities.delta.json（20261107160106-oqu）", "date": "2026-11-09", "source": "OpenSanctions 官方 delta 文件（CC BY-NC 4.0，限非商业，须署名）", "url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261107160106-oqu/entities.delta.json", "note": "仅保留聚合操作计数 {'DEL': 1, 'ADD': 1, 'MOD': 1}；仅保留聚合计数，未落盘任何实体标识或姓名"}, {"id": "R075", "kind": "清单·按国线索", "country": "美国", "iso3": "USA", "dimension": "地缘政治合规", "title": "美国：三大清单按国目标数合计 121 个", "date": "2026-11-09", "source": "OpenSanctions 官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 12 ｜ OFAC SDN 91 ｜ EU FSF 18。计数线索，非 0–100 评分；该值是「目标市场涉制裁实体密度」，不是企业自身风险。"}, {"id": "R076", "kind": "清单·按国线索", "country": "德国", "iso3": "DEU", "dimension": "地缘政治合规", "title": "德国：三大清单按国目标数合计 177 个", "date": "2026-11-09", "source": "OpenSanctions 官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 7 ｜ OFAC SDN 148 ｜ EU FSF 22。计数线索，非 0–100 评分；该值是「目标市场涉制裁实体密度」，不是企业自身风险。"}, {"id": "R077", "kind": "清单·按国线索", "country": "越南", "iso3": "VNM", "dimension": "地缘政治合规", "title": "越南：三大清单按国目标数合计 34 个", "date": "2026-11-09", "source": "OpenSanctions 官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 1 ｜ OFAC SDN 30 ｜ EU FSF 3。计数线索，非 0–100 评分；该值是「目标市场涉制裁实体密度」，不是企业自身风险。"}, {"id": "R078", "kind": "清单·按国线索", "country": "印度", "iso3": "IND", "dimension": "地缘政治合规", "title": "印度：三大清单按国目标数合计 214 个", "date": "2026-11-09", "source": "OpenSanctions 官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 2 ｜ OFAC SDN 204 ｜ EU FSF 8。计数线索，非 0–100 评分；该值是「目标市场涉制裁实体密度」，不是企业自身风险。"}, {"id": "R079", "kind": "清单·按国线索", "country": "巴西", "iso3": "BRA", "dimension": "地缘政治合规", "title": "巴西：三大清单按国目标数合计 32 个", "date": "2026-11-09", "source": "OpenSanctions 官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 0 ｜ OFAC SDN 32 ｜ EU FSF 0。计数线索，非 0–100 评分；该值是「目标市场涉制裁实体密度」，不是企业自身风险。"}, {"id": "R080", "kind": "清单·按国线索", "country": "阿联酋", "iso3": "ARE", "dimension": "地缘政治合规", "title": "阿联酋：三大清单按国目标数合计 816 个", "date": "2026-11-09", "source": "OpenSanctions 官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 5 ｜ OFAC SDN 769 ｜ EU FSF 42。计数线索，非 0–100 评分；该值是「目标市场涉制裁实体密度」，不是企业自身风险。"}, {"id": "R081", "kind": "清单·按国线索", "country": "墨西哥", "iso3": "MEX", "dimension": "地缘政治合规", "title": "墨西哥：三大清单按国目标数合计 1262 个", "date": "2026-11-09", "source": "OpenSanctions 官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 0 ｜ OFAC SDN 1262 ｜ EU FSF 0。计数线索，非 0–100 评分；该值是「目标市场涉制裁实体密度」，不是企业自身风险。"}, {"id": "R082", "kind": "清单·按国线索", "country": "俄罗斯", "iso3": "RUS", "dimension": "地缘政治合规", "title": "俄罗斯：三大清单按国目标数合计 7715 个", "date": "2026-11-09", "source": "OpenSanctions 官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 12 ｜ OFAC SDN 5599 ｜ EU FSF 2104。计数线索，非 0–100 评分；该值是「目标市场涉制裁实体密度」，不是企业自身风险。"}, {"id": "R083", "kind": "清单·按国线索", "country": "伊朗", "iso3": "IR", "dimension": "地缘政治合规", "title": "伊朗：三大清单按国目标数合计 2643 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 42 ｜ OFAC SDN 2042 ｜ EU FSF 559。选入理由：三清单合计居首。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R084", "kind": "清单·按国线索", "country": "朝鲜", "iso3": "KP", "dimension": "地缘政治合规", "title": "朝鲜：三大清单按国目标数合计 755 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 141 ｜ OFAC SDN 422 ｜ EU FSF 192。选入理由：UN 清单目标数居前。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R085", "kind": "清单·按国线索", "country": "叙利亚", "iso3": "SY", "dimension": "地缘政治合规", "title": "叙利亚：三大清单按国目标数合计 687 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 52 ｜ OFAC SDN 354 ｜ EU FSF 281。选入理由：EU / OFAC 双清单高位。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R086", "kind": "清单·按国线索", "country": "白俄罗斯", "iso3": "BY", "dimension": "地缘政治合规", "title": "白俄罗斯：三大清单按国目标数合计 647 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 0 ｜ OFAC SDN 264 ｜ EU FSF 383。选入理由：EU 清单目标数居前。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R087", "kind": "清单·按国线索", "country": "乌克兰", "iso3": "UA", "dimension": "地缘政治合规", "title": "乌克兰：三大清单按国目标数合计 522 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 0 ｜ OFAC SDN 256 ｜ EU FSF 266。选入理由：EU / OFAC 双清单高位。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R088", "kind": "清单·按国线索", "country": "伊拉克", "iso3": "IQ", "dimension": "地缘政治合规", "title": "伊拉克：三大清单按国目标数合计 490 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 100 ｜ OFAC SDN 288 ｜ EU FSF 102。选入理由：UN 清单目标数居前。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R089", "kind": "清单·按国线索", "country": "巴拿马", "iso3": "PA", "dimension": "地缘政治合规", "title": "巴拿马：三大清单按国目标数合计 461 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 1 ｜ OFAC SDN 459 ｜ EU FSF 1。选入理由：OFAC 清单高位（航运/注册地相关）。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R090", "kind": "清单·按国线索", "country": "土耳其", "iso3": "TR", "dimension": "地缘政治合规", "title": "土耳其：三大清单按国目标数合计 455 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 7 ｜ OFAC SDN 427 ｜ EU FSF 21。选入理由：OFAC 清单高位。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R091", "kind": "清单·按国线索", "country": "黎巴嫩", "iso3": "LB", "dimension": "地缘政治合规", "title": "黎巴嫩：三大清单按国目标数合计 447 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 4 ｜ OFAC SDN 429 ｜ EU FSF 14。选入理由：OFAC 清单高位。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R092", "kind": "清单·按国线索", "country": "阿富汗", "iso3": "AF", "dimension": "地缘政治合规", "title": "阿富汗：三大清单按国目标数合计 436 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 155 ｜ OFAC SDN 116 ｜ EU FSF 165。选入理由：UN 清单目标数居首。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R093", "kind": "清单·按国线索", "country": "哥伦比亚", "iso3": "CO", "dimension": "地缘政治合规", "title": "哥伦比亚：三大清单按国目标数合计 377 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 3 ｜ OFAC SDN 374 ｜ EU FSF 0。选入理由：OFAC 清单高位。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R094", "kind": "清单·按国线索", "country": "委内瑞拉", "iso3": "VE", "dimension": "地缘政治合规", "title": "委内瑞拉：三大清单按国目标数合计 343 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 0 ｜ OFAC SDN 316 ｜ EU FSF 27。选入理由：OFAC 清单高位。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R095", "kind": "清单·按国线索", "country": "英国", "iso3": "GB", "dimension": "地缘政治合规", "title": "英国：三大清单按国目标数合计 277 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 13 ｜ OFAC SDN 234 ｜ EU FSF 30。选入理由：欧洲代表。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R096", "kind": "清单·按国线索", "country": "新加坡", "iso3": "SG", "dimension": "地缘政治合规", "title": "新加坡：三大清单按国目标数合计 138 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 1 ｜ OFAC SDN 132 ｜ EU FSF 5。选入理由：东南亚 / 结算枢纽。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R097", "kind": "清单·按国线索", "country": "印度尼西亚", "iso3": "ID", "dimension": "地缘政治合规", "title": "印度尼西亚：三大清单按国目标数合计 105 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 27 ｜ OFAC SDN 50 ｜ EU FSF 28。选入理由：东南亚代表。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R098", "kind": "清单·按国线索", "country": "泰国", "iso3": "TH", "dimension": "地缘政治合规", "title": "泰国：三大清单按国目标数合计 78 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 0 ｜ OFAC SDN 78 ｜ EU FSF 0。选入理由：东南亚制造业承接地。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R099", "kind": "清单·按国线索", "country": "马来西亚", "iso3": "MY", "dimension": "地缘政治合规", "title": "马来西亚：三大清单按国目标数合计 65 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 4 ｜ OFAC SDN 53 ｜ EU FSF 8。选入理由：半导体封测承接地。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R100", "kind": "清单·按国线索", "country": "菲律宾", "iso3": "PH", "dimension": "地缘政治合规", "title": "菲律宾：三大清单按国目标数合计 60 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 18 ｜ OFAC SDN 24 ｜ EU FSF 18。选入理由：东南亚代表。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R101", "kind": "清单·按国线索", "country": "日本", "iso3": "JP", "dimension": "地缘政治合规", "title": "日本：三大清单按国目标数合计 24 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 0 ｜ OFAC SDN 23 ｜ EU FSF 1。选入理由：东亚发达市场。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R102", "kind": "清单·按国线索", "country": "沙特阿拉伯", "iso3": "SA", "dimension": "地缘政治合规", "title": "沙特阿拉伯：三大清单按国目标数合计 119 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 19 ｜ OFAC SDN 77 ｜ EU FSF 23。选入理由：中东代表。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R103", "kind": "清单·按国线索", "country": "埃及", "iso3": "EG", "dimension": "地缘政治合规", "title": "埃及：三大清单按国目标数合计 92 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 17 ｜ OFAC SDN 57 ｜ EU FSF 18。选入理由：北非 / 苏伊士通道。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R104", "kind": "清单·按国线索", "country": "南非", "iso3": "ZA", "dimension": "地缘政治合规", "title": "南非：三大清单按国目标数合计 51 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 0 ｜ OFAC SDN 51 ｜ EU FSF 0。选入理由：撒哈拉以南非洲代表。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R105", "kind": "清单·按国线索", "country": "加拿大", "iso3": "CA", "dimension": "地缘政治合规", "title": "加拿大：三大清单按国目标数合计 70 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 0 ｜ OFAC SDN 66 ｜ EU FSF 4。选入理由：北美代表。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R106", "kind": "清单·按国线索", "country": "澳大利亚", "iso3": "AU", "dimension": "地缘政治合规", "title": "澳大利亚：三大清单按国目标数合计 10 个（扩展观察层）", "date": "2026-11-09", "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）", "url": "https://data.opensanctions.org/datasets/latest/index.json", "note": "UN 0 ｜ OFAC SDN 8 ｜ EU FSF 2。选入理由：大洋洲代表。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"}, {"id": "R107", "kind": "指标·口径定义", "country": "全球（本批 8 国）", "iso3": "", "dimension": "贸易合规", "title": "World Bank NE.TRD.GNFS.ZS · 货物与服务贸易占 GDP 比重（%）", "date": "2026-10-08", "source": "World Bank Open Data API（免费·须署名，keyless）", "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=500&date=2010:2025", "note": "用途：贸易合规（备用）。指标定义决定归一化方向，口径与权重由本人定稿（见 04-口径与方向决策说明.md）。"}, {"id": "R108", "kind": "指标·口径定义", "country": "全球（本批 8 国）", "iso3": "", "dimension": "合同法务", "title": "World Bank IC.FRM.DURS · 开办企业所需天数（天）", "date": "2026-10-08", "source": "World Bank Open Data API（免费·须署名，keyless）", "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/IC.FRM.DURS?format=json&per_page=500&date=2010:2025", "note": "用途：合同法务（代理）。指标定义决定归一化方向，口径与权重由本人定稿（见 04-口径与方向决策说明.md）。"}, {"id": "R109", "kind": "指标·口径定义", "country": "全球（本批 8 国）", "iso3": "", "dimension": "物流航运合规", "title": "World Bank LP.LPI.OVRL.XQ · 物流绩效指数 LPI 总体得分（1-5 分）", "date": "2026-10-08", "source": "World Bank Open Data API（免费·须署名，keyless）", "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/LP.LPI.OVRL.XQ?format=json&per_page=500&date=2010:2025", "note": "用途：物流航运合规（代理）。指标定义决定归一化方向，口径与权重由本人定稿（见 04-口径与方向决策说明.md）。"}, {"id": "R110", "kind": "指标·口径定义", "country": "全球（本批 8 国）", "iso3": "", "dimension": "物流航运合规", "title": "World Bank LP.LPI.CUST.XQ · LPI 海关效率分项（1-5 分）", "date": "2026-10-08", "source": "World Bank Open Data API（免费·须署名，keyless）", "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/LP.LPI.CUST.XQ?format=json&per_page=500&date=2010:2025", "note": "用途：物流航运合规（备用）。指标定义决定归一化方向，口径与权重由本人定稿（见 04-口径与方向决策说明.md）。"}, {"id": "R111", "kind": "指标·口径定义", "country": "全球（本批 8 国）", "iso3": "", "dimension": "资本流动及结算", "title": "World Bank BX.KLT.DINV.WD.GD.ZS · FDI 净流入占 GDP 比重（%）", "date": "2026-10-08", "source": "World Bank Open Data API（免费·须署名，keyless）", "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=500&date=2010:2025", "note": "用途：资本流动及结算（代理）。指标定义决定归一化方向，口径与权重由本人定稿（见 04-口径与方向决策说明.md）。"}]}, "evidence": {"delta": {"dataset": "un_sc_sanctions", "version": "20261107160106-oqu", "ops": {"DEL": 1, "ADD": 1, "MOD": 1}, "fmt": "JSON Lines（每行一条 ADD/DEL/MOD 操作）", "note": "仅保留聚合计数，未落盘任何实体标识或姓名"}, "jump": {"date": "2026-10-08", "new": 3, "max_delta": 42.9, "score_delta": {"美国": 0.0, "德国": 0.0, "越南": 0.0, "印度": 0.0, "巴西": 42.9, "阿联酋": 0.0, "墨西哥": 0.0, "俄罗斯": 0.0}, "titles": ["巴西对华丙烯酸异辛酯发起反倾销调查", "巴西对华镀锌低碳钢丝六角网发起反倾销调查", "巴西对华镁锭发起反倾销日落复审调查"], "note": "真实公告按日累积后该日分数发生变化，非模拟数据；已排除国名命中累计不足 10 次的小样本期"}, "diff_demo": {"from_date": "2026-11-05", "to_date": "2026-11-06", "added_count": 2, "added_keys": ["mofcom/announcement/2026-56", "mofcom/announcement/2026-57"], "note": "用同一批真实公告的两个日期切片构造，属历史重放验证；不是实时抓到的新变更。"}, "wb_replay": [{"year": "2015", "iso3": "USA", "indicator": "BX.KLT.DINV.WD.GD.ZS", "value": 2.79548220201356, "min_in_year": 0.502607961400285, "max_in_year": 4.93190773329022, "score": 51.8}, {"year": "2015", "iso3": "DEU", "indicator": "BX.KLT.DINV.WD.GD.ZS", "value": 1.82239938063641, "min_in_year": 0.502607961400285, "max_in_year": 4.93190773329022, "score": 29.8}, {"year": "2015", "iso3": "VNM", "indicator": "BX.KLT.DINV.WD.GD.ZS", "value": 4.93190773329022, "min_in_year": 0.502607961400285, "max_in_year": 4.93190773329022, "score": 100.0}, {"year": "2015", "iso3": "IND", "indicator": "BX.KLT.DINV.WD.GD.ZS", "value": 2.09211521443253, "min_in_year": 0.502607961400285, "max_in_year": 4.93190773329022, "score": 35.9}, {"year": "2015", "iso3": "BRA", "indicator": "BX.KLT.DINV.WD.GD.ZS", "value": 3.59214931791344, "min_in_year": 0.502607961400285, "max_in_year": 4.93190773329022, "score": 69.8}, {"year": "2015", "iso3": "ARE", "indicator": "BX.KLT.DINV.WD.GD.ZS", "value": 2.23861341335287, "min_in_year": 0.502607961400285, "max_in_year": 4.93190773329022, "score": 39.2}, {"year": "2015", "iso3": "MEX", "indicator": "BX.KLT.DINV.WD.GD.ZS", "value": 2.987873721134, "min_in_year": 0.502607961400285, "max_in_year": 4.93190773329022, "score": 56.1}, {"year": "2015", "iso3": "RUS", "indicator": "BX.KLT.DINV.WD.GD.ZS", "value": 0.502607961400285, "min_in_year": 0.502607961400285, "max_in_year": 4.93190773329022, "score": 0.0}, {"year": "2020", "iso3": "USA", "indicator": "BX.KLT.DINV.WD.GD.ZS", "value": 0.641236014628299, "min_in_year": 0.634851184443604, "max_in_year": 5.56735667729859, "score": 0.1}, {"year": "2020", "iso3": "DEU", "indicator": "BX.KLT.DINV.WD.GD.ZS", "value": 4.48523547812751, "min_in_year": 0.634851184443604, "max_in_year": 5.56735667729859, "score": 78.1}, {"year": "2020", "iso3": "VNM", "indicator": "BX.KLT.DINV.WD.GD.ZS", "value": 4.55836196782424, "min_in_year": 0.634851184443604, "max_in_year": 5.56735667729859, "score": 79.5}, {"year": "2020", "iso3": "IND", "indicator": "BX.KLT.DINV.WD.GD.ZS", "value": 2.40620322673636, "min_in_year": 0.634851184443604, "max_in_year": 5.56735667729859, "score": 35.9}], "method_note": "重放使用同一批真实抓取数据里已存在的日期/年份，不模拟、不伪造新数据；分数按台账同一归一化口径（草案）计算。"}};
+const CM = {};
+D.cells.forEach(c => CM[c.iso3 + '|' + c.dim] = c);
+const NAME = {};
+D.countries.forEach(c => NAME[c.iso3] = c.name);
+const $ = id => document.getElementById(id);
+function esc(s){return String(s===null||s===undefined?'':s).replace(/[&<>"']/g,function(c){
+  return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+
+/* 课堂口述 P21：输入公司名「或描述它的业务」→ 感知各国风险。
+   业务描述只调整关注优先级的阅读顺序，不改分数 / 方向 / 权重。 */
+function matchBusiness(text){
+  const t=String(text||''), hits=[];
+  D.business_rules.forEach(function(r){
+    const kw=r.keys.filter(function(k){return t.indexOf(k)>=0;});
+    if(kw.length) hits.push({dim:r.dim,kw:kw,why:r.why,n:kw.length});
+  });
+  hits.sort(function(a,b){return b.n-a.n;});
+  return hits;
+}
+function renderBizRules(){
+  let h='<p class="small muted" style="margin:0 0 8px">规则表在教学演示中公开可查：命中关键词 → 把对应维度的关注提示与处置清单排到前面；'+
+        '<b>分数、归一化方向、min/max、5 维权重一律不变</b>（由本人定稿，唯一真源为台账 40 行）。本人可复核或调整这张表。</p>'+
+        '<table><thead><tr><th style="width:130px">关注维度</th><th>命中关键词</th><th>为什么该业务要关注</th></tr></thead><tbody>';
+  D.business_rules.forEach(function(r){
+    h+='<tr><td><b>'+esc(r.dim)+'</b></td><td class="small">'+r.keys.map(function(k){return '<span class="kw">'+esc(k)+'</span>';}).join('')+
+       '</td><td class="small">'+esc(r.why)+'</td></tr>';
+  });
+  h+='</tbody></table><p class="small muted" style="margin:8px 0 0">关键词匹配为确定性字符串规则，不做语义推断、不调用云端模型、不含法律判断；企业名称与经营内容只在浏览器本地参与匹配。</p>';
+  $('bizRules').innerHTML=h;
+}
+function bizHtml(scope,hits){
+  let h='<div class="biz"><b>业务描述解析</b>（本地关键词规则 · 不改分数）：';
+  if(!scope) h+='未填写经营内容，按所选市场展示完整五维国别基线。';
+  else if(!hits.length) h+='未命中规则表关键词，按所选市场展示完整五维基线，不额外调整优先级。';
+  else{
+    h+='命中 <b>'+hits.length+'</b> 个关注维度：<b>'+hits.map(function(x){return esc(x.dim);}).join('、')+
+       '</b>；下方关注提示与处置清单按此优先级排列。<br>命中词：'+
+       hits.slice(0,3).map(function(x){return x.kw.slice(0,4).map(function(k){return '<span class="kw">'+esc(k)+'</span>';}).join('');}).join('')+
+       '<br><span class="muted">首要理由：'+esc(hits[0].why)+'</span>';
+  }
+  h+=' <span class="muted">输入不出本机、不上传、不落盘。</span></div>';
+  return h;
+}
+/* 课堂口述 P24：根据风险评估提供「法务咨询 / 解决方案」。
+   以下为流程性动作模板（监测 / 核验 / 复核），不是法律结论。 */
+function actionPlanHtml(alerts){
+  let h='<div style="margin-top:14px"><b style="font-size:13px">合规处置清单 · 法务咨询 / 解决方案的执行层模板</b>'+
+        ' <span class="small muted">按关注优先级排列；全部为流程动作，不是法律结论</span>';
+  alerts.forEach(function(a){
+    const p=D.action_plan[a.dim]; if(!p) return;
+    const acts=p.levels[a.level]||[];
+    h+='<div class="plan"><div class="plan-h"><span>'+esc(a.dim)+' · '+a.score.toFixed(1)+' 分 · '+esc(a.level)+'关注</span>'+
+       '<span class="small muted">'+esc(p.freq)+'</span></div><div class="plan-b"><ul>';
+    acts.forEach(function(x){h+='<li>'+esc(x)+'</li>';});
+    h+='</ul><div class="plan-meta">'+
+       '<div><b>监测源：</b>'+esc(p.monitor)+'</div><div><b>触发阈值：</b>'+esc(p.trigger)+'</div>'+
+       '<div><b>复核频率：</b>'+esc(p.freq)+'</div><div><b>责任角色：</b>'+esc(p.owner)+'</div></div></div></div>';
+  });
+  h+='<p class="small muted" style="margin:8px 0 0">本清单为流程性提示，<b>不构成法律意见</b>；具体法务咨询意见与解决方案'+
+     '由本人或执业律师出具。课程规定报告核心论述不得由 AI 代做。</p></div>';
+  return h;
+}
+
+/* 课堂口述 P21：框架级「全球的大致法律数据库」→ 规则 / 事件索引视图 */
+function renderRuleSources(){
+  let h='<table><thead><tr><th>数据源</th><th>许可 / 更新频率</th><th style="width:60px">条目</th></tr></thead><tbody>';
+  D.rules.sources.forEach(function(s){
+    h+='<tr><td><b>'+esc(s.name)+'</b><br><span class="rsrc">'+esc(s.kind)+'</span></td>'+
+       '<td class="small">'+esc(s.license)+'<br><span class="muted">'+esc(s.freq)+'</span></td><td>'+s.count+'</td></tr>';
+  });
+  h+='</tbody></table><p class="small muted" style="margin:8px 0 0">'+esc(D.rules.meta.boundary_note)+'</p>';
+  $('ruleSources').innerHTML=h;
+}
+function renderNotCovered(){
+  let h='<table><thead><tr><th style="width:38%">维度 / 扩展位</th><th>依据与状态</th></tr></thead><tbody>';
+  D.rules.not_covered.forEach(function(x){
+    h+='<tr><td><b>'+esc(x.name)+'</b></td><td class="small">'+esc(x.basis)+'<br><span class="muted">'+esc(x.status)+'</span></td></tr>';
+  });
+  h+='</tbody></table>';
+  $('notCovered').innerHTML=h;
+}
+function renderScopeBasis(){
+  $('scopeBasis').innerHTML=D.scope_basis.map(function(x){return '<li>'+esc(x)+'</li>';}).join('');
+  const T=D.trade_scope;
+  let h='';
+  T.rows.forEach(function(r){
+    const cell=function(v){return v===null? '<span class="muted">NA · 该端点无数据</span>' : v.toLocaleString('zh-CN');};
+    h+='<tr><td><b>'+esc(r.name)+'</b></td><td>'+esc(r.iso3)+'</td><td>'+esc(r.code)+'</td>'+
+       r.series.map(function(s){return '<td>'+cell(s.yi)+'</td>';}).join('')+
+       '<td>'+(r.share===null? '<span class="muted">NA</span>' : '<b>'+r.share.toFixed(2)+'%</b>')+'</td>'+
+       '<td>'+(r.trend===null? '<span class="muted">NA</span>' :
+         (r.trend>=0? '<span style="color:#c0392b">+'+r.trend.toFixed(1)+'%</span>' :
+                      '<span style="color:#27865a">'+r.trend.toFixed(1)+'%</span>'))+'</td></tr>';
+  });
+  $('tradeBody').innerHTML=h;
+  $('tradeFetch').textContent=T.fetch;
+  const na=T.rows.filter(function(r){return r.share===null;}).map(function(r){return r.name;});
+  $('tradeNote').innerHTML='<b>数据边界（如实标注）</b>：'+T.latest_year+' 年中国出口总额 '+
+    T.world_yi.toLocaleString('zh-CN')+' 亿美元；'+T.covered_count+' 国数据可得，合计占 '+
+    T.covered_share+'%。<b>'+esc(na.join('、')||'无')+'</b>：UN Comtrade 公开预览端点对 '+
+    'partnerCode=356 的 2023 / 2024 / 2025 逐年请求均返回 count=0（HTTP 200，非请求失败），'+
+    '镜像口径亦无数据，故该国份额按「NA」留空，不填造数字；印度入选依据是南亚代表市场与'+
+    '贸易救济事件高发，属于定性依据。年度值可能随各国报送继续修订，已并列 2023–2025 三年供核对。'+
+    'API 字段 isReported=false / isAggregate=true，为 Comtrade 聚合口径，'+
+    '与中国海关直接上报口径可能不一致，仅作相对规模说明，不作为精确贸易统计对外引用。';
+}
+function initRuleFilters(){
+  const uniq=function(a){return [...new Set(a)];};
+  $('rKind').innerHTML='<option value="">全部类型</option>'+uniq(D.rules.items.map(function(r){return r.kind;})).map(function(x){return '<option>'+esc(x)+'</option>';}).join('');
+  $('rDim').innerHTML='<option value="">全部维度</option>'+D.dimensions.map(function(x){return '<option>'+esc(x)+'</option>';}).join('');
+  $('rCountry').innerHTML='<option value="">全部国家 / 地区</option>'+uniq(D.rules.items.map(function(r){return r.country;})).sort().map(function(x){return '<option>'+esc(x)+'</option>';}).join('');
+  ['rKind','rDim','rCountry'].forEach(function(id){$(id).addEventListener('change',renderRules);});
+  $('rKw').addEventListener('input',renderRules);
+  $('rReset').addEventListener('click',function(){
+    ['rKind','rDim','rCountry'].forEach(function(id){$(id).value='';}); $('rKw').value=''; renderRules();
+  });
+  renderRules();
+}
+function renderRules(){
+  const k=$('rKind').value,d=$('rDim').value,c=$('rCountry').value,kw=$('rKw').value.trim().toLowerCase();
+  const rows=D.rules.items.filter(function(r){
+    return (!k||r.kind===k)&&(!d||r.dimension===d)&&(!c||r.country===c)&&
+      (!kw||(r.title+' '+r.source+' '+r.note+' '+r.country+' '+r.dimension).toLowerCase().indexOf(kw)>=0);
+  });
+  $('ruleStat').innerHTML='当前筛选命中 <b>'+rows.length+'</b> / '+D.rules.items.length+' 条　｜　'+
+    '覆盖 <b>8</b> 个评分市场 + <b>'+D.rules.meta.watch_countries+'</b> 个扩展观察国 + 全球级数据集　｜　'+
+    '源数据时间 '+esc(D.rules.meta.source_stamp)+'。'+esc(D.rules.meta.scope_note);
+  let h='<thead><tr><th style="width:52px">编号</th><th>类型</th><th>国家 / 地区</th><th>维度</th>'+
+        '<th>条目（点开看说明与来源 URL）</th><th style="width:88px">日期</th></tr></thead><tbody>';
+  if(!rows.length) h+='<tr><td colspan="6" class="muted">没有匹配条目，请放宽筛选条件。</td></tr>';
+  rows.forEach(function(r){
+    const cls=r.kind.indexOf('公告')>=0?'n1':(r.kind.indexOf('指标')>=0?'n2':'');
+    h+='<tr><td class="small">'+esc(r.id)+'</td><td><span class="kind '+cls+'">'+esc(r.kind)+'</span></td>'+
+       '<td class="small">'+esc(r.country)+'</td><td class="small">'+esc(r.dimension)+'</td><td>'+
+       '<details><summary style="cursor:pointer">'+esc(r.title)+'</summary><div class="small muted" style="margin:6px 0 0">'+
+       esc(r.note)+'<br><b>来源</b>：'+esc(r.source)+'<br><b>URL（纯文本，可复制核验）</b>：<code>'+esc(r.url)+'</code></div></details></td>'+
+       '<td class="small">'+(r.date?esc(r.date):'<span class="muted">未标注</span>')+'</td></tr>';
+  });
+  h+='</tbody>';
+  $('ruleTable').innerHTML=h;
+}
+
+function heat(s){
+  if(s === null || s === undefined || s === 'NA') return {bg:'#f1f3f5', fg:'#8b95a1', txt:'NA'};
+  const v = Number(s);
+  let o = {bg:'#e8f5ee', fg:'#146c43'};
+  if(v>=80) o={bg:'#fde8e8',fg:'#b91c1c'};
+  else if(v>=60) o={bg:'#fdeada',fg:'#b45309'};
+  else if(v>=40) o={bg:'#fff6dd',fg:'#8a6100'};
+  else if(v>=20) o={bg:'#f0f7e6',fg:'#4d7c0f'};
+  o.txt = v.toFixed(1);
+  return o;
+}
+function marketScore(iso){
+  let a=[];
+  D.dimensions.forEach(d=>{const c=CM[iso+'|'+d]; if(c && typeof c.score==='number') a.push(c.score);});
+  return a.length ? {s:a.reduce((x,y)=>x+y,0)/a.length, n:a.length} : {s:null,n:0};
+}
+function renderMatrix(){
+  let h='<thead><tr><th>国家</th>';
+  D.dimensions.forEach(d=>h+='<th>'+d+'</th>');
+  h+='<th>综合分（5 维等权）</th></tr></thead><tbody>';
+  D.countries.forEach(c=>{
+    h+='<tr><td class="nm">'+c.name+' <span class="muted small">'+c.iso3+'</span></td>';
+    D.dimensions.forEach(d=>{
+      const cell=CM[c.iso3+'|'+d], o=heat(cell?cell.score:null);
+      h+='<td class="c" style="background:'+o.bg+';color:'+o.fg+'" onclick="showCalc(\''+c.iso3+'\',\''+d+'\')">'+o.txt+'</td>';
+    });
+    const m=marketScore(c.iso3), o=heat(m.s===null?null:m.s);
+    h+='<td class="c" style="background:'+o.bg+';color:'+o.fg+'">'+o.txt+'</td></tr>';
+  });
+  h+='</tbody>';
+  $('heat').innerHTML=h;
+}
+function showCalc(iso,dim){
+  const c=CM[iso+'|'+dim]; if(!c) return;
+  let steps=[];
+  if(typeof c.value==='number'){
+    const norm=(c.value-c.lo)/(c.hi-c.lo);
+    steps.push('原始值 x = <b>'+c.value+'</b> '+c.unit+'（'+c.metric+'）');
+    steps.push('本批最小 min = <b>'+c.lo+'</b>；最大 max = <b>'+c.hi+'</b>（同维度 8 国真实数据自动求得）');
+    steps.push('归一化 = ('+c.value+' − '+c.lo+') / ('+c.hi+' − '+c.lo+') = <b>'+norm.toFixed(4)+'</b>');
+    steps.push('方向 <b>'+c.direction+'</b>：'+(c.direction==='负向'?'翻转 → 1 − '+norm.toFixed(4)+' = <b>'+(1-norm).toFixed(4)+'</b>':'不翻转'));
+    steps.push('× 100 → <b>'+Number(c.score).toFixed(1)+' 分</b>（与台账 R 列一致）');
+  } else {
+    steps.push('该国无此指标数据 → <b>NA</b>。不得解释为 0 分，报告须列明缺失原因。');
+  }
+  let h='<h3>'+c.name+' × '+c.dim+' = '+(typeof c.score==='number'?Number(c.score).toFixed(1)+' 分':'NA')+'</h3><ol>';
+  steps.forEach(s=>h+='<li>'+s+'</li>');
+  h+='</ol><div class="kv">';
+  [['指标',c.metric],['数据来源',c.source],['许可与使用边界',c.license],['更新频率',c.freq],
+   ['数据年份 / 日期',c.period+' · 抓取 '+c.date],['数据等级',c.grade],['状态',c.state],['备注',c.note]]
+   .forEach(p=>h+='<div><b>'+p[0]+'：</b>'+p[1]+'</div>');
+  h+='</div><p class="small muted" style="margin:12px 0 0">所有指标为公开代理变量，非法律风险的直接度量；方向与权重定义见台账「20 口径说明」。</p>';
+  $('calc').innerHTML=h;
+}
+function computeProfile(key, isos){
+  const f=D.firms.find(x=>x.key===key);
+  const byDim={}, mk=[];
+  D.dimensions.forEach(d=>{
+    let a=[]; isos.forEach(i=>{const c=CM[i+'|'+d]; if(c&&typeof c.score==='number') a.push(c.score);});
+    byDim[d]=a.length?Math.round(a.reduce((x,y)=>x+y,0)/a.length*10)/10:null;
+  });
+  isos.forEach(i=>{const m=marketScore(i); mk.push({iso3:i,name:NAME[i],score:m.s===null?null:Math.round(m.s*10)/10,n:m.n});});
+  const ov=mk.filter(m=>m.score!==null).map(m=>m.score);
+  const overall=ov.length?Math.round(ov.reduce((x,y)=>x+y,0)/ov.length*10)/10:null;
+  const alerts=[];
+  D.dimensions.forEach(d=>{
+    const v=byDim[d]; if(v===null) return;
+    const level=v>=70?'高':(v>=40?'中':'低');
+    const advice=v>=70?'本批 8 国相对位置偏高，建议优先核对最新公告 / 数据':(v>=40?'建议纳入常规监控，下次快照后复核':'相对位置较低，保持定期更新即可');
+    const m=D.method.find(x=>x.dim===d);
+    alerts.push({dim:d,score:v,level:level,advice:advice,source:m?m.source:''});
+  });
+  return {firm:f,isos:isos,byDim:byDim,mk:mk,overall:overall,alerts:alerts};
+}
+function renderProfile(){
+  const key=$('firmSel').value;
+  const isos=[...document.querySelectorAll('#mkbox input:checked')].map(x=>x.value);
+  const scope=$('scope').value.trim();
+  if(!isos.length){$('result').innerHTML='<p class="muted">请至少勾选一个目标市场。</p>';return;}
+  const p=computeProfile(key,isos);
+  const bh=matchBusiness(scope);
+  const focus={}; bh.forEach(function(x,i){focus[x.dim]=i;});
+  const alerts=p.alerts.slice().sort(function(a,b){
+    const fa=focus[a.dim]===undefined?99:focus[a.dim], fb=focus[b.dim]===undefined?99:focus[b.dim];
+    return fa-fb || b.score-a.score;
+  });
+  let h='<div class="score-hero"><div><div class="big">'+(p.overall===null?'NA':p.overall)+'<small> / 100</small></div>'+
+    '<div class="txt">所选市场综合风险（5 维等权）</div></div><div class="txt">'+
+    '<b>'+p.firm.name+'</b> · '+p.firm.industry+'<br>重点市场 '+isos.length+' 个 ｜ 数据 '+D.meta.fetch_stamp.slice(0,10)+'</div></div>';
+  h+=bizHtml(scope,bh);
+  h+='<div><b style="font-size:13px">五维风险系数</b> <span class="small muted">（分数越高 = 本批 8 国中相对越不利；NA ≠ 0 分）</span>';
+  D.dimensions.forEach(d=>{
+    const v=p.byDim[d], o=heat(v);
+    h+='<div class="dimrow"><span>'+d+'</span><div class="bar"><i style="width:'+(v===null?0:v)+'%;background:'+o.fg+'"></i></div>'+
+      '<span style="text-align:right;color:'+o.fg+';font-weight:600">'+(v===null?'NA':v.toFixed(1))+'</span></div>';
+  });
+  h+='</div>';
+  h+='<div style="margin-top:14px"><b style="font-size:13px">各市场综合分</b><div class="mkrow">';
+  p.mk.forEach(m=>h+='<span class="chip">'+m.name+' <b>'+(m.score===null?'NA':m.score.toFixed(1))+'</b>'+(m.n<5?' <span class="muted">('+m.n+' 维)</span>':'')+'</span>');
+  h+='</div></div>';
+  h+='<div style="margin-top:14px"><b style="font-size:13px">法务关注提示（由分数机械映射）</b> <span class="small muted">按业务描述命中优先级排列，分数不变</span>';
+  alerts.forEach(a=>h+='<div class="alert '+a.level+'"><span class="tag">'+a.level+'</span><b>'+a.dim+' '+a.score.toFixed(1)+' 分</b>：'+a.advice+'。<br><span class="muted small">核对来源：'+a.source+(focus[a.dim]!==undefined?' ｜ <b>业务命中：优先关注</b>':'')+'</span></div>');
+  h+='</div>';
+  h+=actionPlanHtml(alerts);
+  const na=p.mk.filter(m=>m.n<5);
+  if(na.length) h+='<p class="small" style="color:#8a6100">注意：'+na.map(m=>m.name).join('、')+' 有维度无数据，综合分按有效维数计算；NA 不得解释为 0 分。</p>';
+  h+='<p class="small muted" style="border-top:1px solid var(--line);padding-top:10px;margin-bottom:0">'+
+    '口径边界：分数由目标市场国别基线决定，唯一真源为 <code>data/risk-score-ledger.xlsx</code> 40 行；'+
+    '业务描述只调整关注优先级，<b>不参与分数计算、不改方向与权重</b>（由本人定稿）。'+
+    '以上为公开代理变量的相对排序与流程性提示，<b>不构成法律意见</b>。</p>';
+  $('result').innerHTML=h;
+}
+function renderFirmCards(){
+  let h='';
+  D.firms.forEach(f=>{
+    const p=D.firm_profiles[f.key];
+    h+='<div class="firmcard" onclick="pick(\''+f.key+'\')"><h3>'+f.name+'</h3>'+
+      '<div class="small muted">'+f.industry+'</div><div class="fs">'+(p.overall===null?'NA':p.overall)+'</div>'+
+      '<div class="mk">'+p.markets.map(m=>m.name+' '+m.score.toFixed(1)).join(' · ')+'</div>'+
+      '<p class="small muted" style="margin:8px 0 0">重点维度：'+f.topics+'</p></div>';
+  });
+  $('firmcards').innerHTML=h;
+}
+function pick(key){
+  const f=D.firms.find(x=>x.key===key);
+  $('firmSel').value=key; $('scope').value=f.scope;
+  document.querySelectorAll('#mkbox input').forEach(x=>x.checked=f.markets.includes(x.value));
+  renderProfile();
+  document.getElementById('query').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function init(){
+  $('firmSel').innerHTML=D.firms.map(f=>'<option value="'+f.key+'">'+f.name+' · '+f.industry+'</option>').join('');
+  $('mkbox').innerHTML=D.countries.map(c=>'<label><input type="checkbox" value="'+c.iso3+'"> '+c.name+'</label>').join('');
+  $('firmSel').addEventListener('change',()=>{
+    const f=D.firms.find(x=>x.key===$('firmSel').value);
+    $('scope').value=f.scope;
+    document.querySelectorAll('#mkbox input').forEach(x=>x.checked=f.markets.includes(x.value));
+    renderProfile();
+  });
+  $('mkbox').addEventListener('change',renderProfile);
+  $('scope').addEventListener('input',renderProfile);
+  $('runBtn').addEventListener('click',renderProfile);
+  document.querySelectorAll('.ck').forEach(x=>x.addEventListener('change',()=>{
+    try{localStorage.setItem('p4-confirm',JSON.stringify([...document.querySelectorAll('.ck')].map(c=>c.checked)));}catch(e){}
+  }));
+  try{const s=JSON.parse(localStorage.getItem('p4-confirm')||'[]');document.querySelectorAll('.ck').forEach((c,i)=>c.checked=!!s[i]);}catch(e){}
+  renderMatrix(); renderFirmCards();
+  renderBizRules(); renderRuleSources(); renderNotCovered(); renderScopeBasis(); initRuleFilters();
+  const f0 = D.firms[0];
+  $('scope').value = f0.scope;
+  document.querySelectorAll('#mkbox input').forEach(x=>x.checked=f0.markets.includes(x.value));
+  renderProfile();
+}
+init();
+</script>
+</body>
+</html>

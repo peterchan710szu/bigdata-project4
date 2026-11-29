@@ -1,0 +1,51 @@
+<view class="page">
+  <view class="hero">
+    <text class="t">出海合规风险平台</text>
+    <text class="s">世界地图 · 8 国 × 5 维 + 24 国扩展观察 · 数据 {{meta.fetch_stamp_short}}</text>
+    <text class="s">上次更新时间 {{meta.last_update}}（快照）</text>
+    <text class="s">教学演示原型 · 静态数据内嵌，无登录、无云后端</text>
+  </view>
+
+  <view class="readbar">
+    <text class="h2">分数怎么读</text>
+    <text class="li">· 0–100 分，越高 = 该维度在本批 8 国中相对越不利。</text>
+    <text class="li">· 是相对排序，不是绝对风险，也不是法律评级。</text>
+    <text class="li">· 物流航运的 LPI「越高越安全」，已翻转后再计分。</text>
+    <text class="li">· NA = 该国无数据，不等于 0 分；综合分按有效维数平均。</text>
+  </view>
+
+  <view class="tabs">
+    <block wx:for="{{tabs}}" wx:key="*this">
+      <view class="tab {{cur === item ? 'on' : ''}}" data-v="{{item}}" bindtap="onTab">{{item}}</view>
+    </block>
+  </view>
+  <text class="hint">{{hint}}</text>
+
+  <map id="riskMap" class="map" latitude="{{center.latitude}}" longitude="{{center.longitude}}"
+       scale="{{scale}}" markers="{{markers}}" include-points="{{points}}"
+       bindmarkertap="onMarkerTap" show-location="{{false}}" enable-zoom="{{true}}"
+       enable-scroll="{{true}}"></map>
+
+  <view class="card" style="margin-top:20rpx">
+    <text class="h2">{{cur}} · 8 国排名</text>
+    <text class="small muted">点任一行查看该国五维明细与手工复算过程</text>
+    <view class="row" wx:for="{{rank}}" wx:key="iso3" data-iso="{{item.iso3}}" bindtap="goDetail">
+      <text>{{item.idx}}. {{item.name}}  <text class="small muted">{{item.iso3}}</text></text>
+      <text style="color:{{item.color}};font-weight:600">{{item.scoreText}}</text>
+    </view>
+  </view>
+
+  <view class="navbtns">
+    <view class="navbtn" bindtap="goDetail">国别明细 · 复算</view>
+    <view class="navbtn" bindtap="goWatch">扩展观察 · 24 国</view>
+    <view class="navbtn" bindtap="goFirms">样例企业报告</view>
+    <view class="navbtn" bindtap="goAbout">方法与证据</view>
+  </view>
+
+  <view class="note">
+    地图合规：小程序端为微信原生 map 组件（腾讯地图，白名单）标记视图，标记仅用 8 个目标国首都公开坐标；网页端提供 ECharts 逐国填色世界地图，其中国大陆、台湾省、港澳、南海诸岛与九段线采用阿里云 DataV.GeoAtlas 合规边界（源自高德）。禁用 Google / OSM / Mapbox 与境外瓦片，不内置任何 API key、不自行绘制国界。全球视野可能无法一屏显示全部 8 国，可拖动或缩放。
+    网页端另有 24 国扩展观察层（计数线索、非评分）、「刷新数据」按钮与「上次更新时间」，以及 111 条框架级全球合规规则 / 事件索引、业务描述输入与合规处置清单（法务咨询 / 解决方案的执行层模板）。
+    按老师口述 P22 的「本地化 + 实时更新 + 自动发布」，仓库提供 .github/workflows/auto-update.yml 每日定时重建数据并自动提交；本小程序为静态快照，其内嵌数据随该管道更新，但真机发布仍需微信开发者工具上传审核，在线实时校验与临时事件重放请在网页端查看。
+  </view>
+  <text class="small muted" style="display:block;margin-top:16rpx">所有分数来自 data/risk-score-ledger.xlsx，可逐格手工复算；不构成法律意见或对外风险评级。</text>
+</view>
