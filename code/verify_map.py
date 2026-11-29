@@ -68,12 +68,12 @@ for w in D["watch"]:
     if not s or any(w[k] != s[k] for k in ("un", "ofac", "eu", "total", "name_zh", "geo_name")):
         wdiff.append(w["iso2"])
 assert not wdiff, "观察层与抓取文件不一致：" + str(wdiff)
-assert len(D["feed"]["keys"]) == D["feed"]["key_count"] == 148
+assert D["feed"]["key_count"] == len(D["feed"]["keys"]), "在线 feed 键数自相矛盾"
 snap = json.loads(sorted((DATA / "snapshots").glob("*.json"))[-1].read_text(encoding="utf-8"))
 assert D["feed"]["keys"] == snap["flat"], "在线 feed 与快照键不一致"
 feed_file = json.loads((WEB / "data" / "live-feed.json").read_text(encoding="utf-8"))
 assert feed_file["keys"] == snap["flat"], "web/data/live-feed.json 与快照键不一致"
-print(f"[2] 通过：观察层 24 国计数逐项一致 · feed 148 键与 {snap['source_file']} 逐键一致")
+print(f"[2] 通过：观察层 24 国计数逐项一致 · feed {D['feed']['key_count']} 键与 {snap['source_file']} 逐键一致")
 
 # ── 3) 静态合规 ────────────────────────────────────────────────────────
 assert not re.findall(r"<script[^>]+src=", text), "存在外部 script"
@@ -176,15 +176,19 @@ else:
             expect = {"ready": "true", "canvas": "4", "watch_rows": "24",
                       "boot_hidden": "true", "watch_options": "4", "watch_b": "ofac",
                       "watch_labA": "true", "watch_labB": "true", "watch_badge": "true",
-                      "event_cards": "2", "demo_shown": "true", "bra_demo": "42.9",
-                      "event_tag": "事件重放", "demo_hidden": "true", "bra_base": "25.0",
+                      "event_cards": "2", "demo_shown": "true",
+                      "event_tag": "事件重放", "demo_hidden": "true",
                       "refresh_evidence": "true", "refresh_tag": "true"}
             bad = {k: (v, kv.get(k)) for k, v in expect.items() if kv.get(k) != v}
             assert not bad, f"交互断言失败：{bad}"
+            # 重放前后的分数随每日实抓变化，改为验证「跳变 + 还原到台账」本身
+            assert kv["bra_demo"] != kv["bra_base"], "事件重放未引起分数变化"
+            assert kv["bra_base"] == f"{float(web_map[('BRA', '贸易合规')]['score']):.1f}", \
+                "恢复后分数与台账不一致"
             assert int(kv["log_rows"]) >= 1, "刷新日志未写入"
             assert kv["init_time"].startswith("2026-"), "上次更新时间初值异常"
             print("[5] 通过：Edge 真实渲染 4 canvas / 24 行观察表 / 图层切换 / "
-                  "事件重放 42.9 → 基线 25.0 / 刷新时间戳与日志")
+                  "事件重放分数跳变与恢复 / 刷新时间戳与日志")
         finally:
             tmp_page.unlink(missing_ok=True)
 

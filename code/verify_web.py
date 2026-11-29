@@ -81,6 +81,13 @@ with tempfile.TemporaryDirectory() as td:
     assert body.endswith("init();"), "脚本末尾结构变化，请检查"
     body = body[: -len("init();")]
 
+    # 动态基线：期望值从本次内嵌数据推导，每日实抓更新后仍可严格校验
+    f0 = payload["firms"][0]["key"]
+    exp_overall = f"{float(payload['firm_profiles'][f0]['overall']):.1f}"
+    cell = web_map[("VNM", "贸易合规")]
+    exp_calc = f"{float(cell['score']):.1f}"
+    exp_formula = f"({cell['value']} − {cell['lo']}) / ({cell['hi']} − {cell['lo']})"
+
     runtime = r"""
 const els = {}, inputs = [];
 function mk(id){return {id, innerHTML:'', value:'', checked:false,
@@ -103,15 +110,18 @@ const heatHtml = els['heat'].innerHTML;
 const trs = (heatHtml.match(/<tr>/g) || []).length;
 if(trs !== 9) throw new Error('矩阵应为 1 表头 + 8 行，实际 ' + trs);
 const res = els['result'].innerHTML;
-if(!res.includes('30.8')) throw new Error('默认企业综合分应为 30.8，实际未出现');
+if(!res.includes('__EXP_OVERALL__')) throw new Error('默认企业综合分应为 __EXP_OVERALL__，实际未出现');
 showCalc('VNM', '贸易合规');
 const calcHtml = els['calc'].innerHTML;
-if(!calcHtml.includes('25.0')) throw new Error('越南×贸易合规复算应为 25.0，实际未出现');
-if(!calcHtml.includes('(3 − 0) / (12 − 0)')) throw new Error('复算过程未展示 min/max 公式');
+if(!calcHtml.includes('__EXP_CALC__')) throw new Error('越南×贸易合规复算应为 __EXP_CALC__，实际未出现');
+if(!calcHtml.includes('__EXP_FORMULA__')) throw new Error('复算过程未展示 min/max 公式');
 if(!els['firmcards'].innerHTML.includes('比亚迪')) throw new Error('企业卡片未渲染');
 console.log(JSON.stringify({matrix_rows:trs-1, overall_ok:true, calc_ok:true,
   firmcards_ok:true, result_len:res.length, heat_len:heatHtml.length}));
 """
+    runtime = (runtime.replace("__EXP_OVERALL__", exp_overall)
+                      .replace("__EXP_CALC__", exp_calc)
+                      .replace("__EXP_FORMULA__", exp_formula))
     rt = td / "runtime.js"
     rt.write_text(runtime, encoding="utf-8")
     r = subprocess.run([node, str(rt)], capture_output=True, text=True)
