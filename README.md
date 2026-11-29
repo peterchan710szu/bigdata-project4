@@ -12,6 +12,7 @@
 | **逐国填色世界地图** | [**在线地图**](https://peterchan710szu.github.io/bigdata-project4/web/map.html) · [源文件](web/map.html) |
 | **完整提交包 zip** | [全球企业出海法律合规风险自动更新平台_提交包.zip](全球企业出海法律合规风险自动更新平台_提交包.zip) |
 | **AI 留痕与承诺书** | [prompts/2026-11-09.md](prompts/2026-11-09.md) |
+| **每日自动更新运行记录** | [GitHub Actions](https://github.com/peterchan710szu/bigdata-project4/actions) · [工作流配置](.github/workflows/auto-update.yml) |
 | **5 类交付对照** | 见下一节表格 |
 
 **工作量一眼看**：15 个数据源实抓（12 个 HTTP 200 / 11 个业务可用）· 111 条合规规则索引 ·
@@ -31,7 +32,7 @@
 
 | 交付内容（指南项目四原文） | 仓库内工程产物 | zip 内交付目录 |
 |---|---|---|
-| 可自动更新中国企业全球营商风险的数据库 | `data/legal_rules.json`（111 条）、`data/risk-score-ledger.xlsx`（40 行）、`data/snapshots/`、`data/CHANGELOG.md`、`web/data/live-feed.json`、`.github/auto-update.yml` | `可自动更新的全球营商风险数据库/` |
+| 可自动更新中国企业全球营商风险的数据库 | `data/legal_rules.json`（111 条）、`data/risk-score-ledger.xlsx`（40 行）、`data/snapshots/`、`data/CHANGELOG.md`、`web/data/live-feed.json`、`.github/workflows/auto-update.yml` | `可自动更新的全球营商风险数据库/` |
 | 各个风险维度的可视化地图 | `web/map.html`、`code/map_app.js`、`data/world_compliant.json` | `各风险维度的可视化地图/` |
 | 用户交互界面：输入公司和业务信息 → 各维风险系数 | `web/index.html`（iframe 内嵌地图、业务描述输入、规则库、处置清单）、`miniprogram/`（5 页） | `用户交互界面/` |
 | 用大数据量化工具把文本信息转化为风险系数 | `code/fetch_*.py`、`build_ledger.py`、`build_legal_rules.py`、`snapshot_pipeline.py`、`verify_*.py` | `文本信息量化为风险系数/` |
@@ -92,8 +93,8 @@ bigdata-project4/
 ├── miniprogram/                   5 页静态原生小程序（含 24 国扩展观察页）
 ├── report/                        PDF、可编辑 HTML、4 张图表
 ├── prompts/                       AI 使用留痕 + 原创性与 AI 使用承诺书模板
-├── .github/
-│   └── auto-update.yml            自动发布工作流配置（本地工程置于 workflows 目录）
+├── .github/workflows/
+│   └── auto-update.yml            ★ GitHub Actions 每日定时自动发布（已启用）
 └── 全球企业出海法律合规风险自动更新平台_提交包.zip   ★ 最终提交包（解压后按 5 类交付内容分目录）
 ```
 
@@ -120,17 +121,17 @@ python code/build_submission.py        # 最后一步：重建最终提交包 zi
 > → 点「临时事件验证」注入 2026-10-08 巴西真实公告，可当场看到分数跳变与「上次更新时间」变化
 > → 点「恢复台账基线」还原 40 行分数。完整链路见 `06` 第 3.6 节。
 
-> **自动发布怎么验证**：本地工程中该工作流位于 workflows 目录，每日 UTC 01:00（北京 09:00）或手动触发，
+> **自动发布怎么验证**：`.github/workflows/auto-update.yml` 已在 GitHub Actions 启用，每日 UTC 01:00（北京 09:00）定时运行，也可在 Actions 页手动触发，
 > 依次执行实抓 → 快照 diff → 重建规则库 / 台账 / 网页 / 地图 / 小程序数据 → `verify_web.py` + `verify_map.py`
-> → **有变化才自动 commit 并 push**，仓库内容随之更新，`CHANGELOG.md` 与 `data/snapshots/` 留完整痕迹。
-> 本公开仓库将同一配置存为 `.github/auto-update.yml`（不放入 workflows 目录，因此不会自动运行），内容与本地一致。
+> → **有变化才自动 commit 并 push**，仓库内容与在线演示随之更新，`CHANGELOG.md` 与 `data/snapshots/` 留完整痕迹。
+> 运行记录见仓库 Actions 页；上游无变化时如实记录「无变更」，不制造空提交。
 > 边界：PDF 含本人手写的 5 段核心论述且需本机 Edge 打印，**不进自动管道**；
 > 选国依据的 UN Comtrade **年度值**为低频数据，仅在手动触发或本地复现时重抓（避免每日触发公开端点配额），
 > 网页重建使用仓库中已落盘的 `data/trade_scope_*.json`；小程序内嵌数据随管道更新，
 > 但真机发布仍需微信开发者工具上传审核，教学原型不声称已上线；上游无变化时如实记录「无变更」，不伪造数据。
 
 依赖：Python 标准库 + 系统 curl + `openpyxl` / `matplotlib` / `Pillow` + 本机 Microsoft Edge；**无需任何 API key**。
-所有网页自包含、数据内嵌，`file://` 双击即可打开，无需服务器或 API key。
+所有网页自包含、数据内嵌，`file://` 双击或在线演示链接均可打开，无需服务器或 API key。
 
 ## 最终成果速览
 
@@ -144,7 +145,7 @@ python code/build_submission.py        # 最后一步：重建最终提交包 zi
 | 全球合规规则库 | `data/legal_rules.json` **111 条**框架级规则 / 事件索引（70 条商务部公告 + 36 条清单条目 + 5 条指标口径），覆盖 8 评分市场 + 24 观察国 + 全球级数据集；可按类型 / 维度 / 国家 / 关键词筛选；**不是完整法条库、零编造**，URL 以纯文本给出保持零外链 |
 | 业务描述输入 | 「公司名或描述业务即可感知各国风险」：确定性关键词规则表调整关注优先级（浏览器本地匹配），**不改分数 / 方向 / 权重**；关注提示随之切换，分数不变 |
 | 合规处置清单 | 按 5 维 × 3 档的流程性动作（监测源 / 核验动作 / 触发阈值 / 复核频率 / 责任角色），网页与 `05` 报告同源；**非法律意见**，具体咨询意见由本人或执业律师撰写 |
-| 自动发布 | 工作流配置 `.github/auto-update.yml`（本地 workflows 目录版每日定时实抓 → diff → 重建 → 校验 → 自动提交）；本地刷新按钮为手动演示 |
+| 自动发布 | [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml) 已启用 GitHub Actions：每日定时实抓 → diff → 重建 → 校验 → 自动提交（运行记录见 Actions 页）；本地刷新按钮为手动演示 |
 | 样例企业 | 比亚迪 30.8 / SHEIN 30.6 / 海尔智家 24.8（5 维等权） |
 | PDF | **10 页**；含世界地图 + 热力图合成图、企业、方向敏感性、公告重放 4 图（均已补编号图注）；八章结构含「研究目标」「结论与建议」要件、8 条规范参考文献；本人手写 5 段核心论述 |
 | 验证证据 | 台账 40 行可逐格复算、148 键快照逐键 diff、真实公告按日重放、`code/verify_web.py` / `verify_map.py` 两份校验脚本 |
