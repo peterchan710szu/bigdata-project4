@@ -57,7 +57,7 @@
     <text class="small">· 用途：资料检索、数据源实抓、Python 代码、网页与小程序生成、图表与 PDF 排版、Prompt 留痕。</text>
     <text class="small">· 未使用 AI：选题与题目细化、五维口径与权重最终定稿、风险系数公式、流程设计、验证方案、报告核心论述。</text>
     <text class="small">· 人工核验：台账「50 人工核验表」手工复算 1 个分数 + 抽查 30 条；本小程序每维可展开复算过程。</text>
-    <text class="small">· 完整留痕：prompts/2026-11-09.md（工具 / 版本 / 日期 / ≥3 条关键提示词 / 核验方式 / 未用 AI 部分）。</text>
+    <text class="small">· 完整留痕：prompts/2026-11-09至11-30.md（工具 / 版本 / 日期 / ≥3 条关键提示词 / 核验方式 / 未用 AI 部分）。</text>
   </view>
 
   <view class="note">

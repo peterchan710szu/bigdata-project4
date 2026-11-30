@@ -11,7 +11,7 @@
 | **平台主页**（输入公司/业务 → 5 维风险系数） | [**在线演示**](https://peterchan710szu.github.io/bigdata-project4/web/index.html) · [源文件](web/index.html) |
 | **逐国填色世界地图** | [**在线地图**](https://peterchan710szu.github.io/bigdata-project4/web/map.html) · [源文件](web/map.html) |
 | **完整提交包 zip** | [全球企业出海法律合规风险自动更新平台_提交包.zip](全球企业出海法律合规风险自动更新平台_提交包.zip) |
-| **AI 留痕与承诺书** | [prompts/2026-11-09.md](prompts/2026-11-09.md) |
+| **AI 留痕与承诺书** | [prompts/2026-11-09至11-30.md](prompts/2026-11-09至11-30.md) |
 | **每日自动更新运行记录** | [GitHub Actions](https://github.com/peterchan710szu/bigdata-project4/actions) · [工作流配置](.github/workflows/auto-update.yml) |
 | **5 类交付对照** | 见下一节表格 |
 
@@ -37,7 +37,7 @@
 | 用户交互界面：输入公司和业务信息 → 各维风险系数 | `web/index.html`（iframe 内嵌地图、业务描述输入、规则库、处置清单）、`miniprogram/`（5 页） | `用户交互界面/` |
 | 用大数据量化工具把文本信息转化为风险系数 | `code/fetch_*.py`、`build_ledger.py`、`build_legal_rules.py`、`snapshot_pipeline.py`、`verify_*.py` | `文本信息量化为风险系数/` |
 | 法律风险与法务咨询报告 | `report/bigdata-project4-report.pdf`（10 页，含本人手写的 5 段核心论述）、`report/report.html`、`05-样例企业端到端报告.md` | `法律风险与法务咨询报告/` |
-| **过程佐证**（非 5 类交付内容） | 全量 `code/` `data/` `.github/`、`prompts/2026-11-09.md`（10 次留痕＋承诺书）；复现说明即包根 `README.md`；5 份说明文档按类别归入 5 类目录、每份只出现一次 | `过程留痕与复现/` |
+| **过程佐证**（非 5 类交付内容） | 全量 `code/` `data/` `.github/`、`prompts/2026-11-09至11-30.md`（12 次留痕＋承诺书）；复现说明即包根 `README.md`；5 份说明文档按类别归入 5 类目录、每份只出现一次 | `过程留痕与复现/` |
 
 > 过程草稿与探针文件未纳入本仓库；`data/map_src/`、`report/figs/` 为过程支撑材料。
 
@@ -156,7 +156,7 @@ python code/build_submission.py        # 最后一步：重建最终提交包 zi
 - **工具**：WorkBuddy（Tencent Hunyuan Hy），2026-11-09。
 - **使用范围**：资料检索、数据源实抓、Python 代码、网页 / 小程序 / 地图生成、图表、PDF 排版、Prompt 留痕整理。
 - **未使用 AI 的部分**：选题与题目细化、五维口径与权重定稿、风险系数公式、流程设计、验证方案、报告核心论述；人工核验。
-- **完整留痕**：`prompts/2026-11-09.md`（记录工具 / 日期 / 用途 / 关键提示词 / 核验方式 / 未用 AI 部分）与文末《原创性与 AI 使用承诺书》；报告第八章另有 AI 使用声明与参考文献。
+- **完整留痕**：`prompts/2026-11-09至11-30.md`（记录工具 / 日期 / 用途 / 关键提示词 / 核验方式 / 未用 AI 部分）与文末《原创性与 AI 使用承诺书》；报告第八章另有 AI 使用声明与参考文献。
 
 ## 提交说明
 

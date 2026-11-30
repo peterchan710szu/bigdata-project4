@@ -749,7 +749,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
         <b>用途</b>：资料检索、数据源实抓、Python 代码、图表与网页生成、Markdown / PDF 排版、Prompt 留痕。<br>
         <b>未使用 AI 的部分</b>：选题与题目细化、五维口径与权重的最终定稿、风险系数公式、流程设计、验证方案、报告核心论述；人工核验（手工复算 1 个分数、抽查 30 条）。<br>
         <b>人工核验方式</b>：台账 <code>50 人工核验表</code>；网页矩阵每格可展开复算；网页与台账数字同源。<br>
-        <b>完整留痕</b>：<code>prompts/2026-11-09.md</code>（10 次记录：工具 / 版本 / 日期 / ≥3 条关键提示词 / 核验方式 / 未用 AI 部分）。<br>
+        <b>完整留痕</b>：<code>prompts/2026-11-09至11-30.md</code>（12 次记录：工具 / 版本 / 日期 / ≥3 条关键提示词 / 核验方式 / 未用 AI 部分）。<br>
         <b>承诺书</b>：同文件文末《原创性与 AI 使用承诺书》，由本人核实后亲笔签署。</p>
         <h3 style="margin:14px 0 8px;font-size:15px;color:var(--p)">复现</h3>
         <div class="formula" style="font-size:12px">python code/fetch_risk_sources.py<br>python code/snapshot_pipeline.py<br>python code/fetch_watchlist.py<br>python code/build_legal_rules.py<br>python code/build_ledger.py<br>python code/build_web.py<br>python code/build_map.py<br>python code/build_miniprogram_data.py<br>python code/build_report.py<br>python code/verify_web.py &amp;&amp; python code/verify_map.py</div>

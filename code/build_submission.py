@@ -83,7 +83,7 @@ ITEMS = [
     (C_REPORT, "report.html", "report/report.html", "file"),
     (C_REPORT, "样例企业端到端报告.md", "05-样例企业端到端报告.md", "file"),
 
-    (C_AUX, "prompts-2026-11-09.md", "prompts/2026-11-09.md", "file"),
+    (C_AUX, "prompts-2026-11-09至11-30.md", "prompts/2026-11-09至11-30.md", "file"),
     (C_AUX, "源代码与原始数据", None, "bundle"),
 ]
 
@@ -109,7 +109,7 @@ KEY_HASH = [
     (f"{C_DB}/live-feed.json", "web/data/live-feed.json"),
     (f"{C_MAP}/map_app.js", "code/map_app.js"),
     (f"{C_MAP}/world_compliant.json", "data/world_compliant.json"),
-    (f"{C_AUX}/prompts-2026-11-09.md", "prompts/2026-11-09.md"),
+    (f"{C_AUX}/prompts-2026-11-09至11-30.md", "prompts/2026-11-09至11-30.md"),
     (f"{C_REPORT}/样例企业端到端报告.md", "05-样例企业端到端报告.md"),
 ]
 
@@ -333,7 +333,7 @@ def build_root_readme() -> str:
 工具：WorkBuddy（Tencent Hunyuan Hy），2026-11-09。AI 用于资料检索、数据源实抓、Python 代码、
 网页 / 小程序 / 地图生成、图表、PDF 排版与 Prompt 留痕整理；选题与题目细化、五维口径与权重定稿、
 风险系数公式、流程设计、验证方案、报告核心论述及人工核验由本人完成。
-完整留痕见 `{C_AUX}/prompts-2026-11-09.md`，报告第八章另有 AI 使用声明与参考文献。
+完整留痕见 `{C_AUX}/prompts-2026-11-09至11-30.md`，报告第八章另有 AI 使用声明与参考文献。
 
 > 本目录为提交快照。工程内改动文件后，重跑 `python code/build_submission.py` 刷新。
 """

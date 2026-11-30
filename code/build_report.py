@@ -280,7 +280,7 @@ PAGES.append(f"""
       ['微信小程序', 'miniprogram/（静态原生工程，无云后端）', '已完成'],
       ['评分台账', 'data/risk-score-ledger.xlsx（7 表 · 40 行）', '已完成'],
       ['源码与数据', 'code/、data/（含快照、变更日志、原始响应）', '已完成'],
-      ['AI 留痕', 'prompts/2026-11-09.md', '已完成'],
+      ['AI 留痕', 'prompts/2026-11-09至11-30.md', '已完成'],
   ])}
   <p class="small">数据抓取时间：{html.escape(FETCH)}　｜　台账有真实分数：{SCORED}/40 行　｜　快照键：{KEYS}</p>
   <p class="small"><b>报告结构</b>：
@@ -498,7 +498,7 @@ PAGES.append(f"""
       ['data/risk-score-ledger.xlsx', '7 表：导读 / 40 行台账 / 口径 / 来源 / 企业 / 核验 / 证据'],
       ['web/index.html、web/map.html', '平台主页与合规世界地图'],
       ['miniprogram/ · .github/workflows/auto-update.yml', '静态原生小程序工程；每日自动更新与发布管道'],
-      ['report/report.html · prompts/2026-11-09.md', '本 PDF 可编辑源；AI 留痕与承诺书模板'],
+      ['report/report.html · prompts/2026-11-09至11-30.md', '本 PDF 可编辑源；AI 留痕与承诺书模板'],
   ])}
   <h3>7.4 人工复算与核验</h3>
   <p class="small">台账 <code>50 人工核验表</code>列出 30 条逐格复算过程（原始值 → 本批 min / max → 归一化 → 得分），供本人手工核验时对照；
@@ -522,7 +522,7 @@ PAGES.append(f"""
   ])}
   <h3>8.2 关键提示词（真实记录，≥3 条）</h3>
   <ol class="small">{prompt_items}</ol>
-  <p class="small">完整留痕见 <code>prompts/2026-11-09.md</code>，含每次使用的工具、日期、用途与核验方式。</p>
+  <p class="small">完整留痕见 <code>prompts/2026-11-09至11-30.md</code>，含每次使用的工具、日期、用途与核验方式。</p>
   <h3>8.3 参考文献与数据来源</h3>
   <p class="small" style="line-height:1.35;margin:4pt 0">
   [1] 深圳大学《大数据分析》课程组. 课程项目指南与评分规则[EB/OL]. projects.html（2026-09-23 更新 / 2026-11-09 访问）。<br>
