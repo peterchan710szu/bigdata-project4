@@ -8,6 +8,7 @@
 | 想看什么 | 直接点 |
 |---|---|
 | **10 页课程报告 PDF** | [report/bigdata-project4-report.pdf](report/bigdata-project4-report.pdf) |
+| **本人 Word 最终排版版报告** | [report/最终排版报告_本人Word定稿.pdf](report/最终排版报告_本人Word定稿.pdf) |
 | **平台主页**（输入公司/业务 → 5 维风险系数） | [**在线演示**](https://peterchan710szu.github.io/bigdata-project4/web/index.html) · [源文件](web/index.html) |
 | **逐国填色世界地图** | [**在线地图**](https://peterchan710szu.github.io/bigdata-project4/web/map.html) · [源文件](web/map.html) |
 | **完整提交包 zip** | [全球企业出海法律合规风险自动更新平台_提交包.zip](全球企业出海法律合规风险自动更新平台_提交包.zip) |
@@ -19,7 +20,8 @@
 8 国 × 5 维 = 40 行评分台账（39 行真实分数）· 24 国观察层 · 148 键时间戳快照与逐键 diff ·
 10 页 PDF（4 图 / 8 条参考文献）· 17 个脚本 · 5 份说明文档 · 5 页微信小程序 · 定稿 97 个文件 / 12.6 MB（每日自动更新另增快照与变更日志）。
 
-> 按课程要求，**纸质 PDF 报告另交学校信箱**；本仓库为电子过程材料（源代码、数据说明、Prompt 记录）与展示成果，供评审与复现。
+> 按课程要求，**纸质 PDF 报告另交学校信箱**（10 页以内）；本仓库为电子过程材料（源代码、数据说明、Prompt 记录）与展示成果，供评审与复现。
+> 另附本人 Word 最终排版版报告（含报告结构框线图），仅用于对照最终版式，不作为纸质提交件。
 
 ## 一句话看懂本项目
 
