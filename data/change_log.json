@@ -1,119 +1,35 @@
 {
-  "created_at": "2026-11-29T19:01:27.112041+00:00",
-  "snapshot": "20261129T190127Z.json",
-  "baseline": "20261109T063940Z.json",
+  "created_at": "2026-11-30T02:16:45.517987+00:00",
+  "snapshot": "20261130T021645Z.json",
+  "baseline": "20261129T190127Z.json",
   "key_count": 148,
   "diff": {
-    "added": {
-      "mofcom/announcement//mymcyd/mgdc/zxdt/art/2026/art_cf79a6ad7a954df2a952d948f8fbae96.html": "2026-11-12|美国企业对特定流媒体设备及其组件提起337调查申请",
-      "mofcom/announcement//mymcyd/lmdqfb/art/2026/art_cb7a074b3b934d628b8d8e11d5b3aba7.html": "2026-10-23|巴西对华耐火材料作出反倾销初裁",
-      "mofcom/announcement//mymcyd/mgdc/zxdt/art/2026/art_29c7f75d04cc4824a4b91567b871ddd6.html": "2026-10-09|美国企业对特定光谱流式细胞仪系统及其组件提起337调查申请",
-      "mofcom/announcement//mymcyd/lmdqfb/art/2026/art_cb9ac9b3aeab41c28cd293690962ab93.html": "2026-11-27|哥伦比亚对华柠檬酸作出反倾销初裁",
-      "mofcom/announcement//mymcyd/mgdc/zxdt/art/2026/art_0d74fe03475645259ceb45bc1df3c529.html": "2026-11-23|美国企业对特定运动鞋提起337调查申请",
-      "mofcom/announcement//mymcyd/mgdc/zxdt/art/2026/art_bf004a956ed647bab526b2d9de6fd879.html": "2026-11-10|美国企业对特定手持三维绘图设备提起337调查申请",
-      "mofcom/announcement//mymcyd/lmdqfb/art/2026/art_5fcdadd0673d49868ce6a9fb3d3fdf5b.html": "2026-10-23|哥伦比亚对华L型和U型钢铁型材启动反倾销调查",
-      "mofcom/announcement//myjjdc/art/2026/art_7eb066e22cda49a68376f9b0b38c30a7.html": "2026-11-27|关于发放对位芳纶长丝反倾销案调查问卷的通知",
-      "mofcom/announcement//mymcyd/mgdc/zxdt/art/2026/art_0c040e7becbb4b59b80cf660b4de5e81.html": "2026-11-10|美国企业对特定动态随机存取存储器(DRAM)设备、NAND闪存设备及其下游产品和组件提起337调查申请",
-      "mofcom/announcement//mymcyd/lmdqfb/art/2026/art_e7ef8231b781478ebed909bc60fed5dc.html": "2026-10-30|墨西哥对华墙砖和地砖启动反倾销日落复审调查",
-      "mofcom/announcement//mymcyd/lmdqfb/art/2026/art_7a5a3c4e7d0c44c2978da3cbefd208cc.html": "2026-11-20|巴西对华镀锌低碳钢丝六角网反倾销案重新抽样"
-    },
-    "removed": {
-      "mofcom/announcement//mymcyd/mgdc/zxdt/art/2026/art_d23d068ca463449eb7071c9ac4a14987.html": "2026-09-30|美国企业对特定挤出涂层磁线提起337调查申请",
-      "mofcom/announcement//mymcyd/mgdc/zxdt/art/2026/art_ae519cc46eab4affb8b97efc0d73d3af.html": "2026-08-25|外国企业对特定电动摇椅、滑动摇椅结构及其下游座椅单元提起337调查申请",
-      "mofcom/announcement//mymcyd/lmdqfb/art/2026/art_5f09f7dd149e440897cdd7228fc61a29.html": "2026-10-08|巴西对华镀锌低碳钢丝六角网发起反倾销调查",
-      "mofcom/announcement//mymcyd/mgdc/zxdt/art/2026/art_123aaecb57994e2fb872d7057b57e3bc.html": "2026-08-03|外国企业对特定二次圆柱形电池、电池组件及包含该组件的产品提起337调查申请",
-      "mofcom/announcement//mymcyd/lmdqfb/art/2026/art_d5ab99222c0946da8c72d65c1ecd4426.html": "2026-10-16|墨西哥对华成人自行车作出反倾销初裁",
-      "mofcom/announcement//mymcyd/lmdqfb/art/2026/art_92f3670bbe75427b9f6b3dc8657a41e9.html": "2026-10-08|巴西对华镁锭发起反倾销日落复审调查",
-      "mofcom/announcement//mymcyd/mgdc/zxdt/art/2026/art_f7de204eeb6c4bbabdffde8da70fa2bc.html": "2026-09-10|美国企业对特定垂直电力传输系统及其组成部分和下游计算机系统提起337调查申请",
-      "mofcom/announcement//mymcyd/lmdqfb/art/2026/art_00e5b628858647a5a11298ed8f85e08f.html": "2026-09-30|墨西哥对华铝制炊具启动反倾销日落复审调查",
-      "mofcom/announcement//myjjdc/art/2026/art_0d74d22765ec4490bce3ae60c7ffba83.html": "2026-10-26|关于发放对硝基甲苯反倾销案调查问卷的通知",
-      "mofcom/announcement//mymcyd/lmdqfb/art/2026/art_313f1e58f14d4d3f8ead34888b5758d4.html": "2026-10-08|巴西对华丙烯酸异辛酯发起反倾销调查",
-      "mofcom/announcement//mymcyd/mgdc/zxdt/art/2026/art_f3b990a7670c4110b0124077883a3cc3.html": "2026-08-21|美国企业对特定可穿戴式吸奶器、相关储奶容器及其组件提起337调查申请"
-    },
+    "added": {},
+    "removed": {},
     "changed": {
-      "os/last_change/un_sc_sanctions": {
-        "old": "2026-10-29T20:01:05",
-        "new": "2026-11-25T16:01:04"
-      },
-      "os/last_change/eu_fsf": {
-        "old": "2026-10-26T10:45:43",
-        "new": "2026-11-27T12:57:06"
-      },
-      "os/targets/ARE": {
-        "old": 816,
-        "new": 834
-      },
-      "os/version/un_sc_sanctions": {
-        "old": "20261109040104-mja",
-        "new": "20261129160104-igi"
-      },
-      "os/last_change/us_ofac_sdn": {
-        "old": "2026-11-06T20:10:04",
-        "new": "2026-11-23T18:11:34"
-      },
-      "os/targets/MEX": {
-        "old": 1262,
-        "new": 1263
-      },
-      "meta/fetched_at": {
-        "old": "2026-11-09 14:30:33 +0800",
-        "new": "2026-11-29 19:00:48 +0000"
-      },
-      "mofcom/hit/巴西": {
-        "old": 3,
-        "new": 2
-      },
-      "os/targets/DEU": {
-        "old": 177,
-        "new": 178
-      },
-      "os/targets/RUS": {
-        "old": 7715,
-        "new": 7740
-      },
-      "meta/os_run_time": {
-        "old": "2026-11-09T06:28:45",
-        "new": "2026-11-29T18:58:19"
-      },
-      "meta/mofcom_page_make_time": {
-        "old": "2026-11-06 15:07:53",
-        "new": "2026-11-27 17:23:33"
-      },
-      "mofcom/hit/墨西哥": {
-        "old": 2,
-        "new": 1
-      },
-      "meta/source_file": {
-        "old": "risk_sources_2026-11-09.json",
-        "new": "risk_sources_2026-11-29.json"
+      "os/version/eu_fsf": {
+        "old": "20261129185706-nhv",
+        "new": "20261130005710-hoe"
       },
       "os/version/us_ofac_sdn": {
-        "old": "20261109061005-ehm",
-        "new": "20261129181004-kpo"
+        "old": "20261129181004-kpo",
+        "new": "20261130001004-iis"
       },
-      "meta/wb_lastupdated": {
-        "old": "2026-10-08",
-        "new": "2026-11-11"
+      "os/version/un_sc_sanctions": {
+        "old": "20261129160104-igi",
+        "new": "20261130000104-mau"
       },
-      "mofcom/hit/美国": {
-        "old": 12,
-        "new": 14
+      "meta/source_file": {
+        "old": "risk_sources_2026-11-29.json",
+        "new": "risk_sources_2026-11-30.json"
       },
-      "mofcom/keyword/调查": {
-        "old": 35,
-        "new": 33
+      "meta/fetched_at": {
+        "old": "2026-11-29 19:00:48 +0000",
+        "new": "2026-11-30 02:16:39 +0000"
       },
-      "meta/mofcom_bytes": {
-        "old": 28997,
-        "new": 28871
-      },
-      "os/version/eu_fsf": {
-        "old": "20261107065707-cjr",
-        "new": "20261129185706-nhv"
-      },
-      "os/delta/version": {
-        "old": "20261107160106-oqu",
-        "new": "20261127120104-iwf"
+      "meta/os_run_time": {
+        "old": "2026-11-29T18:58:19",
+        "new": "2026-11-30T02:09:26"
       }
     }
   },
