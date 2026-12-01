@@ -1,0 +1,1616 @@
+{
+  "fetched_at": "2026-12-01 03:06:21 +0000",
+  "stage": 2,
+  "purpose": "五维风险数据统一抓取；全部数值来自真实 HTTP 请求，无推测值",
+  "countries": [
+    {
+      "name_zh": "美国",
+      "iso3": "USA",
+      "iso2": "US"
+    },
+    {
+      "name_zh": "德国",
+      "iso3": "DEU",
+      "iso2": "DE"
+    },
+    {
+      "name_zh": "越南",
+      "iso3": "VNM",
+      "iso2": "VN"
+    },
+    {
+      "name_zh": "印度",
+      "iso3": "IND",
+      "iso2": "IN"
+    },
+    {
+      "name_zh": "巴西",
+      "iso3": "BRA",
+      "iso2": "BR"
+    },
+    {
+      "name_zh": "阿联酋",
+      "iso3": "ARE",
+      "iso2": "AE"
+    },
+    {
+      "name_zh": "墨西哥",
+      "iso3": "MEX",
+      "iso2": "MX"
+    },
+    {
+      "name_zh": "俄罗斯",
+      "iso3": "RUS",
+      "iso2": "RU"
+    }
+  ],
+  "worldbank": {
+    "base_url": "https://api.worldbank.org/v2/country/{iso}/indicator/{ind}?format=json&per_page=500&date=2010:2025",
+    "lastupdated": "2026-11-11",
+    "indicators": {
+      "NE.TRD.GNFS.ZS": {
+        "name_zh": "货物与服务贸易占 GDP 比重",
+        "unit": "%",
+        "usage": "贸易合规（备用）",
+        "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=500&date=2010:2025"
+      },
+      "IC.FRM.DURS": {
+        "name_zh": "开办企业所需天数",
+        "unit": "天",
+        "usage": "合同法务（代理）",
+        "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/IC.FRM.DURS?format=json&per_page=500&date=2010:2025"
+      },
+      "LP.LPI.OVRL.XQ": {
+        "name_zh": "物流绩效指数 LPI 总体得分",
+        "unit": "1-5 分",
+        "usage": "物流航运合规（代理）",
+        "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/LP.LPI.OVRL.XQ?format=json&per_page=500&date=2010:2025"
+      },
+      "LP.LPI.CUST.XQ": {
+        "name_zh": "LPI 海关效率分项",
+        "unit": "1-5 分",
+        "usage": "物流航运合规（备用）",
+        "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/LP.LPI.CUST.XQ?format=json&per_page=500&date=2010:2025"
+      },
+      "BX.KLT.DINV.WD.GD.ZS": {
+        "name_zh": "FDI 净流入占 GDP 比重",
+        "unit": "%",
+        "usage": "资本流动及结算（代理）",
+        "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=500&date=2010:2025"
+      }
+    },
+    "latest": [
+      {
+        "iso3": "ARE",
+        "indicator": "NE.TRD.GNFS.ZS",
+        "indicator_name": "货物与服务贸易占 GDP 比重",
+        "unit": "%",
+        "year": "2023",
+        "value": 199.044950127107,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "BRA",
+        "indicator": "NE.TRD.GNFS.ZS",
+        "indicator_name": "货物与服务贸易占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 35.2914822615074,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "DEU",
+        "indicator": "NE.TRD.GNFS.ZS",
+        "indicator_name": "货物与服务贸易占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 78.5128112199127,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "IND",
+        "indicator": "NE.TRD.GNFS.ZS",
+        "indicator_name": "货物与服务贸易占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 46.2682006859907,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "MEX",
+        "indicator": "NE.TRD.GNFS.ZS",
+        "indicator_name": "货物与服务贸易占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 79.9239525815655,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "RUS",
+        "indicator": "NE.TRD.GNFS.ZS",
+        "indicator_name": "货物与服务贸易占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 33.7100508676248,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "USA",
+        "indicator": "NE.TRD.GNFS.ZS",
+        "indicator_name": "货物与服务贸易占 GDP 比重",
+        "unit": "%",
+        "year": "2024",
+        "value": 25.0160172978284,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "VNM",
+        "indicator": "NE.TRD.GNFS.ZS",
+        "indicator_name": "货物与服务贸易占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 190.336808817292,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "BRA",
+        "indicator": "IC.FRM.DURS",
+        "indicator_name": "开办企业所需天数",
+        "unit": "天",
+        "year": "2025",
+        "value": 30.88023186,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/IC.FRM.DURS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "DEU",
+        "indicator": "IC.FRM.DURS",
+        "indicator_name": "开办企业所需天数",
+        "unit": "天",
+        "year": "2025",
+        "value": 23.97075272,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/IC.FRM.DURS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "IND",
+        "indicator": "IC.FRM.DURS",
+        "indicator_name": "开办企业所需天数",
+        "unit": "天",
+        "year": "2025",
+        "value": 11.35605431,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/IC.FRM.DURS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "MEX",
+        "indicator": "IC.FRM.DURS",
+        "indicator_name": "开办企业所需天数",
+        "unit": "天",
+        "year": "2023",
+        "value": 18.03323746,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/IC.FRM.DURS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "RUS",
+        "indicator": "IC.FRM.DURS",
+        "indicator_name": "开办企业所需天数",
+        "unit": "天",
+        "year": "2019",
+        "value": 22.53418922,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/IC.FRM.DURS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "USA",
+        "indicator": "IC.FRM.DURS",
+        "indicator_name": "开办企业所需天数",
+        "unit": "天",
+        "year": "2024",
+        "value": 15.70630932,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/IC.FRM.DURS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "VNM",
+        "indicator": "IC.FRM.DURS",
+        "indicator_name": "开办企业所需天数",
+        "unit": "天",
+        "year": "2023",
+        "value": 13.15211105,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/IC.FRM.DURS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "ARE",
+        "indicator": "LP.LPI.OVRL.XQ",
+        "indicator_name": "物流绩效指数 LPI 总体得分",
+        "unit": "1-5 分",
+        "year": "2022",
+        "value": 4,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/LP.LPI.OVRL.XQ?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "BRA",
+        "indicator": "LP.LPI.OVRL.XQ",
+        "indicator_name": "物流绩效指数 LPI 总体得分",
+        "unit": "1-5 分",
+        "year": "2022",
+        "value": 3.2,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/LP.LPI.OVRL.XQ?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "DEU",
+        "indicator": "LP.LPI.OVRL.XQ",
+        "indicator_name": "物流绩效指数 LPI 总体得分",
+        "unit": "1-5 分",
+        "year": "2022",
+        "value": 4.1,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/LP.LPI.OVRL.XQ?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "IND",
+        "indicator": "LP.LPI.OVRL.XQ",
+        "indicator_name": "物流绩效指数 LPI 总体得分",
+        "unit": "1-5 分",
+        "year": "2022",
+        "value": 3.4,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/LP.LPI.OVRL.XQ?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "MEX",
+        "indicator": "LP.LPI.OVRL.XQ",
+        "indicator_name": "物流绩效指数 LPI 总体得分",
+        "unit": "1-5 分",
+        "year": "2022",
+        "value": 2.9,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/LP.LPI.OVRL.XQ?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "RUS",
+        "indicator": "LP.LPI.OVRL.XQ",
+        "indicator_name": "物流绩效指数 LPI 总体得分",
+        "unit": "1-5 分",
+        "year": "2022",
+        "value": 2.6,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/LP.LPI.OVRL.XQ?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "USA",
+        "indicator": "LP.LPI.OVRL.XQ",
+        "indicator_name": "物流绩效指数 LPI 总体得分",
+        "unit": "1-5 分",
+        "year": "2022",
+        "value": 3.8,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/LP.LPI.OVRL.XQ?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "VNM",
+        "indicator": "LP.LPI.OVRL.XQ",
+        "indicator_name": "物流绩效指数 LPI 总体得分",
+        "unit": "1-5 分",
+        "year": "2022",
+        "value": 3.3,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/LP.LPI.OVRL.XQ?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "ARE",
+        "indicator": "LP.LPI.CUST.XQ",
+        "indicator_name": "LPI 海关效率分项",
+        "unit": "1-5 分",
+        "year": "2022",
+        "value": 3.7,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/LP.LPI.CUST.XQ?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "BRA",
+        "indicator": "LP.LPI.CUST.XQ",
+        "indicator_name": "LPI 海关效率分项",
+        "unit": "1-5 分",
+        "year": "2022",
+        "value": 2.9,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/LP.LPI.CUST.XQ?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "DEU",
+        "indicator": "LP.LPI.CUST.XQ",
+        "indicator_name": "LPI 海关效率分项",
+        "unit": "1-5 分",
+        "year": "2022",
+        "value": 3.9,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/LP.LPI.CUST.XQ?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "IND",
+        "indicator": "LP.LPI.CUST.XQ",
+        "indicator_name": "LPI 海关效率分项",
+        "unit": "1-5 分",
+        "year": "2022",
+        "value": 3,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/LP.LPI.CUST.XQ?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "MEX",
+        "indicator": "LP.LPI.CUST.XQ",
+        "indicator_name": "LPI 海关效率分项",
+        "unit": "1-5 分",
+        "year": "2022",
+        "value": 2.5,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/LP.LPI.CUST.XQ?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "RUS",
+        "indicator": "LP.LPI.CUST.XQ",
+        "indicator_name": "LPI 海关效率分项",
+        "unit": "1-5 分",
+        "year": "2022",
+        "value": 2.4,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/LP.LPI.CUST.XQ?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "USA",
+        "indicator": "LP.LPI.CUST.XQ",
+        "indicator_name": "LPI 海关效率分项",
+        "unit": "1-5 分",
+        "year": "2022",
+        "value": 3.7,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/LP.LPI.CUST.XQ?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "VNM",
+        "indicator": "LP.LPI.CUST.XQ",
+        "indicator_name": "LPI 海关效率分项",
+        "unit": "1-5 分",
+        "year": "2022",
+        "value": 3.1,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/LP.LPI.CUST.XQ?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "ARE",
+        "indicator": "BX.KLT.DINV.WD.GD.ZS",
+        "indicator_name": "FDI 净流入占 GDP 比重",
+        "unit": "%",
+        "year": "2024",
+        "value": 8.26177302526361,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "BRA",
+        "indicator": "BX.KLT.DINV.WD.GD.ZS",
+        "indicator_name": "FDI 净流入占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 3.40696865505948,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "DEU",
+        "indicator": "BX.KLT.DINV.WD.GD.ZS",
+        "indicator_name": "FDI 净流入占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 1.88462297077009,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "IND",
+        "indicator": "BX.KLT.DINV.WD.GD.ZS",
+        "indicator_name": "FDI 净流入占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 1.03111732367627,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "MEX",
+        "indicator": "BX.KLT.DINV.WD.GD.ZS",
+        "indicator_name": "FDI 净流入占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 2.43265355818599,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "RUS",
+        "indicator": "BX.KLT.DINV.WD.GD.ZS",
+        "indicator_name": "FDI 净流入占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 0.434796227853504,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "USA",
+        "indicator": "BX.KLT.DINV.WD.GD.ZS",
+        "indicator_name": "FDI 净流入占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 0.997793283652424,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      },
+      {
+        "iso3": "VNM",
+        "indicator": "BX.KLT.DINV.WD.GD.ZS",
+        "indicator_name": "FDI 净流入占 GDP 比重",
+        "unit": "%",
+        "year": "2025",
+        "value": 4.27241480079657,
+        "source": "World Bank Open Data API",
+        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=500&date=2010:2025",
+        "api_lastupdated": "2026-11-11"
+      }
+    ],
+    "series": {
+      "NE.TRD.GNFS.ZS": {
+        "ARE": {
+          "2023": 199.044950127107,
+          "2022": 185.741660631894,
+          "2021": 182.909401076776,
+          "2020": 181.291940227998,
+          "2019": 163.822149025614,
+          "2018": 154.747042166299,
+          "2017": 165.476523652994,
+          "2016": 165.394966240337,
+          "2015": 164.286142899252,
+          "2014": 159.515630313713,
+          "2013": 157.398122639247,
+          "2012": 156.637656972961,
+          "2011": 144.176829734392,
+          "2010": 135.485740301669
+        },
+        "BRA": {
+          "2025": 35.2914822615074,
+          "2024": 35.5845239386244,
+          "2023": 33.6662298301438,
+          "2022": 38.8160659763397,
+          "2021": 37.6563307598082,
+          "2020": 32.3020785437939,
+          "2019": 28.8902578698964,
+          "2018": 28.8762033763866,
+          "2017": 24.3197343743057,
+          "2016": 24.5336820777006,
+          "2015": 26.95362593736,
+          "2014": 24.6854058131291,
+          "2013": 25.7859573274674,
+          "2012": 25.1142736107398,
+          "2011": 23.9344051758721,
+          "2010": 22.772178113177
+        },
+        "DEU": {
+          "2025": 78.5128112199127,
+          "2024": 79.0907305894936,
+          "2023": 81.9625483787634,
+          "2022": 88.7857542130501,
+          "2021": 79.9195348609851,
+          "2020": 72.9335327120137,
+          "2019": 79.0732427175683,
+          "2018": 79.1252260463654,
+          "2017": 77.4548394742448,
+          "2016": 76.0059902166055,
+          "2015": 77.7565815686922,
+          "2014": 76.8483516336234,
+          "2013": 77.5860288576931,
+          "2012": 79.3316495670315,
+          "2011": 78.433002901442,
+          "2010": 73.8852351200263
+        },
+        "IND": {
+          "2025": 46.2682006859907,
+          "2024": 45.9166907678748,
+          "2023": 46.3229520582338,
+          "2022": 50.6979382758042,
+          "2021": 45.4230887840446,
+          "2020": 37.7581053292768,
+          "2019": 39.9054035306442,
+          "2018": 43.6169693323889,
+          "2017": 40.7424969545225,
+          "2016": 40.082485713276,
+          "2015": 41.9229138658647,
+          "2014": 48.9221857470669,
+          "2013": 53.8441319466777,
+          "2012": 55.7937217287511,
+          "2011": 55.6238800135298,
+          "2010": 49.2552064974161
+        },
+        "MEX": {
+          "2025": 79.9239525815655,
+          "2024": 75.4259015415068,
+          "2023": 73.7390758255664,
+          "2022": 88.7984855897261,
+          "2021": 83.0692976264524,
+          "2020": 76.8545557151738,
+          "2019": 77.4619722509459,
+          "2018": 80.212661650262,
+          "2017": 76.95212604414,
+          "2016": 75.6903034088551,
+          "2015": 70.4129746799259,
+          "2014": 64.0984090315875,
+          "2013": 62.6916747661852,
+          "2012": 64.2579318938989,
+          "2011": 62.1623872764498,
+          "2010": 59.2733845336286
+        },
+        "RUS": {
+          "2025": 33.7100508676248,
+          "2024": 39.4184058815423,
+          "2023": 41.3395116492933,
+          "2022": 42.7663082313349,
+          "2021": 50.5861954621752,
+          "2020": 45.9669082029127,
+          "2019": 49.2287536619033,
+          "2018": 51.5809003703964,
+          "2017": 46.8765243371311,
+          "2016": 46.5181198396096,
+          "2015": 49.3593493116887,
+          "2014": 47.8013412628116,
+          "2013": 46.287149400499,
+          "2012": 47.1513903857957,
+          "2011": 48.0353994077919,
+          "2010": 50.3555054872589
+        },
+        "USA": {
+          "2024": 25.0160172978284,
+          "2023": 24.9292981752847,
+          "2022": 26.9078981557739,
+          "2021": 25.2327260228331,
+          "2020": 23.1399437509149,
+          "2019": 26.2584806245428,
+          "2018": 27.4453591302618,
+          "2017": 27.1253382222874,
+          "2016": 26.4525977865465,
+          "2015": 27.6882139340768,
+          "2014": 29.906569337428,
+          "2013": 29.9413062848227,
+          "2012": 30.681839575193,
+          "2011": 30.842478575914,
+          "2010": 28.2198829408336
+        },
+        "VNM": {
+          "2025": 190.336808817292,
+          "2024": 173.885260216071,
+          "2023": 164.995585455876,
+          "2022": 183.153619147836,
+          "2021": 186.675832836814,
+          "2020": 163.245862814935,
+          "2019": 164.704215031408,
+          "2018": 164.663936775893,
+          "2017": 160.98008365887,
+          "2016": 145.409507973118,
+          "2015": 144.914228195237,
+          "2014": 135.410521454361,
+          "2013": 130.846354866743,
+          "2012": 123.224116745985,
+          "2011": 125.260577940829,
+          "2010": 113.977687539714
+        }
+      },
+      "IC.FRM.DURS": {
+        "BRA": {
+          "2025": 30.88023186
+        },
+        "DEU": {
+          "2025": 23.97075272,
+          "2021": 122.3317261
+        },
+        "IND": {
+          "2025": 11.35605431,
+          "2022": 23.76337814,
+          "2014": 17.77966881
+        },
+        "MEX": {
+          "2023": 18.03323746,
+          "2010": 53.98458481
+        },
+        "RUS": {
+          "2019": 22.53418922,
+          "2012": 56.28852463
+        },
+        "USA": {
+          "2024": 15.70630932
+        },
+        "VNM": {
+          "2023": 13.15211105,
+          "2015": 11.39437675
+        }
+      },
+      "LP.LPI.OVRL.XQ": {
+        "ARE": {
+          "2022": 4,
+          "2018": 3.96,
+          "2016": 3.941767,
+          "2014": 3.539098,
+          "2012": 3.78,
+          "2010": 3.63
+        },
+        "BRA": {
+          "2022": 3.2,
+          "2018": 2.99,
+          "2016": 3.087984,
+          "2014": 2.943951,
+          "2012": 3.13,
+          "2010": 3.2
+        },
+        "DEU": {
+          "2022": 4.1,
+          "2018": 4.2,
+          "2016": 4.225967,
+          "2014": 4.121983,
+          "2012": 4.03,
+          "2010": 4.11
+        },
+        "IND": {
+          "2022": 3.4,
+          "2018": 3.18,
+          "2016": 3.420043,
+          "2014": 3.080137,
+          "2012": 3.08,
+          "2010": 3.12
+        },
+        "MEX": {
+          "2022": 2.9,
+          "2018": 3.05,
+          "2016": 3.114031,
+          "2014": 3.128319,
+          "2012": 3.06,
+          "2010": 3.05
+        },
+        "RUS": {
+          "2022": 2.6,
+          "2018": 2.76,
+          "2016": 2.570864,
+          "2014": 2.694479,
+          "2012": 2.58,
+          "2010": 2.61
+        },
+        "USA": {
+          "2022": 3.8,
+          "2018": 3.89,
+          "2016": 3.992172,
+          "2014": 3.917825,
+          "2012": 3.93,
+          "2010": 3.86
+        },
+        "VNM": {
+          "2022": 3.3,
+          "2018": 3.27,
+          "2016": 2.976629,
+          "2014": 3.154763,
+          "2012": 3,
+          "2010": 2.96
+        }
+      },
+      "LP.LPI.CUST.XQ": {
+        "ARE": {
+          "2022": 3.7,
+          "2018": 3.63,
+          "2016": 3.835051,
+          "2014": 3.41979,
+          "2012": 3.61,
+          "2010": 3.49
+        },
+        "BRA": {
+          "2022": 2.9,
+          "2018": 2.41,
+          "2016": 2.757184,
+          "2014": 2.481013,
+          "2012": 2.51,
+          "2010": 2.37
+        },
+        "DEU": {
+          "2022": 3.9,
+          "2018": 4.09,
+          "2016": 4.123067,
+          "2014": 4.098098,
+          "2012": 3.87,
+          "2010": 4
+        },
+        "IND": {
+          "2022": 3,
+          "2018": 2.96,
+          "2016": 3.17442,
+          "2014": 2.717276,
+          "2012": 2.77,
+          "2010": 2.7
+        },
+        "MEX": {
+          "2022": 2.5,
+          "2018": 2.77,
+          "2016": 2.877615,
+          "2014": 2.688755,
+          "2012": 2.63,
+          "2010": 2.55
+        },
+        "RUS": {
+          "2022": 2.4,
+          "2018": 2.42,
+          "2016": 2.006429,
+          "2014": 2.2,
+          "2012": 2.04,
+          "2010": 2.15
+        },
+        "USA": {
+          "2022": 3.7,
+          "2018": 3.78,
+          "2016": 3.752486,
+          "2014": 3.728529,
+          "2012": 3.67,
+          "2010": 3.68
+        },
+        "VNM": {
+          "2022": 3.1,
+          "2018": 2.95,
+          "2016": 2.75055,
+          "2014": 2.809177,
+          "2012": 2.65,
+          "2010": 2.68
+        }
+      },
+      "BX.KLT.DINV.WD.GD.ZS": {
+        "ARE": {
+          "2024": 8.26177302526361,
+          "2023": 5.87422608466826,
+          "2022": 4.44591398367961,
+          "2021": 4.89230595097426,
+          "2020": 5.56735667729859,
+          "2019": 4.11928554446951,
+          "2018": 2.35729206588897,
+          "2017": 2.5669608321193,
+          "2016": 2.51620120421066,
+          "2015": 2.23861341335287,
+          "2014": 2.60546090290076,
+          "2013": 2.38382275483993,
+          "2012": 2.4355418083022,
+          "2011": 1.93886244276948,
+          "2010": 2.85854098259659
+        },
+        "BRA": {
+          "2025": 3.40696865505948,
+          "2024": 3.38960808548439,
+          "2023": 2.86383344298207,
+          "2022": 3.8680317970139,
+          "2021": 2.77979084938159,
+          "2020": 2.59263795310275,
+          "2019": 3.692673213156,
+          "2018": 4.07858821454947,
+          "2017": 3.33825981739039,
+          "2016": 4.13737803865892,
+          "2015": 3.59214931791344,
+          "2014": 3.57135266957477,
+          "2013": 3.04150901624338,
+          "2012": 3.75496285641218,
+          "2011": 3.91518011405433,
+          "2010": 3.73001288350945
+        },
+        "DEU": {
+          "2025": 1.88462297077009,
+          "2024": 1.33680512940413,
+          "2023": 1.99210813981277,
+          "2022": 1.82269397984058,
+          "2021": 2.93002168676674,
+          "2020": 4.48523547812751,
+          "2019": 1.9056930139782,
+          "2018": 4.00082875273687,
+          "2017": 2.88914588414184,
+          "2016": 1.64365840117303,
+          "2015": 1.82239938063641,
+          "2014": 0.437762571704246,
+          "2013": 1.76515036525359,
+          "2012": 1.8196411156431,
+          "2011": 2.55089499875415,
+          "2010": 2.48154528887853
+        },
+        "IND": {
+          "2025": 1.03111732367627,
+          "2024": 0.721648483526777,
+          "2023": 0.802254995836756,
+          "2022": 1.53665241748393,
+          "2021": 1.41217101040888,
+          "2020": 2.40620322673636,
+          "2019": 1.78482633957161,
+          "2018": 1.55821483801456,
+          "2017": 1.50731583255894,
+          "2016": 1.9373641224439,
+          "2015": 2.09211521443253,
+          "2014": 1.69565958990806,
+          "2013": 1.5162764665975,
+          "2012": 1.31293453035323,
+          "2011": 2.0020634629993,
+          "2010": 1.6350340943491
+        },
+        "MEX": {
+          "2025": 2.43265355818599,
+          "2024": 2.48617694166858,
+          "2023": 1.71177121426313,
+          "2022": 2.67296417965865,
+          "2021": 2.70591320157766,
+          "2020": 2.82016001250708,
+          "2019": 2.31022324688328,
+          "2018": 3.01443418634707,
+          "2017": 2.78498506388654,
+          "2016": 3.49768478625186,
+          "2015": 2.987873721134,
+          "2014": 2.08422431359779,
+          "2013": 3.83672892543464,
+          "2012": 1.45265269649481,
+          "2011": 1.94422727953077,
+          "2010": 2.76223727536825
+        },
+        "RUS": {
+          "2025": 0.434796227853504,
+          "2024": -0.427643327459558,
+          "2023": -0.490895490828941,
+          "2022": -1.73614086534944,
+          "2021": 2.21136527873962,
+          "2020": 0.634851184443604,
+          "2019": 1.88851731564914,
+          "2018": 0.530060790633169,
+          "2017": 1.81409297475419,
+          "2016": 2.54849998807899,
+          "2015": 0.502607961400285,
+          "2014": 1.0698764102333,
+          "2013": 3.01940211363344,
+          "2012": 2.29079869889368,
+          "2011": 2.69236118071968,
+          "2010": 2.8308286983175
+        },
+        "USA": {
+          "2025": 0.997793283652424,
+          "2024": 0.848467095703726,
+          "2023": 1.25738196877215,
+          "2022": 1.63432089226116,
+          "2021": 2.01451214498067,
+          "2020": 0.641236014628299,
+          "2019": 1.46696501417689,
+          "2018": 1.03945408799819,
+          "2017": 1.94177554246862,
+          "2016": 2.52268117379751,
+          "2015": 2.79548220201356,
+          "2014": 1.43033863092168,
+          "2013": 1.70686814034716,
+          "2012": 1.54020833064168,
+          "2011": 1.68911235141732,
+          "2010": 1.75453192115262
+        },
+        "VNM": {
+          "2025": 4.27241480079657,
+          "2024": 4.23450755062236,
+          "2023": 4.26458856546888,
+          "2022": 4.32947308910883,
+          "2021": 4.27314566190187,
+          "2020": 4.55836196782424,
+          "2019": 4.821074861051,
+          "2018": 4.99828319622328,
+          "2017": 5.01148721749681,
+          "2016": 4.90089302916746,
+          "2015": 4.93190773329022,
+          "2014": 3.94086189051961,
+          "2013": 4.16454517277325,
+          "2012": 4.27832287681174,
+          "2011": 4.30487434902161,
+          "2010": 5.4347392933443
+        }
+      }
+    },
+    "errors": []
+  },
+  "opensanctions": {
+    "index_url": "https://data.opensanctions.org/datasets/latest/index.json",
+    "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；不含个人信息落盘",
+    "run_time": "2026-12-01T03:02:05",
+    "datasets": [
+      {
+        "name": "un_sc_sanctions",
+        "title": "UN Security Council Consolidated Sanctions",
+        "version": "20261201000247-ldd",
+        "last_export": "2026-12-01T00:02:47",
+        "last_change": "2026-11-25T16:01:04",
+        "target_count": 1002,
+        "entity_count": 2912,
+        "countries_in_stats": 78,
+        "statistics_url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261201000247-ldd/statistics.json"
+      },
+      {
+        "name": "us_ofac_sdn",
+        "title": "US OFAC Specially Designated Nationals (SDN) List",
+        "version": "20261201021134-laq",
+        "last_export": "2026-12-01T02:11:34",
+        "last_change": "2026-11-23T18:11:34",
+        "target_count": 20609,
+        "entity_count": 73243,
+        "countries_in_stats": 195,
+        "statistics_url": "https://data.opensanctions.org/artifacts/us_ofac_sdn/20261201021134-laq/statistics.json"
+      },
+      {
+        "name": "eu_fsf",
+        "title": "EU Financial Sanctions Files (FSF)",
+        "version": "20261201025704-gog",
+        "last_export": "2026-12-01T02:57:04",
+        "last_change": "2026-11-27T12:57:06",
+        "target_count": 6195,
+        "entity_count": 16153,
+        "countries_in_stats": 114,
+        "statistics_url": "https://data.opensanctions.org/artifacts/eu_fsf/20261201025704-gog/statistics.json"
+      }
+    ],
+    "country_targets": {
+      "USA": {
+        "by_dataset": {
+          "un_sc_sanctions": 12,
+          "us_ofac_sdn": 91,
+          "eu_fsf": 18
+        },
+        "total": 121
+      },
+      "DEU": {
+        "by_dataset": {
+          "un_sc_sanctions": 7,
+          "us_ofac_sdn": 149,
+          "eu_fsf": 22
+        },
+        "total": 178
+      },
+      "VNM": {
+        "by_dataset": {
+          "un_sc_sanctions": 1,
+          "us_ofac_sdn": 30,
+          "eu_fsf": 3
+        },
+        "total": 34
+      },
+      "IND": {
+        "by_dataset": {
+          "un_sc_sanctions": 2,
+          "us_ofac_sdn": 204,
+          "eu_fsf": 8
+        },
+        "total": 214
+      },
+      "BRA": {
+        "by_dataset": {
+          "un_sc_sanctions": 0,
+          "us_ofac_sdn": 32,
+          "eu_fsf": 0
+        },
+        "total": 32
+      },
+      "ARE": {
+        "by_dataset": {
+          "un_sc_sanctions": 5,
+          "us_ofac_sdn": 787,
+          "eu_fsf": 42
+        },
+        "total": 834
+      },
+      "MEX": {
+        "by_dataset": {
+          "un_sc_sanctions": 0,
+          "us_ofac_sdn": 1263,
+          "eu_fsf": 0
+        },
+        "total": 1263
+      },
+      "RUS": {
+        "by_dataset": {
+          "un_sc_sanctions": 12,
+          "us_ofac_sdn": 5599,
+          "eu_fsf": 2129
+        },
+        "total": 7740
+      }
+    },
+    "delta": {
+      "dataset": "un_sc_sanctions",
+      "version": "20261127120104-iwf",
+      "url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261127120104-iwf/entities.delta.json",
+      "format": "JSON Lines（每行一条 ADD/DEL/MOD 操作）",
+      "operation_counts": {
+        "ADD": 1,
+        "MOD": 1,
+        "DEL": 1
+      },
+      "schema_counts": {
+        "LegalEntity": 1,
+        "Sanction": 1,
+        "unknown": 1
+      },
+      "note": "仅保留聚合计数，未落盘任何实体标识或姓名"
+    },
+    "errors": []
+  },
+  "mofcom": {
+    "url": "https://trb.mofcom.gov.cn/index.html",
+    "license": "政府公开信息 · 注明来源 · 控频抓取",
+    "errors": [],
+    "transport": "curl",
+    "urllib_error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "bytes": 28871,
+    "page_make_time": "2026-12-01 11:03:37",
+    "keyword_hits": {
+      "反倾销": 20,
+      "反补贴": 5,
+      "保障措施": 6,
+      "2026": 45,
+      "公告": 10,
+      "调查": 33
+    },
+    "country_hits": {
+      "美国": 14,
+      "德国": 0,
+      "越南": 3,
+      "印度": 2,
+      "巴西": 2,
+      "阿联酋": 0,
+      "墨西哥": 1,
+      "俄罗斯": 0
+    },
+    "announcements": [
+      {
+        "key": "/gzdt/art/2026/art_22d466a21d3f46aa95815e67fb47a160.html",
+        "announcement_no": "",
+        "title": "司法部新闻发言人就欧盟外国补贴调查相关做法构成不当域外管辖答记者问",
+        "date": "",
+        "url": "https://trb.mofcom.gov.cn/gzdt/art/2026/art_22d466a21d3f46aa95815e67fb47a160.html"
+      },
+      {
+        "key": "/gzdt/art/2026/art_3c3b92c29e3e4a948a6f9bcdabf0edf2.html",
+        "announcement_no": "",
+        "title": "司法部发布关于欧盟外国补贴调查相关做法构成不当域外管辖的公告",
+        "date": "",
+        "url": "https://trb.mofcom.gov.cn/gzdt/art/2026/art_3c3b92c29e3e4a948a6f9bcdabf0edf2.html"
+      },
+      {
+        "key": "/gzdt/art/2025/art_01b608a4e51e4b53aafd8c735b2b1868.html",
+        "announcement_no": "",
+        "title": "2025年进口贸易救济工作培训班在京举办",
+        "date": "",
+        "url": "https://trb.mofcom.gov.cn/gzdt/art/2025/art_01b608a4e51e4b53aafd8c735b2b1868.html"
+      },
+      {
+        "key": "/gzdt/art/2025/art_ddaf84d81c4d486abfd25b3cee66a9d6.html",
+        "announcement_no": "",
+        "title": "关于《贸易救济措施反规避调查规则（征求意见稿）》公开征求意见的通知",
+        "date": "",
+        "url": "https://trb.mofcom.gov.cn/gzdt/art/2025/art_ddaf84d81c4d486abfd25b3cee66a9d6.html"
+      },
+      {
+        "key": "/tphspxw/art/2025/art_97d7badb2cbe46f58085450fbbd461ca.html",
+        "announcement_no": "",
+        "title": "王新副局长主持召开相关猪肉及猪副产品反倾销案听证会",
+        "date": "",
+        "url": "https://trb.mofcom.gov.cn/tphspxw/art/2025/art_97d7badb2cbe46f58085450fbbd461ca.html"
+      },
+      {
+        "key": "/tphspxw/art/2025/art_6985a384d7824a829881790c75e6f13b.html",
+        "announcement_no": "",
+        "title": "2025年全国贸易摩擦应对工作会议在京召开",
+        "date": "",
+        "url": "https://trb.mofcom.gov.cn/tphspxw/art/2025/art_6985a384d7824a829881790c75e6f13b.html"
+      },
+      {
+        "key": "/tphspxw/art/2025/art_ded7b1540e8c49ae8ce99fd7887f2fa2.html",
+        "announcement_no": "",
+        "title": "彭涛局长主持召开进口牛肉保障措施调查听证会",
+        "date": "",
+        "url": "https://trb.mofcom.gov.cn/tphspxw/art/2025/art_ded7b1540e8c49ae8ce99fd7887f2fa2.html"
+      },
+      {
+        "key": "/myjjdc/art/2026/art_7eb066e22cda49a68376f9b0b38c30a7.html",
+        "announcement_no": "",
+        "title": "关于发放对位芳纶长丝反倾销案调查问卷的通知",
+        "date": "2026-11-27",
+        "url": "https://trb.mofcom.gov.cn/myjjdc/art/2026/art_7eb066e22cda49a68376f9b0b38c30a7.html"
+      },
+      {
+        "key": "2026-56",
+        "announcement_no": "2026年第56号",
+        "title": "商务部公告2026年第56号 公布对原产于欧盟、日本的进口乙叉降冰片烯发起反倾销立案调查",
+        "date": "2026-11-06",
+        "url": "https://trb.mofcom.gov.cn/myjjdc/art/2026/art_946fe34ebb45498fbce90690af16a908.html"
+      },
+      {
+        "key": "2026-57",
+        "announcement_no": "2026年第57号",
+        "title": "商务部公告2026年第57号 公布对原产于欧盟的进口对位芳纶长丝发起反倾销立案调查",
+        "date": "2026-11-06",
+        "url": "https://trb.mofcom.gov.cn/myjjdc/art/2026/art_5f87dbe4bd58453ab4a9d1a78def53de.html"
+      },
+      {
+        "key": "2026-55",
+        "announcement_no": "2026年第55号",
+        "title": "商务部公告2026年第55号 公布对原产于美国的进口正丙醇所适用反补贴措施的期终复审裁定",
+        "date": "2026-11-05",
+        "url": "https://trb.mofcom.gov.cn/myjjdc/art/2026/art_3977c59690b444e4985a9485ba5bfab6.html"
+      },
+      {
+        "key": "2026-54",
+        "announcement_no": "2026年第54号",
+        "title": "商务部公告2026年第54号 公布对原产于美国的进口正丙醇所适用反倾销措施的期终复审裁定",
+        "date": "2026-11-05",
+        "url": "https://trb.mofcom.gov.cn/myjjdc/art/2026/art_aea98a6ec07c4908bd83af2f3e9766f9.html"
+      },
+      {
+        "key": "/myjjdc/art/2026/art_1b562014abcb4093b264030028031a8a.html",
+        "announcement_no": "",
+        "title": "关于2026年度牛肉保障措施执行提示信息（十）",
+        "date": "2026-11-03",
+        "url": "https://trb.mofcom.gov.cn/myjjdc/art/2026/art_1b562014abcb4093b264030028031a8a.html"
+      },
+      {
+        "key": "2026-41",
+        "announcement_no": "2026年第41号",
+        "title": "商务部公告2026年第41号 公布延长对美国破坏全球产供链相关做法和措施贸易壁垒调查期限决定",
+        "date": "2026-09-27",
+        "url": "https://trb.mofcom.gov.cn/mybldc/art/2026/art_a9e8355f3cf148eca2a0e32c0e3af70a.html"
+      },
+      {
+        "key": "2026-42",
+        "announcement_no": "2026年第42号",
+        "title": "商务部公告2026年第42号 公布延长对美国阻碍绿色产品贸易相关做法和措施贸易壁垒调查期限决定",
+        "date": "2026-09-27",
+        "url": "https://trb.mofcom.gov.cn/mybldc/art/2026/art_157356aa8f6844c5a0eec765fcefb4ed.html"
+      },
+      {
+        "key": "/mybldc/art/2026/art_839692c0d02b49cdac0717b48df85a92.html",
+        "announcement_no": "",
+        "title": "关于发放相关进口打印复印办公设备对外贸易国家安全调查利害关系方问卷的通知",
+        "date": "2026-08-31",
+        "url": "https://trb.mofcom.gov.cn/mybldc/art/2026/art_839692c0d02b49cdac0717b48df85a92.html"
+      },
+      {
+        "key": "2026-33",
+        "announcement_no": "2026年第33号",
+        "title": "商务部公告2026年第33号 公布对相关进口打印复印办公设备发起对外贸易国家安全立案调查",
+        "date": "2026-08-05",
+        "url": "https://trb.mofcom.gov.cn/mybldc/art/2026/art_40aee10bbbef4c1a88e81e63b9a421bf.html"
+      },
+      {
+        "key": "/mybldc/art/2026/art_cf7b6978889b4f4694857574a305ce8b.html",
+        "announcement_no": "",
+        "title": "关于发放对美国阻碍绿色产品贸易相关做法和措施贸易壁垒调查问卷和接收公众评论意见的通知",
+        "date": "2026-04-15",
+        "url": "https://trb.mofcom.gov.cn/mybldc/art/2026/art_cf7b6978889b4f4694857574a305ce8b.html"
+      },
+      {
+        "key": "/mymcyd/mddq/myjjaj/art/2026/art_8324ca5d5df9457d90f6b4d803b52f68.html",
+        "announcement_no": "",
+        "title": "美国对华木制栅栏组件发起反倾销反补贴调查",
+        "date": "2026-11-05",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/mddq/myjjaj/art/2026/art_8324ca5d5df9457d90f6b4d803b52f68.html"
+      },
+      {
+        "key": "/mymcyd/mddq/myjjaj/art/2026/art_ee51d3dd616241b8bd86224043339f1b.html",
+        "announcement_no": "",
+        "title": "美国对华胺类化合物发起反倾销反补贴调查",
+        "date": "2026-10-21",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/mddq/myjjaj/art/2026/art_ee51d3dd616241b8bd86224043339f1b.html"
+      },
+      {
+        "key": "/mymcyd/mddq/myjjaj/art/2026/art_4677d55f6c8d448ba5887f0d42812c7c.html",
+        "announcement_no": "",
+        "title": "新西兰决定不对铝型材采取保障措施",
+        "date": "2026-10-21",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/mddq/myjjaj/art/2026/art_4677d55f6c8d448ba5887f0d42812c7c.html"
+      },
+      {
+        "key": "/mymcyd/mddq/myjjaj/art/2026/art_a7415e079ba44018be8981c69ed21a68.html",
+        "announcement_no": "",
+        "title": "美对华瓦楞纸披萨盒发起反倾销调查",
+        "date": "2026-10-21",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/mddq/myjjaj/art/2026/art_a7415e079ba44018be8981c69ed21a68.html"
+      },
+      {
+        "key": "/mymcyd/mddq/myjjaj/art/2026/art_bcb60a49aee44735979be5e78dc157ee.html",
+        "announcement_no": "",
+        "title": "美国对中国、越南和马来西亚空气压缩机反补贴调查作出初裁",
+        "date": "2026-09-30",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/mddq/myjjaj/art/2026/art_bcb60a49aee44735979be5e78dc157ee.html"
+      },
+      {
+        "key": "/mymcyd/ozdqfb/art/2026/art_ec0186968a86475b9e0a4f25e618949d.html",
+        "announcement_no": "",
+        "title": "欧盟对华聚醚多元醇发起反倾销调查",
+        "date": "2026-07-01",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/ozdqfb/art/2026/art_ec0186968a86475b9e0a4f25e618949d.html"
+      },
+      {
+        "key": "/mymcyd/ozdqfb/art/2026/art_42bf746e305b4aab9e8e981bf4dbad7b.html",
+        "announcement_no": "",
+        "title": "欧盟对我聚对苯二甲酸-己二酸丁二醇酯等相关产品发起反倾销调查",
+        "date": "2026-06-05",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/ozdqfb/art/2026/art_42bf746e305b4aab9e8e981bf4dbad7b.html"
+      },
+      {
+        "key": "/mymcyd/ozdqfb/art/2026/art_4a58524137d94ecaab196e4fa17c3535.html",
+        "announcement_no": "",
+        "title": "欧盟对我焊接钢丝网产品发起反倾销调查",
+        "date": "2026-06-04",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/ozdqfb/art/2026/art_4a58524137d94ecaab196e4fa17c3535.html"
+      },
+      {
+        "key": "/mymcyd/ozdqfb/art/2026/art_f109e3ed32b14b18b5d1a6da72e5627c.html",
+        "announcement_no": "",
+        "title": "欧盟对华烷基膦酸及其钠盐作出反倾销初裁",
+        "date": "2026-05-14",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/ozdqfb/art/2026/art_f109e3ed32b14b18b5d1a6da72e5627c.html"
+      },
+      {
+        "key": "/mymcyd/ozdqfb/art/2026/art_a747bcdf1a634dea993574dadc2f9044.html",
+        "announcement_no": "",
+        "title": "欧盟对华聚酯纺粘无纺布作出反倾销初裁",
+        "date": "2026-05-14",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/ozdqfb/art/2026/art_a747bcdf1a634dea993574dadc2f9044.html"
+      },
+      {
+        "key": "/mymcyd/yfdqfb/art/2026/art_ef14e6f46de7409eb17351585b1201db.html",
+        "announcement_no": "",
+        "title": "印度尼西亚对华高吸水性聚合物启动反倾销调查",
+        "date": "2026-08-18",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/yfdqfb/art/2026/art_ef14e6f46de7409eb17351585b1201db.html"
+      },
+      {
+        "key": "/mymcyd/yfdqfb/art/2026/art_7e91aa678be14744b19b22666f86d36b.html",
+        "announcement_no": "",
+        "title": "印度对纯碱启动保障措施调查",
+        "date": "2026-04-13",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/yfdqfb/art/2026/art_7e91aa678be14744b19b22666f86d36b.html"
+      },
+      {
+        "key": "/mymcyd/yfdqfb/art/2026/art_15bbfaf1fbee494d8e1e25d8f60f7a77.html",
+        "announcement_no": "",
+        "title": "埃及对进口钢坯实施保障措施",
+        "date": "2026-04-13",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/yfdqfb/art/2026/art_15bbfaf1fbee494d8e1e25d8f60f7a77.html"
+      },
+      {
+        "key": "/mymcyd/yfdqfb/art/2026/art_718615d475844a84a8292ba214bf1efb.html",
+        "announcement_no": "",
+        "title": "埃及对进口热轧板卷实施保障措施",
+        "date": "2026-04-13",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/yfdqfb/art/2026/art_718615d475844a84a8292ba214bf1efb.html"
+      },
+      {
+        "key": "/mymcyd/yfdqfb/art/2026/art_dc142cec63be411f908b214941e10e52.html",
+        "announcement_no": "",
+        "title": "越南对华热轧板卷反规避作出初裁",
+        "date": "2026-04-10",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/yfdqfb/art/2026/art_dc142cec63be411f908b214941e10e52.html"
+      },
+      {
+        "key": "/mymcyd/lmdqfb/art/2026/art_cb9ac9b3aeab41c28cd293690962ab93.html",
+        "announcement_no": "",
+        "title": "哥伦比亚对华柠檬酸作出反倾销初裁",
+        "date": "2026-11-27",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/lmdqfb/art/2026/art_cb9ac9b3aeab41c28cd293690962ab93.html"
+      },
+      {
+        "key": "/mymcyd/lmdqfb/art/2026/art_7a5a3c4e7d0c44c2978da3cbefd208cc.html",
+        "announcement_no": "",
+        "title": "巴西对华镀锌低碳钢丝六角网反倾销案重新抽样",
+        "date": "2026-11-20",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/lmdqfb/art/2026/art_7a5a3c4e7d0c44c2978da3cbefd208cc.html"
+      },
+      {
+        "key": "/mymcyd/lmdqfb/art/2026/art_e7ef8231b781478ebed909bc60fed5dc.html",
+        "announcement_no": "",
+        "title": "墨西哥对华墙砖和地砖启动反倾销日落复审调查",
+        "date": "2026-10-30",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/lmdqfb/art/2026/art_e7ef8231b781478ebed909bc60fed5dc.html"
+      },
+      {
+        "key": "/mymcyd/lmdqfb/art/2026/art_5fcdadd0673d49868ce6a9fb3d3fdf5b.html",
+        "announcement_no": "",
+        "title": "哥伦比亚对华L型和U型钢铁型材启动反倾销调查",
+        "date": "2026-10-23",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/lmdqfb/art/2026/art_5fcdadd0673d49868ce6a9fb3d3fdf5b.html"
+      },
+      {
+        "key": "/mymcyd/lmdqfb/art/2026/art_cb7a074b3b934d628b8d8e11d5b3aba7.html",
+        "announcement_no": "",
+        "title": "巴西对华耐火材料作出反倾销初裁",
+        "date": "2026-10-23",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/lmdqfb/art/2026/art_cb7a074b3b934d628b8d8e11d5b3aba7.html"
+      },
+      {
+        "key": "/mymcyd/mgdc/zxdt/art/2026/art_0d74fe03475645259ceb45bc1df3c529.html",
+        "announcement_no": "",
+        "title": "美国企业对特定运动鞋提起337调查申请",
+        "date": "2026-11-23",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/mgdc/zxdt/art/2026/art_0d74fe03475645259ceb45bc1df3c529.html"
+      },
+      {
+        "key": "/mymcyd/mgdc/zxdt/art/2026/art_cf79a6ad7a954df2a952d948f8fbae96.html",
+        "announcement_no": "",
+        "title": "美国企业对特定流媒体设备及其组件提起337调查申请",
+        "date": "2026-11-12",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/mgdc/zxdt/art/2026/art_cf79a6ad7a954df2a952d948f8fbae96.html"
+      },
+      {
+        "key": "/mymcyd/mgdc/zxdt/art/2026/art_bf004a956ed647bab526b2d9de6fd879.html",
+        "announcement_no": "",
+        "title": "美国企业对特定手持三维绘图设备提起337调查申请",
+        "date": "2026-11-10",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/mgdc/zxdt/art/2026/art_bf004a956ed647bab526b2d9de6fd879.html"
+      },
+      {
+        "key": "/mymcyd/mgdc/zxdt/art/2026/art_0c040e7becbb4b59b80cf660b4de5e81.html",
+        "announcement_no": "",
+        "title": "美国企业对特定动态随机存取存储器(DRAM)设备、NAND闪存设备及其下游产品和组件提起337调查申请",
+        "date": "2026-11-10",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/mgdc/zxdt/art/2026/art_0c040e7becbb4b59b80cf660b4de5e81.html"
+      },
+      {
+        "key": "/mymcyd/mgdc/zxdt/art/2026/art_29c7f75d04cc4824a4b91567b871ddd6.html",
+        "announcement_no": "",
+        "title": "美国企业对特定光谱流式细胞仪系统及其组件提起337调查申请",
+        "date": "2026-10-09",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/mgdc/zxdt/art/2026/art_29c7f75d04cc4824a4b91567b871ddd6.html"
+      },
+      {
+        "key": "/mymcyd/xgwz/art/2020/art_d8498dc3016f43ddb0a3ad4682430c1b.html",
+        "announcement_no": "",
+        "title": "相关国家（地区）贸易救济措施公告网址（仅供参考）",
+        "date": "2020-07-30",
+        "url": "https://trb.mofcom.gov.cn/mymcyd/xgwz/art/2020/art_d8498dc3016f43ddb0a3ad4682430c1b.html"
+      },
+      {
+        "key": "/gztp/WTOfqxfbt/zflnta/art/2011/art_0a5a0205a9384bf9885ab14fd5e2645e.html",
+        "announcement_no": "",
+        "title": "中方历年提案",
+        "date": "2017-09-04",
+        "url": "https://trb.mofcom.gov.cn/gztp/WTOfqxfbt/zflnta/art/2011/art_0a5a0205a9384bf9885ab14fd5e2645e.html"
+      },
+      {
+        "key": "/gztp/WTOfqxfbt/zxaw/art/2011/art_f08faeda1d124ecfbf667637d3e5db73.html",
+        "announcement_no": "",
+        "title": "主席案文",
+        "date": "2011-05-16",
+        "url": "https://trb.mofcom.gov.cn/gztp/WTOfqxfbt/zxaw/art/2011/art_f08faeda1d124ecfbf667637d3e5db73.html"
+      },
+      {
+        "key": "/gztp/WTOfqxfbt/zflntafb/zxdegaw/art/2011/art_a6bb53dfb3a445c4a4452ded6af85d1f.html",
+        "announcement_no": "",
+        "title": "2010年4月 主席第二稿案文第九次磋商",
+        "date": "2010-05-07",
+        "url": "https://trb.mofcom.gov.cn/gztp/WTOfqxfbt/zflntafb/zxdegaw/art/2011/art_a6bb53dfb3a445c4a4452ded6af85d1f.html"
+      },
+      {
+        "key": "/gztp/WTOfqxfbt/zflntafb/zxdegaw/art/2011/art_cf773bc371a044d5adc467cfb73d3457.html",
+        "announcement_no": "",
+        "title": "2010年3月 主席第二稿案文第八次磋商",
+        "date": "2010-03-07",
+        "url": "https://trb.mofcom.gov.cn/gztp/WTOfqxfbt/zflntafb/zxdegaw/art/2011/art_cf773bc371a044d5adc467cfb73d3457.html"
+      },
+      {
+        "key": "/gztp/WTOfqxfbt/zflntafb/zxdegaw/art/2011/art_0fe1fbe7733d43a1907f86100600e76f.html",
+        "announcement_no": "",
+        "title": "2010年1月 主席第二稿案文第七次磋商",
+        "date": "2010-01-30",
+        "url": "https://trb.mofcom.gov.cn/gztp/WTOfqxfbt/zflntafb/zxdegaw/art/2011/art_0fe1fbe7733d43a1907f86100600e76f.html"
+      },
+      {
+        "key": "/gztp/lfyblh/art/2011/art_d1e785840b5a4c228db950478a660551.html",
+        "announcement_no": "",
+        "title": "2011年对日本贸易政策审议关注",
+        "date": "2011-05-12",
+        "url": "https://trb.mofcom.gov.cn/gztp/lfyblh/art/2011/art_d1e785840b5a4c228db950478a660551.html"
+      },
+      {
+        "key": "/gztp/FTAmyjjtp/art/2021/art_605dfadfe949473a81b92b57a3f31663.html",
+        "announcement_no": "",
+        "title": "《区域全面经济伙伴关系协定》（RCEP）",
+        "date": "2021-03-04",
+        "url": "https://trb.mofcom.gov.cn/gztp/FTAmyjjtp/art/2021/art_605dfadfe949473a81b92b57a3f31663.html"
+      },
+      {
+        "key": "/gztp/FTAmyjjtp/art/2021/art_49c80028435e4a0dbe740a137ca2caec.html",
+        "announcement_no": "",
+        "title": "中国-冰岛",
+        "date": "2021-03-04",
+        "url": "https://trb.mofcom.gov.cn/gztp/FTAmyjjtp/art/2021/art_49c80028435e4a0dbe740a137ca2caec.html"
+      },
+      {
+        "key": "/gztp/FTAmyjjtp/art/2021/art_494087c217384686879e815cdfd99e9c.html",
+        "announcement_no": "",
+        "title": "中国-新加坡（升级）",
+        "date": "2021-03-04",
+        "url": "https://trb.mofcom.gov.cn/gztp/FTAmyjjtp/art/2021/art_494087c217384686879e815cdfd99e9c.html"
+      },
+      {
+        "key": "/gztp/FTAmyjjtp/art/2021/art_9d9e204649e347a5ba926993750f3ea6.html",
+        "announcement_no": "",
+        "title": "中国-瑞士",
+        "date": "2021-03-04",
+        "url": "https://trb.mofcom.gov.cn/gztp/FTAmyjjtp/art/2021/art_9d9e204649e347a5ba926993750f3ea6.html"
+      },
+      {
+        "key": "/gztp/FTAmyjjtp/art/2021/art_d09f34c1aadf4edfaeea148fbfe19342.html",
+        "announcement_no": "",
+        "title": "中国-毛里求斯",
+        "date": "2021-03-04",
+        "url": "https://trb.mofcom.gov.cn/gztp/FTAmyjjtp/art/2021/art_d09f34c1aadf4edfaeea148fbfe19342.html"
+      },
+      {
+        "key": "/gztp/dbhqydt/dbdt/art/2015/art_6dc175aae4da4206b4b73b77e477c2f2.html",
+        "announcement_no": "",
+        "title": "WTO发布2015年世界贸易报告",
+        "date": "2015-11-03",
+        "url": "https://trb.mofcom.gov.cn/gztp/dbhqydt/dbdt/art/2015/art_6dc175aae4da4206b4b73b77e477c2f2.html"
+      },
+      {
+        "key": "/gztp/dbhqydt/dbdt/art/2015/art_c3366c05646149acb28ed579501d3834.html",
+        "announcement_no": "",
+        "title": "WTO：G20国家贸易限制措施数量略有下降",
+        "date": "2015-09-11",
+        "url": "https://trb.mofcom.gov.cn/gztp/dbhqydt/dbdt/art/2015/art_c3366c05646149acb28ed579501d3834.html"
+      },
+      {
+        "key": "/gztp/dbhqydt/dbdt/art/2015/art_bfdc01540f7b4c248d935b99f7b81c7b.html",
+        "announcement_no": "",
+        "title": "WTO秘书处就各成员的数量限制措施发布报告",
+        "date": "2015-09-11",
+        "url": "https://trb.mofcom.gov.cn/gztp/dbhqydt/dbdt/art/2015/art_bfdc01540f7b4c248d935b99f7b81c7b.html"
+      },
+      {
+        "key": "/gztp/dbhqydt/dbdt/art/2015/art_52acfe5d14254700abeaf89c70c95a46.html",
+        "announcement_no": "",
+        "title": "二十国集团贸易救济调查情况综述",
+        "date": "2015-09-11",
+        "url": "https://trb.mofcom.gov.cn/gztp/dbhqydt/dbdt/art/2015/art_52acfe5d14254700abeaf89c70c95a46.html"
+      },
+      {
+        "key": "/gztp/dbhqydt/dbdt/art/2015/art_3f6d0238a2e946f0add006ab3015a959.html",
+        "announcement_no": "",
+        "title": "阿泽维多：WTO争端解决助力于遏制保护主义",
+        "date": "2015-06-30",
+        "url": "https://trb.mofcom.gov.cn/gztp/dbhqydt/dbdt/art/2015/art_3f6d0238a2e946f0add006ab3015a959.html"
+      },
+      {
+        "key": "/myjjhzjz/art/2023/art_e3d1ec6524be4169a39dfd959550e849.html",
+        "announcement_no": "",
+        "title": "中泰贸易救济合作机制第6次会议在京召开",
+        "date": "2023-09-11",
+        "url": "https://trb.mofcom.gov.cn/myjjhzjz/art/2023/art_e3d1ec6524be4169a39dfd959550e849.html"
+      },
+      {
+        "key": "/myjjhzjz/art/2022/art_e634ae8f02c0434da4607e745e74c0c6.html",
+        "announcement_no": "",
+        "title": "中韩贸易救济合作机制第21次会议暨中韩自贸区贸易救济委员会第6次会议召开",
+        "date": "2022-04-21",
+        "url": "https://trb.mofcom.gov.cn/myjjhzjz/art/2022/art_e634ae8f02c0434da4607e745e74c0c6.html"
+      },
+      {
+        "key": "/myjjhzjz/art/2021/art_a6f77260875247a5b86230c460d5ae2a.html",
+        "announcement_no": "",
+        "title": "中国埃及贸易救济合作机制召开第五次会议",
+        "date": "2021-10-29",
+        "url": "https://trb.mofcom.gov.cn/myjjhzjz/art/2021/art_a6f77260875247a5b86230c460d5ae2a.html"
+      },
+      {
+        "key": "/myjjhzjz/art/2021/art_5597e7da790b4b94b6c04e1466a610ac.html",
+        "announcement_no": "",
+        "title": "中国与越南召开首次贸易救济交流会议",
+        "date": "2021-06-24",
+        "url": "https://trb.mofcom.gov.cn/myjjhzjz/art/2021/art_5597e7da790b4b94b6c04e1466a610ac.html"
+      },
+      {
+        "key": "/myjjhzjz/art/2020/art_59b4630b773d48b8a71464677a08ea64.html",
+        "announcement_no": "",
+        "title": "中泰举行贸易救济合作机制第5次会议",
+        "date": "2020-11-17",
+        "url": "https://trb.mofcom.gov.cn/myjjhzjz/art/2020/art_59b4630b773d48b8a71464677a08ea64.html"
+      },
+      {
+        "key": "/jlpx/art/2023/art_eb230a8783ca4afe80660660eaf724ea.html",
+        "announcement_no": "",
+        "title": "2023年进口贸易救济工作业务培训班在四川省举办",
+        "date": "2023-10-23",
+        "url": "https://trb.mofcom.gov.cn/jlpx/art/2023/art_eb230a8783ca4afe80660660eaf724ea.html"
+      },
+      {
+        "key": "/jlpx/art/2021/art_a1c4e7d52cc64efea3e703292b4c7955.html",
+        "announcement_no": "",
+        "title": "2021年应对贸易摩擦培训班在浙江举办",
+        "date": "2021-06-18",
+        "url": "https://trb.mofcom.gov.cn/jlpx/art/2021/art_a1c4e7d52cc64efea3e703292b4c7955.html"
+      },
+      {
+        "key": "/jlpx/art/2019/art_72ec55a4428246978682bc3d24566256.html",
+        "announcement_no": "",
+        "title": "2019年贸易救济与维护产业安全业务培训班在宁夏举办",
+        "date": "2019-10-18",
+        "url": "https://trb.mofcom.gov.cn/jlpx/art/2019/art_72ec55a4428246978682bc3d24566256.html"
+      },
+      {
+        "key": "/jlpx/art/2019/art_9abcef10b0204175aa447d260df62d9b.html",
+        "announcement_no": "",
+        "title": "2019年度应对贸易摩擦培训班在四川举办",
+        "date": "2019-08-16",
+        "url": "https://trb.mofcom.gov.cn/jlpx/art/2019/art_9abcef10b0204175aa447d260df62d9b.html"
+      },
+      {
+        "key": "/jlpx/art/2018/art_657c42d351204e178817cc47ef924f0f.html",
+        "announcement_no": "",
+        "title": "贸易救济与维护产业安全业务培训班在济南举办",
+        "date": "2018-11-13",
+        "url": "https://trb.mofcom.gov.cn/jlpx/art/2018/art_657c42d351204e178817cc47ef924f0f.html"
+      }
+    ],
+    "announcement_count": 70,
+    "note": "仅首页样本，非全量公告库；用于快照 diff 与「文本 → 数值」链路演示"
+  },
+  "notes": [
+    "GDELT DOC 2.0：阶段 0 已确认 429 限流，本轮未调用；正式版须服务端低频抓取 + 本地缓存。",
+    "World Bank WGI 治理指标（PV/RL/CC/GE/VA/RQ.EST）已从标准 API 下架，本轮未尝试。",
+    "所有指标均为公开代理变量，不是法律风险的直接度量；口径与权重由团队本人确定。"
+  ]
+}

@@ -42,13 +42,13 @@ module.exports = {
    "lng": 105.85,
    "capital": "河内",
    "scores": {
-    "贸易合规": 25.0,
+    "贸易合规": 21.4,
     "地缘政治合规": 0.0,
     "合同法务": 9.2,
     "物流航运合规": 53.3,
     "资本流动及结算": 49.0
    },
-   "overall": 27.3,
+   "overall": 26.6,
    "n": 5
   },
   {
@@ -58,13 +58,13 @@ module.exports = {
    "lng": 77.21,
    "capital": "新德里",
    "scores": {
-    "贸易合规": 16.7,
+    "贸易合规": 14.3,
     "地缘政治合规": 2.4,
     "合同法务": 0.0,
     "物流航运合规": 46.7,
     "资本流动及结算": 7.6
    },
-   "overall": 14.7,
+   "overall": 14.2,
    "n": 5
   },
   {
@@ -74,13 +74,13 @@ module.exports = {
    "lng": -47.88,
    "capital": "巴西利亚",
    "scores": {
-    "贸易合规": 25.0,
+    "贸易合规": 14.3,
     "地缘政治合规": 0.0,
     "合同法务": 100.0,
     "物流航运合规": 60.0,
     "资本流动及结算": 38.0
    },
-   "overall": 44.6,
+   "overall": 42.5,
    "n": 5
   },
   {
@@ -91,12 +91,12 @@ module.exports = {
    "capital": "阿布扎比",
    "scores": {
     "贸易合规": 0.0,
-    "地缘政治合规": 10.2,
+    "地缘政治合规": 10.4,
     "合同法务": null,
     "物流航运合规": 6.7,
     "资本流动及结算": 100.0
    },
-   "overall": 29.2,
+   "overall": 29.3,
    "n": 4
   },
   {
@@ -106,13 +106,13 @@ module.exports = {
    "lng": -99.13,
    "capital": "墨西哥城",
    "scores": {
-    "贸易合规": 16.7,
+    "贸易合规": 7.1,
     "地缘政治合规": 16.0,
     "合同法务": 34.2,
     "物流航运合规": 80.0,
     "资本流动及结算": 25.5
    },
-   "overall": 34.5,
+   "overall": 32.6,
    "n": 5
   },
   {
@@ -152,17 +152,17 @@ module.exports = {
    "name": "美国",
    "dim": "贸易合规",
    "metric": "商务部贸易救济局首页「该国中文名」出现次数",
-   "value": 12,
+   "value": 14,
    "unit": "次",
    "lo": 0,
-   "hi": 12,
+   "hi": 14,
    "direction": "正向",
    "score": 100,
    "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页样本）",
    "license": "政府公开信息 · 注明来源 · 控频抓取",
    "freq": "随站点更新（首页）",
-   "period": "2026-11-09",
-   "date": "2026-11-09",
+   "period": "2026-12-01",
+   "date": "2026-12-01",
    "grade": "B"
   },
   {
@@ -173,14 +173,14 @@ module.exports = {
    "value": 121,
    "unit": "个",
    "lo": 32,
-   "hi": 7715,
+   "hi": 7740,
    "direction": "正向",
    "score": 1.2,
    "source": "OpenSanctions statistics.json（按国 targets.countries）",
    "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名",
    "freq": "每日（index run_time）",
-   "period": "2026-11-09",
-   "date": "2026-11-09",
+   "period": "2026-12-01",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -196,9 +196,9 @@ module.exports = {
    "score": 22.3,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "lastupdated=2026-10-08",
+   "freq": "lastupdated=2026-11-11",
    "period": "2024",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -214,9 +214,9 @@ module.exports = {
    "score": 20,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "2022 年版；lastupdated=2026-10-08",
+   "freq": "2022 年版；lastupdated=2026-11-11",
    "period": "2022",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -232,9 +232,9 @@ module.exports = {
    "score": 7.2,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "lastupdated=2026-10-08",
+   "freq": "lastupdated=2026-11-11",
    "period": "2025",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -245,14 +245,14 @@ module.exports = {
    "value": 0,
    "unit": "次",
    "lo": 0,
-   "hi": 12,
+   "hi": 14,
    "direction": "正向",
    "score": 0,
    "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页样本）",
    "license": "政府公开信息 · 注明来源 · 控频抓取",
    "freq": "随站点更新（首页）",
-   "period": "2026-11-09",
-   "date": "2026-11-09",
+   "period": "2026-12-01",
+   "date": "2026-12-01",
    "grade": "B"
   },
   {
@@ -260,17 +260,17 @@ module.exports = {
    "name": "德国",
    "dim": "地缘政治合规",
    "metric": "三大制裁清单中该国相关目标数合计（UN + OFAC SDN + EU FSF）",
-   "value": 177,
+   "value": 178,
    "unit": "个",
    "lo": 32,
-   "hi": 7715,
+   "hi": 7740,
    "direction": "正向",
    "score": 1.9,
    "source": "OpenSanctions statistics.json（按国 targets.countries）",
    "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名",
    "freq": "每日（index run_time）",
-   "period": "2026-11-09",
-   "date": "2026-11-09",
+   "period": "2026-12-01",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -286,9 +286,9 @@ module.exports = {
    "score": 64.6,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "lastupdated=2026-10-08",
+   "freq": "lastupdated=2026-11-11",
    "period": "2025",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -304,9 +304,9 @@ module.exports = {
    "score": 0,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "2022 年版；lastupdated=2026-10-08",
+   "freq": "2022 年版；lastupdated=2026-11-11",
    "period": "2022",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -322,9 +322,9 @@ module.exports = {
    "score": 18.5,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "lastupdated=2026-10-08",
+   "freq": "lastupdated=2026-11-11",
    "period": "2025",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -335,14 +335,14 @@ module.exports = {
    "value": 3,
    "unit": "次",
    "lo": 0,
-   "hi": 12,
+   "hi": 14,
    "direction": "正向",
-   "score": 25,
+   "score": 21.4,
    "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页样本）",
    "license": "政府公开信息 · 注明来源 · 控频抓取",
    "freq": "随站点更新（首页）",
-   "period": "2026-11-09",
-   "date": "2026-11-09",
+   "period": "2026-12-01",
+   "date": "2026-12-01",
    "grade": "B"
   },
   {
@@ -353,14 +353,14 @@ module.exports = {
    "value": 34,
    "unit": "个",
    "lo": 32,
-   "hi": 7715,
+   "hi": 7740,
    "direction": "正向",
    "score": 0,
    "source": "OpenSanctions statistics.json（按国 targets.countries）",
    "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名",
    "freq": "每日（index run_time）",
-   "period": "2026-11-09",
-   "date": "2026-11-09",
+   "period": "2026-12-01",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -376,9 +376,9 @@ module.exports = {
    "score": 9.2,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "lastupdated=2026-10-08",
+   "freq": "lastupdated=2026-11-11",
    "period": "2023",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -394,9 +394,9 @@ module.exports = {
    "score": 53.3,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "2022 年版；lastupdated=2026-10-08",
+   "freq": "2022 年版；lastupdated=2026-11-11",
    "period": "2022",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -412,9 +412,9 @@ module.exports = {
    "score": 49,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "lastupdated=2026-10-08",
+   "freq": "lastupdated=2026-11-11",
    "period": "2025",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -425,14 +425,14 @@ module.exports = {
    "value": 2,
    "unit": "次",
    "lo": 0,
-   "hi": 12,
+   "hi": 14,
    "direction": "正向",
-   "score": 16.7,
+   "score": 14.3,
    "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页样本）",
    "license": "政府公开信息 · 注明来源 · 控频抓取",
    "freq": "随站点更新（首页）",
-   "period": "2026-11-09",
-   "date": "2026-11-09",
+   "period": "2026-12-01",
+   "date": "2026-12-01",
    "grade": "B"
   },
   {
@@ -443,14 +443,14 @@ module.exports = {
    "value": 214,
    "unit": "个",
    "lo": 32,
-   "hi": 7715,
+   "hi": 7740,
    "direction": "正向",
    "score": 2.4,
    "source": "OpenSanctions statistics.json（按国 targets.countries）",
    "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名",
    "freq": "每日（index run_time）",
-   "period": "2026-11-09",
-   "date": "2026-11-09",
+   "period": "2026-12-01",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -466,9 +466,9 @@ module.exports = {
    "score": 0,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "lastupdated=2026-10-08",
+   "freq": "lastupdated=2026-11-11",
    "period": "2025",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -484,9 +484,9 @@ module.exports = {
    "score": 46.7,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "2022 年版；lastupdated=2026-10-08",
+   "freq": "2022 年版；lastupdated=2026-11-11",
    "period": "2022",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -502,9 +502,9 @@ module.exports = {
    "score": 7.6,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "lastupdated=2026-10-08",
+   "freq": "lastupdated=2026-11-11",
    "period": "2025",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -512,17 +512,17 @@ module.exports = {
    "name": "巴西",
    "dim": "贸易合规",
    "metric": "商务部贸易救济局首页「该国中文名」出现次数",
-   "value": 3,
+   "value": 2,
    "unit": "次",
    "lo": 0,
-   "hi": 12,
+   "hi": 14,
    "direction": "正向",
-   "score": 25,
+   "score": 14.3,
    "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页样本）",
    "license": "政府公开信息 · 注明来源 · 控频抓取",
    "freq": "随站点更新（首页）",
-   "period": "2026-11-09",
-   "date": "2026-11-09",
+   "period": "2026-12-01",
+   "date": "2026-12-01",
    "grade": "B"
   },
   {
@@ -533,14 +533,14 @@ module.exports = {
    "value": 32,
    "unit": "个",
    "lo": 32,
-   "hi": 7715,
+   "hi": 7740,
    "direction": "正向",
    "score": 0,
    "source": "OpenSanctions statistics.json（按国 targets.countries）",
    "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名",
    "freq": "每日（index run_time）",
-   "period": "2026-11-09",
-   "date": "2026-11-09",
+   "period": "2026-12-01",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -556,9 +556,9 @@ module.exports = {
    "score": 100,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "lastupdated=2026-10-08",
+   "freq": "lastupdated=2026-11-11",
    "period": "2025",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -574,9 +574,9 @@ module.exports = {
    "score": 60,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "2022 年版；lastupdated=2026-10-08",
+   "freq": "2022 年版；lastupdated=2026-11-11",
    "period": "2022",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -592,9 +592,9 @@ module.exports = {
    "score": 38,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "lastupdated=2026-10-08",
+   "freq": "lastupdated=2026-11-11",
    "period": "2025",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -605,14 +605,14 @@ module.exports = {
    "value": 0,
    "unit": "次",
    "lo": 0,
-   "hi": 12,
+   "hi": 14,
    "direction": "正向",
    "score": 0,
    "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页样本）",
    "license": "政府公开信息 · 注明来源 · 控频抓取",
    "freq": "随站点更新（首页）",
-   "period": "2026-11-09",
-   "date": "2026-11-09",
+   "period": "2026-12-01",
+   "date": "2026-12-01",
    "grade": "B"
   },
   {
@@ -620,17 +620,17 @@ module.exports = {
    "name": "阿联酋",
    "dim": "地缘政治合规",
    "metric": "三大制裁清单中该国相关目标数合计（UN + OFAC SDN + EU FSF）",
-   "value": 816,
+   "value": 834,
    "unit": "个",
    "lo": 32,
-   "hi": 7715,
+   "hi": 7740,
    "direction": "正向",
-   "score": 10.2,
+   "score": 10.4,
    "source": "OpenSanctions statistics.json（按国 targets.countries）",
    "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名",
    "freq": "每日（index run_time）",
-   "period": "2026-11-09",
-   "date": "2026-11-09",
+   "period": "2026-12-01",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -646,9 +646,9 @@ module.exports = {
    "score": "NA",
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "lastupdated=2026-10-08",
+   "freq": "lastupdated=2026-11-11",
    "period": null,
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -664,9 +664,9 @@ module.exports = {
    "score": 6.7,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "2022 年版；lastupdated=2026-10-08",
+   "freq": "2022 年版；lastupdated=2026-11-11",
    "period": "2022",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -682,9 +682,9 @@ module.exports = {
    "score": 100,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "lastupdated=2026-10-08",
+   "freq": "lastupdated=2026-11-11",
    "period": "2024",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -692,17 +692,17 @@ module.exports = {
    "name": "墨西哥",
    "dim": "贸易合规",
    "metric": "商务部贸易救济局首页「该国中文名」出现次数",
-   "value": 2,
+   "value": 1,
    "unit": "次",
    "lo": 0,
-   "hi": 12,
+   "hi": 14,
    "direction": "正向",
-   "score": 16.7,
+   "score": 7.1,
    "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页样本）",
    "license": "政府公开信息 · 注明来源 · 控频抓取",
    "freq": "随站点更新（首页）",
-   "period": "2026-11-09",
-   "date": "2026-11-09",
+   "period": "2026-12-01",
+   "date": "2026-12-01",
    "grade": "B"
   },
   {
@@ -710,17 +710,17 @@ module.exports = {
    "name": "墨西哥",
    "dim": "地缘政治合规",
    "metric": "三大制裁清单中该国相关目标数合计（UN + OFAC SDN + EU FSF）",
-   "value": 1262,
+   "value": 1263,
    "unit": "个",
    "lo": 32,
-   "hi": 7715,
+   "hi": 7740,
    "direction": "正向",
    "score": 16,
    "source": "OpenSanctions statistics.json（按国 targets.countries）",
    "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名",
    "freq": "每日（index run_time）",
-   "period": "2026-11-09",
-   "date": "2026-11-09",
+   "period": "2026-12-01",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -736,9 +736,9 @@ module.exports = {
    "score": 34.2,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "lastupdated=2026-10-08",
+   "freq": "lastupdated=2026-11-11",
    "period": "2023",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -754,9 +754,9 @@ module.exports = {
    "score": 80,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "2022 年版；lastupdated=2026-10-08",
+   "freq": "2022 年版；lastupdated=2026-11-11",
    "period": "2022",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -772,9 +772,9 @@ module.exports = {
    "score": 25.5,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "lastupdated=2026-10-08",
+   "freq": "lastupdated=2026-11-11",
    "period": "2025",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -785,14 +785,14 @@ module.exports = {
    "value": 0,
    "unit": "次",
    "lo": 0,
-   "hi": 12,
+   "hi": 14,
    "direction": "正向",
    "score": 0,
    "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页样本）",
    "license": "政府公开信息 · 注明来源 · 控频抓取",
    "freq": "随站点更新（首页）",
-   "period": "2026-11-09",
-   "date": "2026-11-09",
+   "period": "2026-12-01",
+   "date": "2026-12-01",
    "grade": "B"
   },
   {
@@ -800,17 +800,17 @@ module.exports = {
    "name": "俄罗斯",
    "dim": "地缘政治合规",
    "metric": "三大制裁清单中该国相关目标数合计（UN + OFAC SDN + EU FSF）",
-   "value": 7715,
+   "value": 7740,
    "unit": "个",
    "lo": 32,
-   "hi": 7715,
+   "hi": 7740,
    "direction": "正向",
    "score": 100,
    "source": "OpenSanctions statistics.json（按国 targets.countries）",
    "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名",
    "freq": "每日（index run_time）",
-   "period": "2026-11-09",
-   "date": "2026-11-09",
+   "period": "2026-12-01",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -826,9 +826,9 @@ module.exports = {
    "score": 57.3,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "lastupdated=2026-10-08",
+   "freq": "lastupdated=2026-11-11",
    "period": "2019",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -844,9 +844,9 @@ module.exports = {
    "score": 100,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "2022 年版；lastupdated=2026-10-08",
+   "freq": "2022 年版；lastupdated=2026-11-11",
    "period": "2022",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   },
   {
@@ -862,9 +862,9 @@ module.exports = {
    "score": 0,
    "source": "World Bank Open Data API",
    "license": "World Bank 开放数据 · 免费 · 须署名",
-   "freq": "lastupdated=2026-10-08",
+   "freq": "lastupdated=2026-11-11",
    "period": "2025",
-   "date": "2026-11-09",
+   "date": "2026-12-01",
    "grade": "A"
   }
  ],
@@ -875,7 +875,7 @@ module.exports = {
    "industry": "新能源汽车 / 动力电池",
    "scope": "整车与动力电池出口、海外本地化建厂",
    "topics": "贸易合规 / 地缘政治合规",
-   "overall": 30.8,
+   "overall": 29.8,
    "markets": [
     {
      "name": "德国",
@@ -885,7 +885,7 @@ module.exports = {
     {
      "name": "巴西",
      "iso3": "BRA",
-     "score": 44.6
+     "score": 42.5
     }
    ],
    "byDim": {}
@@ -896,7 +896,7 @@ module.exports = {
    "industry": "跨境电商平台",
    "scope": "跨境零售平台、小额包裹、平台与消费者合规",
    "topics": "贸易合规 / 合同法务 / 资本流动及结算",
-   "overall": 30.6,
+   "overall": 29.9,
    "markets": [
     {
      "name": "美国",
@@ -911,7 +911,7 @@ module.exports = {
     {
      "name": "巴西",
      "iso3": "BRA",
-     "score": 44.6
+     "score": 42.5
     }
    ],
    "byDim": {}
@@ -922,7 +922,7 @@ module.exports = {
    "industry": "家电制造 / 海外并购",
    "scope": "家电出口、海外并购与多国本地化经营",
    "topics": "合同法务 / 物流航运合规 / 资本流动及结算",
-   "overall": 24.8,
+   "overall": 24.6,
    "markets": [
     {
      "name": "美国",
@@ -937,7 +937,7 @@ module.exports = {
     {
      "name": "越南",
      "iso3": "VNM",
-     "score": 27.3
+     "score": 26.6
     }
    ],
    "byDim": {}
@@ -950,10 +950,10 @@ module.exports = {
    "group": "高信号",
    "why": "三清单合计居首",
    "un": 42,
-   "ofac": 2042,
+   "ofac": 2058,
    "eu": 559,
-   "total": 2643,
-   "date": "2026-11-09"
+   "total": 2659,
+   "date": "2026-12-01"
   },
   {
    "iso2": "kp",
@@ -962,9 +962,9 @@ module.exports = {
    "why": "UN 清单目标数居前",
    "un": 141,
    "ofac": 422,
-   "eu": 192,
-   "total": 755,
-   "date": "2026-11-09"
+   "eu": 193,
+   "total": 756,
+   "date": "2026-12-01"
   },
   {
    "iso2": "sy",
@@ -975,7 +975,7 @@ module.exports = {
    "ofac": 354,
    "eu": 281,
    "total": 687,
-   "date": "2026-11-09"
+   "date": "2026-12-01"
   },
   {
    "iso2": "by",
@@ -986,7 +986,7 @@ module.exports = {
    "ofac": 264,
    "eu": 383,
    "total": 647,
-   "date": "2026-11-09"
+   "date": "2026-12-01"
   },
   {
    "iso2": "ua",
@@ -995,9 +995,9 @@ module.exports = {
    "why": "EU / OFAC 双清单高位",
    "un": 0,
    "ofac": 256,
-   "eu": 266,
-   "total": 522,
-   "date": "2026-11-09"
+   "eu": 272,
+   "total": 528,
+   "date": "2026-12-01"
   },
   {
    "iso2": "iq",
@@ -1008,7 +1008,7 @@ module.exports = {
    "ofac": 288,
    "eu": 102,
    "total": 490,
-   "date": "2026-11-09"
+   "date": "2026-12-01"
   },
   {
    "iso2": "pa",
@@ -1019,7 +1019,7 @@ module.exports = {
    "ofac": 459,
    "eu": 1,
    "total": 461,
-   "date": "2026-11-09"
+   "date": "2026-12-01"
   },
   {
    "iso2": "tr",
@@ -1027,10 +1027,10 @@ module.exports = {
    "group": "高信号",
    "why": "OFAC 清单高位",
    "un": 7,
-   "ofac": 427,
+   "ofac": 429,
    "eu": 21,
-   "total": 455,
-   "date": "2026-11-09"
+   "total": 457,
+   "date": "2026-12-01"
   },
   {
    "iso2": "lb",
@@ -1038,10 +1038,10 @@ module.exports = {
    "group": "高信号",
    "why": "OFAC 清单高位",
    "un": 4,
-   "ofac": 429,
+   "ofac": 434,
    "eu": 14,
-   "total": 447,
-   "date": "2026-11-09"
+   "total": 452,
+   "date": "2026-12-01"
   },
   {
    "iso2": "af",
@@ -1052,7 +1052,7 @@ module.exports = {
    "ofac": 116,
    "eu": 165,
    "total": 436,
-   "date": "2026-11-09"
+   "date": "2026-12-01"
   },
   {
    "iso2": "co",
@@ -1063,7 +1063,7 @@ module.exports = {
    "ofac": 374,
    "eu": 0,
    "total": 377,
-   "date": "2026-11-09"
+   "date": "2026-12-01"
   },
   {
    "iso2": "ve",
@@ -1074,7 +1074,7 @@ module.exports = {
    "ofac": 316,
    "eu": 27,
    "total": 343,
-   "date": "2026-11-09"
+   "date": "2026-12-01"
   },
   {
    "iso2": "gb",
@@ -1085,7 +1085,7 @@ module.exports = {
    "ofac": 234,
    "eu": 30,
    "total": 277,
-   "date": "2026-11-09"
+   "date": "2026-12-01"
   },
   {
    "iso2": "sg",
@@ -1096,7 +1096,7 @@ module.exports = {
    "ofac": 132,
    "eu": 5,
    "total": 138,
-   "date": "2026-11-09"
+   "date": "2026-12-01"
   },
   {
    "iso2": "id",
@@ -1107,7 +1107,7 @@ module.exports = {
    "ofac": 50,
    "eu": 28,
    "total": 105,
-   "date": "2026-11-09"
+   "date": "2026-12-01"
   },
   {
    "iso2": "th",
@@ -1118,7 +1118,7 @@ module.exports = {
    "ofac": 78,
    "eu": 0,
    "total": 78,
-   "date": "2026-11-09"
+   "date": "2026-12-01"
   },
   {
    "iso2": "my",
@@ -1129,7 +1129,7 @@ module.exports = {
    "ofac": 53,
    "eu": 8,
    "total": 65,
-   "date": "2026-11-09"
+   "date": "2026-12-01"
   },
   {
    "iso2": "ph",
@@ -1140,7 +1140,7 @@ module.exports = {
    "ofac": 24,
    "eu": 18,
    "total": 60,
-   "date": "2026-11-09"
+   "date": "2026-12-01"
   },
   {
    "iso2": "jp",
@@ -1148,10 +1148,10 @@ module.exports = {
    "group": "常见出海市场",
    "why": "东亚发达市场",
    "un": 0,
-   "ofac": 23,
+   "ofac": 24,
    "eu": 1,
-   "total": 24,
-   "date": "2026-11-09"
+   "total": 25,
+   "date": "2026-12-01"
   },
   {
    "iso2": "sa",
@@ -1162,7 +1162,7 @@ module.exports = {
    "ofac": 77,
    "eu": 23,
    "total": 119,
-   "date": "2026-11-09"
+   "date": "2026-12-01"
   },
   {
    "iso2": "eg",
@@ -1173,7 +1173,7 @@ module.exports = {
    "ofac": 57,
    "eu": 18,
    "total": 92,
-   "date": "2026-11-09"
+   "date": "2026-12-01"
   },
   {
    "iso2": "za",
@@ -1184,7 +1184,7 @@ module.exports = {
    "ofac": 51,
    "eu": 0,
    "total": 51,
-   "date": "2026-11-09"
+   "date": "2026-12-01"
   },
   {
    "iso2": "ca",
@@ -1192,10 +1192,10 @@ module.exports = {
    "group": "常见出海市场",
    "why": "北美代表",
    "un": 0,
-   "ofac": 66,
+   "ofac": 79,
    "eu": 4,
-   "total": 70,
-   "date": "2026-11-09"
+   "total": 83,
+   "date": "2026-12-01"
   },
   {
    "iso2": "au",
@@ -1203,27 +1203,27 @@ module.exports = {
    "group": "常见出海市场",
    "why": "大洋洲代表",
    "un": 0,
-   "ofac": 8,
+   "ofac": 12,
    "eu": 2,
-   "total": 10,
-   "date": "2026-11-09"
+   "total": 14,
+   "date": "2026-12-01"
   }
  ],
  "watch_meta": {
   "count": 24,
-  "fetched": "2026-11-09",
+  "fetched": "2026-12-01",
   "statistics_regions": 199,
   "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息"
  },
  "meta": {
-  "fetch_stamp": "2026-11-09 14:30:33 +0800",
+  "fetch_stamp": "2026-12-01 03:06:21 +0000",
   "scored": 39,
   "na": 1,
   "keys": 148,
-  "replay_days": 44,
-  "jump_date": "2026-10-08",
-  "jump_delta": 42.9,
-  "generated": "2026-11-10 14:30",
-  "last_update": "2026-11-09 14:39:40"
+  "replay_days": 45,
+  "jump_date": "2026-10-23",
+  "jump_delta": 16.7,
+  "generated": "2026-12-01 03:07",
+  "last_update": "2026-12-01 11:07:21"
  }
 };
