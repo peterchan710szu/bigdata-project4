@@ -1,39 +1,53 @@
 {
-  "created_at": "2026-12-01T03:07:21.675414+00:00",
-  "snapshot": "20261201T030721Z.json",
-  "baseline": "20261130T021645Z.json",
+  "created_at": "2026-12-02T03:12:47.544556+00:00",
+  "snapshot": "20261202T031247Z.json",
+  "baseline": "20261201T030721Z.json",
   "key_count": 148,
   "diff": {
-    "added": {},
-    "removed": {},
+    "added": {
+      "mofcom/announcement/2026-66": "|商务部公告2026年第66号 就欧盟碳边境调节机制及其扩大适用范围提案对中国贸易的影响公开征求意见",
+      "mofcom/announcement//myjjdc/art/2026/art_3f2f1aa2be664d78b8dee4fe43de8627.html": "2026-12-01|关于2026年度牛肉保障措施执行提示信息（十一）"
+    },
+    "removed": {
+      "mofcom/announcement//myjjdc/art/2026/art_1b562014abcb4093b264030028031a8a.html": "2026-11-03|关于2026年度牛肉保障措施执行提示信息（十）",
+      "mofcom/announcement//gzdt/art/2025/art_ddaf84d81c4d486abfd25b3cee66a9d6.html": "|关于《贸易救济措施反规避调查规则（征求意见稿）》公开征求意见的通知"
+    },
     "changed": {
-      "meta/os_run_time": {
-        "old": "2026-11-30T02:09:26",
-        "new": "2026-12-01T03:02:05"
-      },
-      "meta/source_file": {
-        "old": "risk_sources_2026-11-30.json",
-        "new": "risk_sources_2026-12-01.json"
-      },
-      "meta/mofcom_page_make_time": {
-        "old": "2026-11-27 17:23:33",
-        "new": "2026-12-01 11:03:37"
-      },
-      "os/version/us_ofac_sdn": {
-        "old": "20261130001004-iis",
-        "new": "20261201021134-laq"
+      "meta/fetched_at": {
+        "old": "2026-12-01 03:06:21 +0000",
+        "new": "2026-12-02 03:12:34 +0000"
       },
       "os/version/un_sc_sanctions": {
-        "old": "20261130000104-mau",
-        "new": "20261201000247-ldd"
+        "old": "20261201000247-ldd",
+        "new": "20261202000104-iyb"
+      },
+      "os/version/us_ofac_sdn": {
+        "old": "20261201021134-laq",
+        "new": "20261202021004-jxg"
+      },
+      "mofcom/keyword/调查": {
+        "old": 33,
+        "new": 32
       },
       "os/version/eu_fsf": {
-        "old": "20261130005710-hoe",
-        "new": "20261201025704-gog"
+        "old": "20261201025704-gog",
+        "new": "20261202025705-fed"
       },
-      "meta/fetched_at": {
-        "old": "2026-11-30 02:16:39 +0000",
-        "new": "2026-12-01 03:06:21 +0000"
+      "meta/mofcom_page_make_time": {
+        "old": "2026-12-01 11:03:37",
+        "new": "2026-12-02 10:43:08"
+      },
+      "meta/os_run_time": {
+        "old": "2026-12-01T03:02:05",
+        "new": "2026-12-02T03:02:20"
+      },
+      "meta/source_file": {
+        "old": "risk_sources_2026-12-01.json",
+        "new": "risk_sources_2026-12-02.json"
+      },
+      "meta/mofcom_bytes": {
+        "old": 28871,
+        "new": 29003
       }
     }
   },
