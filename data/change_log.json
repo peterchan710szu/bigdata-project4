@@ -1,58 +1,86 @@
 {
-  "created_at": "2026-12-02T03:12:47.544556+00:00",
-  "snapshot": "20261202T031247Z.json",
-  "baseline": "20261201T030721Z.json",
+  "created_at": "2026-12-03T03:27:10.987813+00:00",
+  "snapshot": "20261203T032710Z.json",
+  "baseline": "20261202T031247Z.json",
   "key_count": 148,
   "diff": {
     "added": {
-      "mofcom/announcement/2026-66": "|商务部公告2026年第66号 就欧盟碳边境调节机制及其扩大适用范围提案对中国贸易的影响公开征求意见",
-      "mofcom/announcement//myjjdc/art/2026/art_3f2f1aa2be664d78b8dee4fe43de8627.html": "2026-12-01|关于2026年度牛肉保障措施执行提示信息（十一）"
+      "mofcom/announcement//myjjdc/art/2026/art_96aab5d7f0d848739b550182dca3d94a.html": "2026-12-02|关于发放乙叉降冰片烯反倾销案调查问卷的通知",
+      "mofcom/announcement/2026-62": "2026-11-30|商务部公告2026年第62号 公布对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚所适用反倾销措施的期终复审裁定"
     },
     "removed": {
-      "mofcom/announcement//myjjdc/art/2026/art_1b562014abcb4093b264030028031a8a.html": "2026-11-03|关于2026年度牛肉保障措施执行提示信息（十）",
-      "mofcom/announcement//gzdt/art/2025/art_ddaf84d81c4d486abfd25b3cee66a9d6.html": "|关于《贸易救济措施反规避调查规则（征求意见稿）》公开征求意见的通知"
+      "mofcom/announcement/2026-54": "2026-11-05|商务部公告2026年第54号 公布对原产于美国的进口正丙醇所适用反倾销措施的期终复审裁定",
+      "mofcom/announcement/2026-55": "2026-11-05|商务部公告2026年第55号 公布对原产于美国的进口正丙醇所适用反补贴措施的期终复审裁定"
     },
     "changed": {
-      "meta/fetched_at": {
-        "old": "2026-12-01 03:06:21 +0000",
-        "new": "2026-12-02 03:12:34 +0000"
-      },
-      "os/version/un_sc_sanctions": {
-        "old": "20261201000247-ldd",
-        "new": "20261202000104-iyb"
-      },
-      "os/version/us_ofac_sdn": {
-        "old": "20261201021134-laq",
-        "new": "20261202021004-jxg"
+      "os/last_change/us_ofac_sdn": {
+        "old": "2026-11-23T18:11:34",
+        "new": "2026-12-02T16:10:05"
       },
       "mofcom/keyword/调查": {
-        "old": 33,
-        "new": 32
-      },
-      "os/version/eu_fsf": {
-        "old": "20261201025704-gog",
-        "new": "20261202025705-fed"
-      },
-      "meta/mofcom_page_make_time": {
-        "old": "2026-12-01 11:03:37",
-        "new": "2026-12-02 10:43:08"
+        "old": 32,
+        "new": 33
       },
       "meta/os_run_time": {
-        "old": "2026-12-01T03:02:05",
-        "new": "2026-12-02T03:02:20"
+        "old": "2026-12-02T03:02:20",
+        "new": "2026-12-03T03:21:12"
       },
-      "meta/source_file": {
-        "old": "risk_sources_2026-12-01.json",
-        "new": "risk_sources_2026-12-02.json"
+      "os/version/un_sc_sanctions": {
+        "old": "20261202000104-iyb",
+        "new": "20261203000104-iyr"
       },
       "meta/mofcom_bytes": {
-        "old": 28871,
-        "new": 29003
+        "old": 29003,
+        "new": 28931
+      },
+      "mofcom/keyword/公告": {
+        "old": 10,
+        "new": 9
+      },
+      "os/version/us_ofac_sdn": {
+        "old": "20261202021004-jxg",
+        "new": "20261203023150-fwj"
+      },
+      "meta/source_file": {
+        "old": "risk_sources_2026-12-02.json",
+        "new": "risk_sources_2026-12-03.json"
+      },
+      "mofcom/keyword/反补贴": {
+        "old": 5,
+        "new": 4
+      },
+      "os/version/eu_fsf": {
+        "old": "20261202025705-fed",
+        "new": "20261203025858-ixo"
+      },
+      "mofcom/keyword/反倾销": {
+        "old": 20,
+        "new": 21
+      },
+      "mofcom/hit/美国": {
+        "old": 14,
+        "new": 13
+      },
+      "meta/fetched_at": {
+        "old": "2026-12-02 03:12:34 +0000",
+        "new": "2026-12-03 03:26:52 +0000"
+      },
+      "mofcom/keyword/2026": {
+        "old": 45,
+        "new": 44
+      },
+      "meta/mofcom_page_make_time": {
+        "old": "2026-12-02 10:43:08",
+        "new": "2026-12-02 17:24:43"
+      },
+      "os/targets/ARE": {
+        "old": 834,
+        "new": 835
       }
     }
   },
   "replay_summary": {
-    "announcement_days": 45,
+    "announcement_days": 47,
     "opensanctions_delta": {
       "ADD": 1,
       "MOD": 1,
