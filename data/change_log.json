@@ -1,35 +1,35 @@
 {
-  "created_at": "2026-12-05T02:26:15.856267+00:00",
-  "snapshot": "20261205T022615Z.json",
-  "baseline": "20261204T025841Z.json",
+  "created_at": "2026-12-06T02:06:02.392957+00:00",
+  "snapshot": "20261206T020602Z.json",
+  "baseline": "20261205T022615Z.json",
   "key_count": 148,
   "diff": {
     "added": {},
     "removed": {},
     "changed": {
-      "meta/source_file": {
-        "old": "risk_sources_2026-12-04.json",
-        "new": "risk_sources_2026-12-05.json"
+      "os/version/un_sc_sanctions": {
+        "old": "20261205000104-iqs",
+        "new": "20261206000105-eed"
       },
       "meta/os_run_time": {
-        "old": "2026-12-04T02:52:34",
-        "new": "2026-12-05T02:20:02"
-      },
-      "os/version/un_sc_sanctions": {
-        "old": "20261204000104-ivg",
-        "new": "20261205000104-iqs"
-      },
-      "os/version/eu_fsf": {
-        "old": "20261204005704-ivj",
-        "new": "20261205005708-huq"
+        "old": "2026-12-05T02:20:02",
+        "new": "2026-12-06T02:01:39"
       },
       "meta/fetched_at": {
-        "old": "2026-12-04 02:58:34 +0000",
-        "new": "2026-12-05 02:26:10 +0000"
+        "old": "2026-12-05 02:26:10 +0000",
+        "new": "2026-12-06 02:05:55 +0000"
       },
       "os/version/us_ofac_sdn": {
-        "old": "20261204021004-kmq",
-        "new": "20261205001020-hgc"
+        "old": "20261205001020-hgc",
+        "new": "20261206001004-org"
+      },
+      "os/version/eu_fsf": {
+        "old": "20261205005708-huq",
+        "new": "20261206010328-mpx"
+      },
+      "meta/source_file": {
+        "old": "risk_sources_2026-12-05.json",
+        "new": "risk_sources_2026-12-06.json"
       }
     }
   },
