@@ -1,35 +1,59 @@
 {
-  "created_at": "2026-12-07T02:13:02.466201+00:00",
-  "snapshot": "20261207T021302Z.json",
-  "baseline": "20261206T020602Z.json",
+  "created_at": "2026-12-08T02:18:30.483328+00:00",
+  "snapshot": "20261208T021830Z.json",
+  "baseline": "20261207T021302Z.json",
   "key_count": 148,
   "diff": {
     "added": {},
     "removed": {},
     "changed": {
-      "os/version/us_ofac_sdn": {
-        "old": "20261206001004-org",
-        "new": "20261207001006-csq"
-      },
-      "meta/source_file": {
-        "old": "risk_sources_2026-12-06.json",
-        "new": "risk_sources_2026-12-07.json"
-      },
-      "os/version/eu_fsf": {
-        "old": "20261206010328-mpx",
-        "new": "20261207010315-ggx"
-      },
-      "os/version/un_sc_sanctions": {
-        "old": "20261206000105-eed",
-        "new": "20261207000105-chy"
-      },
-      "meta/os_run_time": {
-        "old": "2026-12-06T02:01:39",
-        "new": "2026-12-07T02:06:25"
+      "os/last_change/eu_fsf": {
+        "old": "2026-11-27T12:57:06",
+        "new": "2026-12-07T17:01:06"
       },
       "meta/fetched_at": {
-        "old": "2026-12-06 02:05:55 +0000",
-        "new": "2026-12-07 02:12:32 +0000"
+        "old": "2026-12-07 02:12:32 +0000",
+        "new": "2026-12-08 02:18:04 +0000"
+      },
+      "os/version/eu_fsf": {
+        "old": "20261207010315-ggx",
+        "new": "20261208010313-jax"
+      },
+      "os/targets/RUS": {
+        "old": 7740,
+        "new": 7854
+      },
+      "os/targets/MEX": {
+        "old": 1263,
+        "new": 1253
+      },
+      "os/version/un_sc_sanctions": {
+        "old": "20261207000105-chy",
+        "new": "20261208000105-cpo"
+      },
+      "meta/os_run_time": {
+        "old": "2026-12-07T02:06:25",
+        "new": "2026-12-08T02:06:42"
+      },
+      "os/last_change/us_ofac_sdn": {
+        "old": "2026-12-02T16:10:05",
+        "new": "2026-12-07T16:10:05"
+      },
+      "os/delta/version": {
+        "old": "20261127120104-iwf",
+        "new": "20261207080104-khr"
+      },
+      "meta/source_file": {
+        "old": "risk_sources_2026-12-07.json",
+        "new": "risk_sources_2026-12-08.json"
+      },
+      "os/version/us_ofac_sdn": {
+        "old": "20261207001006-csq",
+        "new": "20261208001306-gvt"
+      },
+      "os/targets/ARE": {
+        "old": 835,
+        "new": 840
       }
     }
   },

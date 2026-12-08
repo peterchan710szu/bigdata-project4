@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 02:12:32 +0000",
+  "generated_at": "2026-12-08 02:18:04 +0000",
   "announcement_replay": [
     {
       "date": "2026-10-23",
@@ -715,8 +715,8 @@
   ],
   "opensanctions_delta": {
     "dataset": "un_sc_sanctions",
-    "version": "20261127120104-iwf",
-    "url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261127120104-iwf/entities.delta.json",
+    "version": "20261207080104-khr",
+    "url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261207080104-khr/entities.delta.json",
     "format": "JSON Lines（每行一条 ADD/DEL/MOD 操作）",
     "operation_counts": {
       "ADD": 1,
