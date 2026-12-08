@@ -123,6 +123,8 @@ def replay(src: dict) -> dict:
             "new_titles": [a["title"][:60] for a in todays[:4]],
             "cumulative_country_hits": dict(cum), "scores": scores,
             "score_delta_vs_prev": deltas,
+            # 当日新增公告标题命中的目标国名次数：用于如实说明分数为何变 / 不变
+            "country_title_hits": sum(len(re.findall(n, a["title"])) for a in todays for n, _ in countries),
             "note": "按公告标题国名命中累积重算，仅演示数据更新→分数跳变，非业务结论",
         })
         prev_scores = scores
@@ -186,10 +188,26 @@ def render_changelog(snap_file: Path, prev_file: Path | None, d: dict, rep: dict
         lines.append("首跑只建立基线，尚无可对比的历史快照；再次运行本脚本即可产出逐键 diff。")
     else:
         ch = d["diff"]
+        # 区分「版本号 / 抓取时间」类元数据变化与真正的业务数据变化，
+        # 避免每日都变的时间戳被读成「风险数据每天都在变」。
+        def is_meta(k: str) -> bool:
+            return k.startswith("meta/") or k.startswith("os/version/")
+
+        changed = ch["changed"]
+        n_meta = sum(1 for k in changed if is_meta(k))
+        n_real = len(changed) - n_meta
+        n_real += len(ch["added"]) + len(ch["removed"])
         lines += [
-            f"新增键 **{len(ch['added'])}** 个 / 删除键 **{len(ch['removed'])}** 个 / 数值变化 **{len(ch['changed'])}** 个。",
+            f"新增键 **{len(ch['added'])}** 个 / 删除键 **{len(ch['removed'])}** 个 / "
+            f"数值变化 **{len(changed)}** 个（其中版本号、抓取时间等元数据 **{n_meta}** 个，"
+            f"业务数据 **{n_real}** 个）。",
             "",
         ]
+        if n_real == 0:
+            lines += [
+                "本次上游业务数据无实质变化；每日快照用于留存管道持续运行的记录，不代表风险分数发生变动。",
+                "",
+            ]
         for label, key in (("新增", "added"), ("删除", "removed"), ("变化", "changed")):
             items = ch[key]
             if not items:
@@ -218,14 +236,29 @@ def render_changelog(snap_file: Path, prev_file: Path | None, d: dict, rep: dict
     ann = rep.get("announcement_replay") or []
     if ann:
         newest = ann[-1]
-        prev_day = ann[-2] if len(ann) >= 2 else ann[0]
         lines += [
             f"- **商务部公告按日重放**：共 {rep.get('announcement_replay_total_days')} 个有公告的日期；"
             f"最近一日 {newest['date']} 新增 {newest['new_announcements']} 条公告。",
-            "- 如实记录：最近两日国名命中分数未变化，因为 11-06 新增的第 56/57 号公告标题"
-            "不含 8 个目标国中文名。这说明并非每次上游更新都会触发分数变动，是稳健性观察而非缺陷。",
-            "- 已知局限：早期日期公告样本极少，min/max 不稳定会导致分数跳变偏大；正式版应设最小样本量或固定锚点，由本人确认口径。",
         ]
+        # 分数为何变 / 不变：按当日重放结果如实生成，不写死某一日的公告编号
+        deltas = newest.get("score_delta_vs_prev") or {}
+        if not deltas:
+            lines.append("- 公告日期仅 1 天，暂无相邻日期可比的分数变化。")
+        elif any(v for v in deltas.values()):
+            lines.append(f"- 最近一日新增公告后分数变化：{deltas}。")
+        else:
+            if "country_title_hits" in newest:
+                reason = ("当日公告标题不含 8 个目标国中文名" if newest["country_title_hits"] == 0
+                          else "公告标题命中目标国名后各国相对排序未变")
+            else:
+                reason = "公告未命中目标国名，或命中后相对排序未变"
+            lines.append(
+                f"- 如实记录：{newest['date']} 新增 {newest['new_announcements']} 条公告后 8 国分数未变化，"
+                f"原因是{reason}。这说明并非每次上游更新都会触发分数变动，是稳健性观察而非缺陷。"
+            )
+        lines.append(
+            "- 已知局限：早期日期公告样本极少，min/max 不稳定会导致分数跳变偏大；正式版应设最小样本量或固定锚点，由本人确认口径。"
+        )
     jump = rep.get("score_jump_example") or {}
     if jump:
         lines += [
