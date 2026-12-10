@@ -1,0 +1,2027 @@
+{
+  "fetched_at": "2026-12-10 02:46:21 +0000",
+  "stage": "2b",
+  "purpose": "为灰色国家补充可核验的官方清单线索；线索层不参与 8 国 × 5 维评分",
+  "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+  "sources": [
+    {
+      "name": "un_sc_sanctions",
+      "title": "UN Security Council Consolidated Sanctions",
+      "version": "20261210000104-nuz",
+      "last_export": "2026-12-10T00:01:04",
+      "last_change": "2026-11-25T16:01:04",
+      "target_count": 1002,
+      "countries_in_stats": 78,
+      "statistics_url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261210000104-nuz/statistics.json"
+    },
+    {
+      "name": "us_ofac_sdn",
+      "title": "US OFAC Specially Designated Nationals (SDN) List",
+      "version": "20261210021134-oem",
+      "last_export": "2026-12-10T02:11:34",
+      "last_change": "2026-12-09T16:10:04",
+      "target_count": 20614,
+      "countries_in_stats": 195,
+      "statistics_url": "https://data.opensanctions.org/artifacts/us_ofac_sdn/20261210021134-oem/statistics.json"
+    },
+    {
+      "name": "eu_fsf",
+      "title": "EU Financial Sanctions Files (FSF)",
+      "version": "20261210010536-lrf",
+      "last_export": "2026-12-10T01:05:36",
+      "last_change": "2026-12-07T17:01:06",
+      "target_count": 6333,
+      "countries_in_stats": 115,
+      "statistics_url": "https://data.opensanctions.org/artifacts/eu_fsf/20261210010536-lrf/statistics.json"
+    }
+  ],
+  "coverage": {
+    "statistics_regions": 199,
+    "scored_targets": 8,
+    "watch_selected": 24,
+    "group_a": 12,
+    "group_b": 12
+  },
+  "exclusions": {
+    "scored_targets": [
+      "ae",
+      "br",
+      "de",
+      "in",
+      "mx",
+      "ru",
+      "us",
+      "vn"
+    ],
+    "territory_not_as_country": [
+      "cn",
+      "hk",
+      "mo",
+      "tw"
+    ],
+    "reason": "官方统计含 hk/mo/tw 等条目；按国家版图标准不得作为独立国家出现在地图观察名单中，故整组排除"
+  },
+  "boundary_note": "观察层沿用同一份 data/world_compliant.json 合规边界；未新增任何境外边界或瓦片服务",
+  "all_countries": [
+    {
+      "code": "ru",
+      "label": "Russia",
+      "un": 12,
+      "ofac": 5602,
+      "eu": 2237,
+      "total": 7851
+    },
+    {
+      "code": "ir",
+      "label": "Iran",
+      "un": 42,
+      "ofac": 2059,
+      "eu": 559,
+      "total": 2660
+    },
+    {
+      "code": "cn",
+      "label": "China",
+      "un": 7,
+      "ofac": 1401,
+      "eu": 57,
+      "total": 1465
+    },
+    {
+      "code": "mx",
+      "label": "Mexico",
+      "un": 0,
+      "ofac": 1285,
+      "eu": 0,
+      "total": 1285
+    },
+    {
+      "code": "ae",
+      "label": "United Arab Emirates",
+      "un": 5,
+      "ofac": 793,
+      "eu": 47,
+      "total": 845
+    },
+    {
+      "code": "kp",
+      "label": "North Korea",
+      "un": 141,
+      "ofac": 422,
+      "eu": 193,
+      "total": 756
+    },
+    {
+      "code": "sy",
+      "label": "Syria",
+      "un": 52,
+      "ofac": 354,
+      "eu": 281,
+      "total": 687
+    },
+    {
+      "code": "by",
+      "label": "Belarus",
+      "un": 0,
+      "ofac": 264,
+      "eu": 385,
+      "total": 649
+    },
+    {
+      "code": "hk",
+      "label": "Hong Kong SAR",
+      "un": 1,
+      "ofac": 585,
+      "eu": 6,
+      "total": 592
+    },
+    {
+      "code": "ua",
+      "label": "Ukraine",
+      "un": 0,
+      "ofac": 259,
+      "eu": 305,
+      "total": 564
+    },
+    {
+      "code": "iq",
+      "label": "Iraq",
+      "un": 100,
+      "ofac": 288,
+      "eu": 102,
+      "total": 490
+    },
+    {
+      "code": "pa",
+      "label": "Panama",
+      "un": 1,
+      "ofac": 458,
+      "eu": 1,
+      "total": 460
+    },
+    {
+      "code": "tr",
+      "label": "Türkiye",
+      "un": 7,
+      "ofac": 430,
+      "eu": 23,
+      "total": 460
+    },
+    {
+      "code": "lb",
+      "label": "Lebanon",
+      "un": 4,
+      "ofac": 434,
+      "eu": 14,
+      "total": 452
+    },
+    {
+      "code": "af",
+      "label": "Afghanistan",
+      "un": 155,
+      "ofac": 116,
+      "eu": 165,
+      "total": 436
+    },
+    {
+      "code": "co",
+      "label": "Colombia",
+      "un": 3,
+      "ofac": 340,
+      "eu": 0,
+      "total": 343
+    },
+    {
+      "code": "ve",
+      "label": "Venezuela",
+      "un": 0,
+      "ofac": 316,
+      "eu": 27,
+      "total": 343
+    },
+    {
+      "code": "mm",
+      "label": "Myanmar",
+      "un": 1,
+      "ofac": 192,
+      "eu": 113,
+      "total": 306
+    },
+    {
+      "code": "pk",
+      "label": "Pakistan",
+      "un": 41,
+      "ofac": 203,
+      "eu": 52,
+      "total": 296
+    },
+    {
+      "code": "gb",
+      "label": "United Kingdom",
+      "un": 13,
+      "ofac": 243,
+      "eu": 30,
+      "total": 286
+    },
+    {
+      "code": "in",
+      "label": "India",
+      "un": 2,
+      "ofac": 204,
+      "eu": 8,
+      "total": 214
+    },
+    {
+      "code": "ye",
+      "label": "Yemen",
+      "un": 24,
+      "ofac": 163,
+      "eu": 25,
+      "total": 212
+    },
+    {
+      "code": "cd",
+      "label": "DR Congo",
+      "un": 51,
+      "ofac": 97,
+      "eu": 63,
+      "total": 211
+    },
+    {
+      "code": "kh",
+      "label": "Cambodia",
+      "un": 0,
+      "ofac": 188,
+      "eu": 0,
+      "total": 188
+    },
+    {
+      "code": "de",
+      "label": "Germany",
+      "un": 7,
+      "ofac": 149,
+      "eu": 22,
+      "total": 178
+    },
+    {
+      "code": "mh",
+      "label": "Marshall Islands",
+      "un": 1,
+      "ofac": 171,
+      "eu": 1,
+      "total": 173
+    },
+    {
+      "code": "cy",
+      "label": "Cyprus",
+      "un": 0,
+      "ofac": 159,
+      "eu": 1,
+      "total": 160
+    },
+    {
+      "code": "cu",
+      "label": "Cuba",
+      "un": 0,
+      "ofac": 139,
+      "eu": 0,
+      "total": 139
+    },
+    {
+      "code": "sg",
+      "label": "Singapore",
+      "un": 1,
+      "ofac": 133,
+      "eu": 5,
+      "total": 139
+    },
+    {
+      "code": "ly",
+      "label": "Libya",
+      "un": 40,
+      "ofac": 44,
+      "eu": 48,
+      "total": 132
+    },
+    {
+      "code": "sd",
+      "label": "Sudan",
+      "un": 18,
+      "ofac": 69,
+      "eu": 45,
+      "total": 132
+    },
+    {
+      "code": "us",
+      "label": "United States",
+      "un": 12,
+      "ofac": 91,
+      "eu": 18,
+      "total": 121
+    },
+    {
+      "code": "it",
+      "label": "Italy",
+      "un": 10,
+      "ofac": 98,
+      "eu": 12,
+      "total": 120
+    },
+    {
+      "code": "tn",
+      "label": "Tunisia",
+      "un": 26,
+      "ofac": 43,
+      "eu": 51,
+      "total": 120
+    },
+    {
+      "code": "sa",
+      "label": "Saudi Arabia",
+      "un": 19,
+      "ofac": 77,
+      "eu": 23,
+      "total": 119
+    },
+    {
+      "code": "so",
+      "label": "Somalia",
+      "un": 19,
+      "ofac": 78,
+      "eu": 19,
+      "total": 116
+    },
+    {
+      "code": "lr",
+      "label": "Liberia",
+      "un": 0,
+      "ofac": 113,
+      "eu": 1,
+      "total": 114
+    },
+    {
+      "code": "ni",
+      "label": "Nicaragua",
+      "un": 0,
+      "ofac": 86,
+      "eu": 20,
+      "total": 106
+    },
+    {
+      "code": "id",
+      "label": "Indonesia",
+      "un": 27,
+      "ofac": 50,
+      "eu": 28,
+      "total": 105
+    },
+    {
+      "code": "ps",
+      "label": "Palestine",
+      "un": 3,
+      "ofac": 82,
+      "eu": 19,
+      "total": 104
+    },
+    {
+      "code": "ch",
+      "label": "Switzerland",
+      "un": 4,
+      "ofac": 82,
+      "eu": 11,
+      "total": 97
+    },
+    {
+      "code": "bg",
+      "label": "Bulgaria",
+      "un": 0,
+      "ofac": 95,
+      "eu": 0,
+      "total": 95
+    },
+    {
+      "code": "eg",
+      "label": "Egypt",
+      "un": 17,
+      "ofac": 58,
+      "eu": 18,
+      "total": 93
+    },
+    {
+      "code": "fr",
+      "label": "France",
+      "un": 7,
+      "ofac": 68,
+      "eu": 15,
+      "total": 90
+    },
+    {
+      "code": "es",
+      "label": "Spain",
+      "un": 1,
+      "ofac": 86,
+      "eu": 0,
+      "total": 87
+    },
+    {
+      "code": "vg",
+      "label": "British Virgin Islands",
+      "un": 1,
+      "ofac": 85,
+      "eu": 1,
+      "total": 87
+    },
+    {
+      "code": "ca",
+      "label": "Canada",
+      "un": 0,
+      "ofac": 79,
+      "eu": 4,
+      "total": 83
+    },
+    {
+      "code": "mt",
+      "label": "Malta",
+      "un": 0,
+      "ofac": 82,
+      "eu": 0,
+      "total": 82
+    },
+    {
+      "code": "rw",
+      "label": "Rwanda",
+      "un": 22,
+      "ofac": 32,
+      "eu": 27,
+      "total": 81
+    },
+    {
+      "code": "th",
+      "label": "Thailand",
+      "un": 0,
+      "ofac": 78,
+      "eu": 0,
+      "total": 78
+    },
+    {
+      "code": "bb",
+      "label": "Barbados",
+      "un": 0,
+      "ofac": 77,
+      "eu": 0,
+      "total": 77
+    },
+    {
+      "code": "dz",
+      "label": "Algeria",
+      "un": 23,
+      "ofac": 26,
+      "eu": 26,
+      "total": 75
+    },
+    {
+      "code": "gt",
+      "label": "Guatemala",
+      "un": 0,
+      "ofac": 66,
+      "eu": 8,
+      "total": 74
+    },
+    {
+      "code": "pw",
+      "label": "Palau",
+      "un": 0,
+      "ofac": 74,
+      "eu": 0,
+      "total": 74
+    },
+    {
+      "code": "nl",
+      "label": "Netherlands",
+      "un": 1,
+      "ofac": 65,
+      "eu": 4,
+      "total": 70
+    },
+    {
+      "code": "jo",
+      "label": "Jordan",
+      "un": 10,
+      "ofac": 38,
+      "eu": 17,
+      "total": 65
+    },
+    {
+      "code": "ml",
+      "label": "Mali",
+      "un": 17,
+      "ofac": 26,
+      "eu": 22,
+      "total": 65
+    },
+    {
+      "code": "my",
+      "label": "Malaysia",
+      "un": 4,
+      "ofac": 53,
+      "eu": 8,
+      "total": 65
+    },
+    {
+      "code": "cf",
+      "label": "Central African Republic",
+      "un": 14,
+      "ofac": 30,
+      "eu": 19,
+      "total": 63
+    },
+    {
+      "code": "be",
+      "label": "Belgium",
+      "un": 3,
+      "ofac": 55,
+      "eu": 4,
+      "total": 62
+    },
+    {
+      "code": "md",
+      "label": "Moldova",
+      "un": 0,
+      "ofac": 26,
+      "eu": 36,
+      "total": 62
+    },
+    {
+      "code": "ph",
+      "label": "Philippines",
+      "un": 18,
+      "ofac": 24,
+      "eu": 18,
+      "total": 60
+    },
+    {
+      "code": "ug",
+      "label": "Uganda",
+      "un": 14,
+      "ofac": 32,
+      "eu": 14,
+      "total": 60
+    },
+    {
+      "code": "rs",
+      "label": "Serbia",
+      "un": 0,
+      "ofac": 57,
+      "eu": 1,
+      "total": 58
+    },
+    {
+      "code": "ke",
+      "label": "Kenya",
+      "un": 9,
+      "ofac": 39,
+      "eu": 9,
+      "total": 57
+    },
+    {
+      "code": "ss",
+      "label": "South Sudan",
+      "un": 9,
+      "ofac": 37,
+      "eu": 9,
+      "total": 55
+    },
+    {
+      "code": "mv",
+      "label": "Maldives",
+      "un": 0,
+      "ofac": 51,
+      "eu": 0,
+      "total": 51
+    },
+    {
+      "code": "za",
+      "label": "South Africa",
+      "un": 0,
+      "ofac": 51,
+      "eu": 0,
+      "total": 51
+    },
+    {
+      "code": "il",
+      "label": "Israel",
+      "un": 0,
+      "ofac": 30,
+      "eu": 20,
+      "total": 50
+    },
+    {
+      "code": "uz",
+      "label": "Uzbekistan",
+      "un": 1,
+      "ofac": 32,
+      "eu": 16,
+      "total": 49
+    },
+    {
+      "code": "ht",
+      "label": "Haiti",
+      "un": 9,
+      "ofac": 19,
+      "eu": 19,
+      "total": 47
+    },
+    {
+      "code": "sc",
+      "label": "Seychelles",
+      "un": 0,
+      "ofac": 45,
+      "eu": 1,
+      "total": 46
+    },
+    {
+      "code": "ba",
+      "label": "Bosnia and Herzegovina",
+      "un": 4,
+      "ofac": 37,
+      "eu": 4,
+      "total": 45
+    },
+    {
+      "code": "km",
+      "label": "Comoros",
+      "un": 1,
+      "ofac": 42,
+      "eu": 1,
+      "total": 44
+    },
+    {
+      "code": "kw",
+      "label": "Kuwait",
+      "un": 10,
+      "ofac": 23,
+      "eu": 11,
+      "total": 44
+    },
+    {
+      "code": "kz",
+      "label": "Kazakhstan",
+      "un": 0,
+      "ofac": 14,
+      "eu": 29,
+      "total": 43
+    },
+    {
+      "code": "ma",
+      "label": "Morocco",
+      "un": 11,
+      "ofac": 15,
+      "eu": 16,
+      "total": 42
+    },
+    {
+      "code": "tz",
+      "label": "Tanzania",
+      "un": 3,
+      "ofac": 35,
+      "eu": 4,
+      "total": 42
+    },
+    {
+      "code": "kn",
+      "label": "Saint Kitts and Nevis",
+      "un": 0,
+      "ofac": 40,
+      "eu": 1,
+      "total": 41
+    },
+    {
+      "code": "ng",
+      "label": "Nigeria",
+      "un": 3,
+      "ofac": 35,
+      "eu": 3,
+      "total": 41
+    },
+    {
+      "code": "gm",
+      "label": "Gambia",
+      "un": 0,
+      "ofac": 40,
+      "eu": 0,
+      "total": 40
+    },
+    {
+      "code": "hn",
+      "label": "Honduras",
+      "un": 0,
+      "ofac": 39,
+      "eu": 1,
+      "total": 40
+    },
+    {
+      "code": "om",
+      "label": "Oman",
+      "un": 3,
+      "ofac": 33,
+      "eu": 4,
+      "total": 40
+    },
+    {
+      "code": "pe",
+      "label": "Peru",
+      "un": 0,
+      "ofac": 40,
+      "eu": 0,
+      "total": 40
+    },
+    {
+      "code": "ck",
+      "label": "Cook Islands",
+      "un": 0,
+      "ofac": 39,
+      "eu": 0,
+      "total": 39
+    },
+    {
+      "code": "ec",
+      "label": "Ecuador",
+      "un": 0,
+      "ofac": 39,
+      "eu": 0,
+      "total": 39
+    },
+    {
+      "code": "kg",
+      "label": "Kyrgyzstan",
+      "un": 0,
+      "ofac": 28,
+      "eu": 11,
+      "total": 39
+    },
+    {
+      "code": "qa",
+      "label": "Qatar",
+      "un": 5,
+      "ofac": 26,
+      "eu": 8,
+      "total": 39
+    },
+    {
+      "code": "tw",
+      "label": "Taiwan",
+      "un": 0,
+      "ofac": 37,
+      "eu": 0,
+      "total": 37
+    },
+    {
+      "code": "ge",
+      "label": "Georgia",
+      "un": 2,
+      "ofac": 23,
+      "eu": 11,
+      "total": 36
+    },
+    {
+      "code": "gr",
+      "label": "Greece",
+      "un": 0,
+      "ofac": 35,
+      "eu": 0,
+      "total": 35
+    },
+    {
+      "code": "ga",
+      "label": "Gabon",
+      "un": 1,
+      "ofac": 32,
+      "eu": 1,
+      "total": 34
+    },
+    {
+      "code": "vn",
+      "label": "Vietnam",
+      "un": 1,
+      "ofac": 30,
+      "eu": 3,
+      "total": 34
+    },
+    {
+      "code": "br",
+      "label": "Brazil",
+      "un": 0,
+      "ofac": 32,
+      "eu": 0,
+      "total": 32
+    },
+    {
+      "code": "xk",
+      "label": "Kosovo",
+      "un": 0,
+      "ofac": 29,
+      "eu": 0,
+      "total": 29
+    },
+    {
+      "code": "cm",
+      "label": "Cameroon",
+      "un": 0,
+      "ofac": 27,
+      "eu": 1,
+      "total": 28
+    },
+    {
+      "code": "do",
+      "label": "Dominican Republic",
+      "un": 0,
+      "ofac": 27,
+      "eu": 0,
+      "total": 27
+    },
+    {
+      "code": "fi",
+      "label": "Finland",
+      "un": 0,
+      "ofac": 21,
+      "eu": 4,
+      "total": 25
+    },
+    {
+      "code": "jp",
+      "label": "Japan",
+      "un": 0,
+      "ofac": 24,
+      "eu": 1,
+      "total": 25
+    },
+    {
+      "code": "li",
+      "label": "Liechtenstein",
+      "un": 1,
+      "ofac": 23,
+      "eu": 1,
+      "total": 25
+    },
+    {
+      "code": "lv",
+      "label": "Latvia",
+      "un": 0,
+      "ofac": 18,
+      "eu": 6,
+      "total": 24
+    },
+    {
+      "code": "az",
+      "label": "Azerbaijan",
+      "un": 0,
+      "ofac": 13,
+      "eu": 10,
+      "total": 23
+    },
+    {
+      "code": "sl",
+      "label": "Sierra Leone",
+      "un": 0,
+      "ofac": 23,
+      "eu": 0,
+      "total": 23
+    },
+    {
+      "code": "gy",
+      "label": "Guyana",
+      "un": 0,
+      "ofac": 22,
+      "eu": 0,
+      "total": 22
+    },
+    {
+      "code": "se",
+      "label": "Sweden",
+      "un": 1,
+      "ofac": 19,
+      "eu": 1,
+      "total": 21
+    },
+    {
+      "code": "sv",
+      "label": "El Salvador",
+      "un": 0,
+      "ofac": 21,
+      "eu": 0,
+      "total": 21
+    },
+    {
+      "code": "zw",
+      "label": "Zimbabwe",
+      "un": 0,
+      "ofac": 21,
+      "eu": 0,
+      "total": 21
+    },
+    {
+      "code": "cr",
+      "label": "Costa Rica",
+      "un": 0,
+      "ofac": 20,
+      "eu": 0,
+      "total": 20
+    },
+    {
+      "code": "ee",
+      "label": "Estonia",
+      "un": 0,
+      "ofac": 17,
+      "eu": 3,
+      "total": 20
+    },
+    {
+      "code": "ky",
+      "label": "Cayman Islands",
+      "un": 0,
+      "ofac": 19,
+      "eu": 1,
+      "total": 20
+    },
+    {
+      "code": "py",
+      "label": "Paraguay",
+      "un": 0,
+      "ofac": 20,
+      "eu": 0,
+      "total": 20
+    },
+    {
+      "code": "ag",
+      "label": "Antigua and Barbuda",
+      "un": 0,
+      "ofac": 19,
+      "eu": 0,
+      "total": 19
+    },
+    {
+      "code": "ar",
+      "label": "Argentina",
+      "un": 0,
+      "ofac": 19,
+      "eu": 0,
+      "total": 19
+    },
+    {
+      "code": "at",
+      "label": "Austria",
+      "un": 0,
+      "ofac": 19,
+      "eu": 0,
+      "total": 19
+    },
+    {
+      "code": "bd",
+      "label": "Bangladesh",
+      "un": 2,
+      "ofac": 15,
+      "eu": 2,
+      "total": 19
+    },
+    {
+      "code": "dm",
+      "label": "Dominica",
+      "un": 0,
+      "ofac": 19,
+      "eu": 0,
+      "total": 19
+    },
+    {
+      "code": "ie",
+      "label": "Ireland",
+      "un": 0,
+      "ofac": 19,
+      "eu": 0,
+      "total": 19
+    },
+    {
+      "code": "sm",
+      "label": "San Marino",
+      "un": 0,
+      "ofac": 17,
+      "eu": 0,
+      "total": 17
+    },
+    {
+      "code": "al",
+      "label": "Albania",
+      "un": 1,
+      "ofac": 14,
+      "eu": 1,
+      "total": 16
+    },
+    {
+      "code": "bh",
+      "label": "Bahrain",
+      "un": 0,
+      "ofac": 15,
+      "eu": 1,
+      "total": 16
+    },
+    {
+      "code": "cz",
+      "label": "Czechia",
+      "un": 0,
+      "ofac": 12,
+      "eu": 4,
+      "total": 16
+    },
+    {
+      "code": "sk",
+      "label": "Slovakia",
+      "un": 0,
+      "ofac": 16,
+      "eu": 0,
+      "total": 16
+    },
+    {
+      "code": "vu",
+      "label": "Vanuatu",
+      "un": 0,
+      "ofac": 16,
+      "eu": 0,
+      "total": 16
+    },
+    {
+      "code": "mr",
+      "label": "Mauritania",
+      "un": 4,
+      "ofac": 6,
+      "eu": 5,
+      "total": 15
+    },
+    {
+      "code": "tv",
+      "label": "Tuvalu",
+      "un": 0,
+      "ofac": 15,
+      "eu": 0,
+      "total": 15
+    },
+    {
+      "code": "au",
+      "label": "Australia",
+      "un": 0,
+      "ofac": 12,
+      "eu": 2,
+      "total": 14
+    },
+    {
+      "code": "bz",
+      "label": "Belize",
+      "un": 0,
+      "ofac": 12,
+      "eu": 2,
+      "total": 14
+    },
+    {
+      "code": "et",
+      "label": "Ethiopia",
+      "un": 3,
+      "ofac": 8,
+      "eu": 3,
+      "total": 14
+    },
+    {
+      "code": "pl",
+      "label": "Poland",
+      "un": 0,
+      "ofac": 14,
+      "eu": 0,
+      "total": 14
+    },
+    {
+      "code": "ro",
+      "label": "Romania",
+      "un": 0,
+      "ofac": 11,
+      "eu": 3,
+      "total": 14
+    },
+    {
+      "code": "am",
+      "label": "Armenia",
+      "un": 0,
+      "ofac": 8,
+      "eu": 5,
+      "total": 13
+    },
+    {
+      "code": "gw",
+      "label": "Guinea-Bissau",
+      "un": 10,
+      "ofac": 3,
+      "eu": 0,
+      "total": 13
+    },
+    {
+      "code": "dj",
+      "label": "Djibouti",
+      "un": 0,
+      "ofac": 12,
+      "eu": 0,
+      "total": 12
+    },
+    {
+      "code": "mk",
+      "label": "North Macedonia",
+      "un": 0,
+      "ofac": 12,
+      "eu": 0,
+      "total": 12
+    },
+    {
+      "code": "si",
+      "label": "Slovenia",
+      "un": 0,
+      "ofac": 11,
+      "eu": 1,
+      "total": 12
+    },
+    {
+      "code": "ao",
+      "label": "Angola",
+      "un": 0,
+      "ofac": 11,
+      "eu": 0,
+      "total": 11
+    },
+    {
+      "code": "bj",
+      "label": "Benin",
+      "un": 0,
+      "ofac": 11,
+      "eu": 0,
+      "total": 11
+    },
+    {
+      "code": "er",
+      "label": "Eritrea",
+      "un": 2,
+      "ofac": 6,
+      "eu": 3,
+      "total": 11
+    },
+    {
+      "code": "hu",
+      "label": "Hungary",
+      "un": 0,
+      "ofac": 10,
+      "eu": 1,
+      "total": 11
+    },
+    {
+      "code": "mn",
+      "label": "Mongolia",
+      "un": 0,
+      "ofac": 11,
+      "eu": 0,
+      "total": 11
+    },
+    {
+      "code": "tj",
+      "label": "Tajikistan",
+      "un": 1,
+      "ofac": 8,
+      "eu": 2,
+      "total": 11
+    },
+    {
+      "code": "lt",
+      "label": "Lithuania",
+      "un": 0,
+      "ofac": 8,
+      "eu": 2,
+      "total": 10
+    },
+    {
+      "code": "me",
+      "label": "Montenegro",
+      "un": 0,
+      "ofac": 9,
+      "eu": 1,
+      "total": 10
+    },
+    {
+      "code": "mz",
+      "label": "Mozambique",
+      "un": 0,
+      "ofac": 10,
+      "eu": 0,
+      "total": 10
+    },
+    {
+      "code": "no",
+      "label": "Norway",
+      "un": 2,
+      "ofac": 6,
+      "eu": 2,
+      "total": 10
+    },
+    {
+      "code": "st",
+      "label": "São Tomé and Príncipe",
+      "un": 0,
+      "ofac": 10,
+      "eu": 0,
+      "total": 10
+    },
+    {
+      "code": "la",
+      "label": "Laos",
+      "un": 0,
+      "ofac": 9,
+      "eu": 0,
+      "total": 9
+    },
+    {
+      "code": "nz",
+      "label": "New Zealand",
+      "un": 0,
+      "ofac": 9,
+      "eu": 0,
+      "total": 9
+    },
+    {
+      "code": "cg",
+      "label": "Congo-Brazzaville",
+      "un": 1,
+      "ofac": 3,
+      "eu": 4,
+      "total": 8
+    },
+    {
+      "code": "ci",
+      "label": "Côte d'Ivoire",
+      "un": 0,
+      "ofac": 7,
+      "eu": 1,
+      "total": 8
+    },
+    {
+      "code": "cl",
+      "label": "Chile",
+      "un": 0,
+      "ofac": 8,
+      "eu": 0,
+      "total": 8
+    },
+    {
+      "code": "gn",
+      "label": "Guinea",
+      "un": 0,
+      "ofac": 7,
+      "eu": 1,
+      "total": 8
+    },
+    {
+      "code": "je",
+      "label": "Jersey",
+      "un": 0,
+      "ofac": 8,
+      "eu": 0,
+      "total": 8
+    },
+    {
+      "code": "lu",
+      "label": "Luxembourg",
+      "un": 0,
+      "ofac": 8,
+      "eu": 0,
+      "total": 8
+    },
+    {
+      "code": "td",
+      "label": "Chad",
+      "un": 2,
+      "ofac": 4,
+      "eu": 2,
+      "total": 8
+    },
+    {
+      "code": "tt",
+      "label": "Trinidad and Tobago",
+      "un": 2,
+      "ofac": 4,
+      "eu": 2,
+      "total": 8
+    },
+    {
+      "code": "gi",
+      "label": "Gibraltar",
+      "un": 0,
+      "ofac": 7,
+      "eu": 0,
+      "total": 7
+    },
+    {
+      "code": "ne",
+      "label": "Niger",
+      "un": 2,
+      "ofac": 3,
+      "eu": 2,
+      "total": 7
+    },
+    {
+      "code": "tg",
+      "label": "Togo",
+      "un": 0,
+      "ofac": 6,
+      "eu": 1,
+      "total": 7
+    },
+    {
+      "code": "bf",
+      "label": "Burkina Faso",
+      "un": 0,
+      "ofac": 4,
+      "eu": 2,
+      "total": 6
+    },
+    {
+      "code": "gh",
+      "label": "Ghana",
+      "un": 0,
+      "ofac": 6,
+      "eu": 0,
+      "total": 6
+    },
+    {
+      "code": "hr",
+      "label": "Croatia",
+      "un": 0,
+      "ofac": 5,
+      "eu": 1,
+      "total": 6
+    },
+    {
+      "code": "jm",
+      "label": "Jamaica",
+      "un": 0,
+      "ofac": 6,
+      "eu": 0,
+      "total": 6
+    },
+    {
+      "code": "sn",
+      "label": "Senegal",
+      "un": 1,
+      "ofac": 4,
+      "eu": 1,
+      "total": 6
+    },
+    {
+      "code": "sr",
+      "label": "Suriname",
+      "un": 0,
+      "ofac": 6,
+      "eu": 0,
+      "total": 6
+    },
+    {
+      "code": "tm",
+      "label": "Turkmenistan",
+      "un": 0,
+      "ofac": 6,
+      "eu": 0,
+      "total": 6
+    },
+    {
+      "code": "bo",
+      "label": "Bolivia",
+      "un": 0,
+      "ofac": 5,
+      "eu": 0,
+      "total": 5
+    },
+    {
+      "code": "kr",
+      "label": "South Korea",
+      "un": 0,
+      "ofac": 5,
+      "eu": 0,
+      "total": 5
+    },
+    {
+      "code": "vc",
+      "label": "Saint Vincent and the Grenadines",
+      "un": 0,
+      "ofac": 5,
+      "eu": 0,
+      "total": 5
+    },
+    {
+      "code": "zm",
+      "label": "Zambia",
+      "un": 0,
+      "ofac": 5,
+      "eu": 0,
+      "total": 5
+    },
+    {
+      "code": "dk",
+      "label": "Denmark",
+      "un": 0,
+      "ofac": 4,
+      "eu": 0,
+      "total": 4
+    },
+    {
+      "code": "im",
+      "label": "Isle of Man",
+      "un": 0,
+      "ofac": 4,
+      "eu": 0,
+      "total": 4
+    },
+    {
+      "code": "lk",
+      "label": "Sri Lanka",
+      "un": 0,
+      "ofac": 4,
+      "eu": 0,
+      "total": 4
+    },
+    {
+      "code": "mc",
+      "label": "Monaco",
+      "un": 0,
+      "ofac": 4,
+      "eu": 0,
+      "total": 4
+    },
+    {
+      "code": "mo",
+      "label": "Macao SAR",
+      "un": 0,
+      "ofac": 4,
+      "eu": 0,
+      "total": 4
+    },
+    {
+      "code": "na",
+      "label": "Namibia",
+      "un": 1,
+      "ofac": 3,
+      "eu": 0,
+      "total": 4
+    },
+    {
+      "code": "pt",
+      "label": "Portugal",
+      "un": 0,
+      "ofac": 4,
+      "eu": 0,
+      "total": 4
+    },
+    {
+      "code": "bs",
+      "label": "Bahamas",
+      "un": 0,
+      "ofac": 3,
+      "eu": 0,
+      "total": 3
+    },
+    {
+      "code": "mu",
+      "label": "Mauritius",
+      "un": 0,
+      "ofac": 2,
+      "eu": 1,
+      "total": 3
+    },
+    {
+      "code": "sz",
+      "label": "Eswatini",
+      "un": 0,
+      "ofac": 3,
+      "eu": 0,
+      "total": 3
+    },
+    {
+      "code": "uy",
+      "label": "Uruguay",
+      "un": 0,
+      "ofac": 3,
+      "eu": 0,
+      "total": 3
+    },
+    {
+      "code": "aw",
+      "label": "Aruba",
+      "un": 0,
+      "ofac": 2,
+      "eu": 0,
+      "total": 2
+    },
+    {
+      "code": "bi",
+      "label": "Burundi",
+      "un": 0,
+      "ofac": 0,
+      "eu": 2,
+      "total": 2
+    },
+    {
+      "code": "bm",
+      "label": "Bermuda",
+      "un": 0,
+      "ofac": 2,
+      "eu": 0,
+      "total": 2
+    },
+    {
+      "code": "cw",
+      "label": "Curaçao",
+      "un": 0,
+      "ofac": 2,
+      "eu": 0,
+      "total": 2
+    },
+    {
+      "code": "gq",
+      "label": "Equatorial Guinea",
+      "un": 0,
+      "ofac": 2,
+      "eu": 0,
+      "total": 2
+    },
+    {
+      "code": "lc",
+      "label": "Saint Lucia",
+      "un": 0,
+      "ofac": 2,
+      "eu": 0,
+      "total": 2
+    },
+    {
+      "code": "bw",
+      "label": "Botswana",
+      "un": 0,
+      "ofac": 1,
+      "eu": 0,
+      "total": 1
+    },
+    {
+      "code": "csxx",
+      "label": "Serbia and Montenegro",
+      "un": 0,
+      "ofac": 0,
+      "eu": 1,
+      "total": 1
+    },
+    {
+      "code": "cv",
+      "label": "Cape Verde",
+      "un": 0,
+      "ofac": 1,
+      "eu": 0,
+      "total": 1
+    },
+    {
+      "code": "fj",
+      "label": "Fiji",
+      "un": 0,
+      "ofac": 1,
+      "eu": 0,
+      "total": 1
+    },
+    {
+      "code": "gg",
+      "label": "Guernsey",
+      "un": 0,
+      "ofac": 1,
+      "eu": 0,
+      "total": 1
+    },
+    {
+      "code": "is",
+      "label": "Iceland",
+      "un": 0,
+      "ofac": 1,
+      "eu": 0,
+      "total": 1
+    },
+    {
+      "code": "ki",
+      "label": "Kiribati",
+      "un": 0,
+      "ofac": 1,
+      "eu": 0,
+      "total": 1
+    },
+    {
+      "code": "mg",
+      "label": "Madagascar",
+      "un": 0,
+      "ofac": 1,
+      "eu": 0,
+      "total": 1
+    },
+    {
+      "code": "suhh",
+      "label": "Soviet Union",
+      "un": 1,
+      "ofac": 0,
+      "eu": 0,
+      "total": 1
+    },
+    {
+      "code": "sx",
+      "label": "Sint Maarten",
+      "un": 0,
+      "ofac": 1,
+      "eu": 0,
+      "total": 1
+    },
+    {
+      "code": "ws",
+      "label": "Samoa",
+      "un": 0,
+      "ofac": 1,
+      "eu": 0,
+      "total": 1
+    },
+    {
+      "code": "yucs",
+      "label": "Yugoslavia",
+      "un": 0,
+      "ofac": 0,
+      "eu": 1,
+      "total": 1
+    }
+  ],
+  "watch": [
+    {
+      "iso2": "ir",
+      "name_zh": "伊朗",
+      "geo_name": "Iran",
+      "group": "高信号",
+      "why": "三清单合计居首",
+      "un": 42,
+      "ofac": 2059,
+      "eu": 559,
+      "total": 2660,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "kp",
+      "name_zh": "朝鲜",
+      "geo_name": "Dem. Rep. Korea",
+      "group": "高信号",
+      "why": "UN 清单目标数居前",
+      "un": 141,
+      "ofac": 422,
+      "eu": 193,
+      "total": 756,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "sy",
+      "name_zh": "叙利亚",
+      "geo_name": "Syria",
+      "group": "高信号",
+      "why": "EU / OFAC 双清单高位",
+      "un": 52,
+      "ofac": 354,
+      "eu": 281,
+      "total": 687,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "by",
+      "name_zh": "白俄罗斯",
+      "geo_name": "Belarus",
+      "group": "高信号",
+      "why": "EU 清单目标数居前",
+      "un": 0,
+      "ofac": 264,
+      "eu": 385,
+      "total": 649,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "ua",
+      "name_zh": "乌克兰",
+      "geo_name": "Ukraine",
+      "group": "高信号",
+      "why": "EU / OFAC 双清单高位",
+      "un": 0,
+      "ofac": 259,
+      "eu": 305,
+      "total": 564,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "iq",
+      "name_zh": "伊拉克",
+      "geo_name": "Iraq",
+      "group": "高信号",
+      "why": "UN 清单目标数居前",
+      "un": 100,
+      "ofac": 288,
+      "eu": 102,
+      "total": 490,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "pa",
+      "name_zh": "巴拿马",
+      "geo_name": "Panama",
+      "group": "高信号",
+      "why": "OFAC 清单高位（航运/注册地相关）",
+      "un": 1,
+      "ofac": 458,
+      "eu": 1,
+      "total": 460,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "tr",
+      "name_zh": "土耳其",
+      "geo_name": "Turkey",
+      "group": "高信号",
+      "why": "OFAC 清单高位",
+      "un": 7,
+      "ofac": 430,
+      "eu": 23,
+      "total": 460,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "lb",
+      "name_zh": "黎巴嫩",
+      "geo_name": "Lebanon",
+      "group": "高信号",
+      "why": "OFAC 清单高位",
+      "un": 4,
+      "ofac": 434,
+      "eu": 14,
+      "total": 452,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "af",
+      "name_zh": "阿富汗",
+      "geo_name": "Afghanistan",
+      "group": "高信号",
+      "why": "UN 清单目标数居首",
+      "un": 155,
+      "ofac": 116,
+      "eu": 165,
+      "total": 436,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "co",
+      "name_zh": "哥伦比亚",
+      "geo_name": "Colombia",
+      "group": "高信号",
+      "why": "OFAC 清单高位",
+      "un": 3,
+      "ofac": 340,
+      "eu": 0,
+      "total": 343,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "ve",
+      "name_zh": "委内瑞拉",
+      "geo_name": "Venezuela",
+      "group": "高信号",
+      "why": "OFAC 清单高位",
+      "un": 0,
+      "ofac": 316,
+      "eu": 27,
+      "total": 343,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "gb",
+      "name_zh": "英国",
+      "geo_name": "United Kingdom",
+      "group": "常见出海市场",
+      "why": "欧洲代表",
+      "un": 13,
+      "ofac": 243,
+      "eu": 30,
+      "total": 286,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "sg",
+      "name_zh": "新加坡",
+      "geo_name": "Singapore",
+      "group": "常见出海市场",
+      "why": "东南亚 / 结算枢纽",
+      "un": 1,
+      "ofac": 133,
+      "eu": 5,
+      "total": 139,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "id",
+      "name_zh": "印度尼西亚",
+      "geo_name": "Indonesia",
+      "group": "常见出海市场",
+      "why": "东南亚代表",
+      "un": 27,
+      "ofac": 50,
+      "eu": 28,
+      "total": 105,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "th",
+      "name_zh": "泰国",
+      "geo_name": "Thailand",
+      "group": "常见出海市场",
+      "why": "东南亚制造业承接地",
+      "un": 0,
+      "ofac": 78,
+      "eu": 0,
+      "total": 78,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "my",
+      "name_zh": "马来西亚",
+      "geo_name": "Malaysia",
+      "group": "常见出海市场",
+      "why": "半导体封测承接地",
+      "un": 4,
+      "ofac": 53,
+      "eu": 8,
+      "total": 65,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "ph",
+      "name_zh": "菲律宾",
+      "geo_name": "Philippines",
+      "group": "常见出海市场",
+      "why": "东南亚代表",
+      "un": 18,
+      "ofac": 24,
+      "eu": 18,
+      "total": 60,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "jp",
+      "name_zh": "日本",
+      "geo_name": "Japan",
+      "group": "常见出海市场",
+      "why": "东亚发达市场",
+      "un": 0,
+      "ofac": 24,
+      "eu": 1,
+      "total": 25,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "sa",
+      "name_zh": "沙特阿拉伯",
+      "geo_name": "Saudi Arabia",
+      "group": "常见出海市场",
+      "why": "中东代表",
+      "un": 19,
+      "ofac": 77,
+      "eu": 23,
+      "total": 119,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "eg",
+      "name_zh": "埃及",
+      "geo_name": "Egypt",
+      "group": "常见出海市场",
+      "why": "北非 / 苏伊士通道",
+      "un": 17,
+      "ofac": 58,
+      "eu": 18,
+      "total": 93,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "za",
+      "name_zh": "南非",
+      "geo_name": "South Africa",
+      "group": "常见出海市场",
+      "why": "撒哈拉以南非洲代表",
+      "un": 0,
+      "ofac": 51,
+      "eu": 0,
+      "total": 51,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "ca",
+      "name_zh": "加拿大",
+      "geo_name": "Canada",
+      "group": "常见出海市场",
+      "why": "北美代表",
+      "un": 0,
+      "ofac": 79,
+      "eu": 4,
+      "total": 83,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    },
+    {
+      "iso2": "au",
+      "name_zh": "澳大利亚",
+      "geo_name": "Australia",
+      "group": "常见出海市场",
+      "why": "大洋洲代表",
+      "un": 0,
+      "ofac": 12,
+      "eu": 2,
+      "total": 14,
+      "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
+      "data_date": "2026-12-10",
+      "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
+      "note": "计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险"
+    }
+  ],
+  "notes": [
+    "全部数值来自真实 HTTP 200 响应，未做任何推测、插值或人工编造。",
+    "观察层为计数线索，不归一化、不设权重、不计算综合分，与 40 行台账严格隔离。",
+    "官方统计口径含非主权地区/属地，全量清单如实保留；观察名单只选主权国家。",
+    "0 值表示该国未出现在三大清单 targets.countries 中，不能解读为无风险。"
+  ]
+}
