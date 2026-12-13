@@ -8,7 +8,9 @@
 - OpenSanctions 无需下载几十 MB 全量实体：index.json（约 2.1MB）提供每个数据集的
   statistics_url / delta_url；statistics.json 内含 targets.countries 真实按国计数，
   entities.delta.json 是官方逐条增量（JSONL），两者足以支撑量化与自动更新证据。
-- 商务部贸易救济局首页可结构化抽出公告编号 / 标题 / 日期 / 链接，用于快照 diff。
+- 商务部贸易救济局首页可结构化抽出公告编号 / 标题 / 日期 / 链接，用于快照 diff 与新闻结构化。
+- v2.0（2026-12-10）：新增 WGI 法治指数（GOV_WGI_RL.EST）与 Chinn-Ito 资本账户开放度（KAOPEN），
+  分别用于合同法务、资本流动及结算两个维度；v1.0 的两个旧指标继续抓取，仅作口径对照。
 - WGI 治理指标（PV/RL/CC/GE/VA/RQ.EST）确认已从标准 API 下架，本轮不尝试。
 - GDELT 阶段 0 已确认 429 限流，本轮不重复调用，如实标注。
 
@@ -42,12 +44,15 @@ COUNTRIES = [
 ]
 ISO_LIST = ";".join(c[1] for c in COUNTRIES)
 
+# v2.0（2026-12-10 修订）：合同法务改用 WGI 法治指数；开办企业天数与 FDI 两个 v1.0 指标
+# 仍继续抓取，仅用于与已提交报告版的口径对照，不再参与评分。
 WB_INDICATORS = {
+    "GOV_WGI_RL.EST": ("法治指数（WGI Rule of Law 估计值）", "−2.5~2.5", "合同法务（v2.0 口径）"),
     "NE.TRD.GNFS.ZS": ("货物与服务贸易占 GDP 比重", "%", "贸易合规（备用）"),
-    "IC.FRM.DURS": ("开办企业所需天数", "天", "合同法务（代理）"),
+    "IC.FRM.DURS": ("开办企业所需天数", "天", "合同法务（v1.0 报告版口径，仅作对照）"),
     "LP.LPI.OVRL.XQ": ("物流绩效指数 LPI 总体得分", "1-5 分", "物流航运合规（代理）"),
     "LP.LPI.CUST.XQ": ("LPI 海关效率分项", "1-5 分", "物流航运合规（备用）"),
-    "BX.KLT.DINV.WD.GD.ZS": ("FDI 净流入占 GDP 比重", "%", "资本流动及结算（代理）"),
+    "BX.KLT.DINV.WD.GD.ZS": ("FDI 净流入占 GDP 比重", "%", "资本流动及结算（v1.0 报告版口径，仅作对照）"),
 }
 WB_URL = "https://api.worldbank.org/v2/country/{iso}/indicator/{ind}?format=json&per_page=500&date=2010:2025"
 
@@ -56,6 +61,12 @@ OS_DATASETS = ["un_sc_sanctions", "us_ofac_sdn", "eu_fsf"]
 OS_LICENSE = "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；不含个人信息落盘"
 
 MOFCOM_URL = "https://trb.mofcom.gov.cn/index.html"
+
+# v2.0：Chinn-Ito 资本账户开放度指数（KAOPEN）。学者维护的年度公开数据集，
+# 官网页面给出 xls 下载链接；下载失败时回退到 data/ 下已落盘的上一版，并如实标注。
+KAOPEN_PAGE = "https://web.pdx.edu/~ito/Chinn-Ito_website.htm"
+KAOPEN_NOTE = ("Chinn, M. D. and H. Ito (2006), Journal of Development Economics 80(2) 所建指数；"
+               "数据来自作者官网，学术公开数据集，教学非商业用途，须引用原文。")
 
 
 def http_get(url: str, limit: int = 3_000_000, timeout: int = 50) -> tuple[bytes, str, str, str]:
@@ -102,9 +113,11 @@ def main() -> int:
         "opensanctions": {"index_url": OS_INDEX, "license": OS_LICENSE, "run_time": None,
                           "datasets": [], "country_targets": {}, "delta": {}, "errors": []},
         "mofcom": {"url": MOFCOM_URL, "license": "政府公开信息 · 注明来源 · 控频抓取", "errors": []},
+        "kaopen": {"page_url": KAOPEN_PAGE, "note": KAOPEN_NOTE, "file": "", "version_year": None,
+                   "from_cache": False, "countries": 0, "latest": {}, "series": {}, "errors": []},
         "notes": [
             "GDELT DOC 2.0：阶段 0 已确认 429 限流，本轮未调用；正式版须服务端低频抓取 + 本地缓存。",
-            "World Bank WGI 治理指标（PV/RL/CC/GE/VA/RQ.EST）已从标准 API 下架，本轮未尝试。",
+            "World Bank WGI 治理指标已改用新代码（GOV_WGI_RL.EST 等），v2.0 起用于合同法务维度。",
             "所有指标均为公开代理变量，不是法律风险的直接度量；口径与权重由团队本人确定。",
         ],
     }
@@ -268,12 +281,66 @@ def main() -> int:
         m["note"] = "仅首页样本，非全量公告库；用于快照 diff 与「文本 → 数值」链路演示"
         print(f"[MOFCOM] {len(body)} bytes, 结构化公告 {len(anns)} 条, 关键词={m['keyword_hits']}")
 
+    # ── 4. Chinn-Ito 资本账户开放度指数（v2.0 资本流动维度）──
+    k = out["kaopen"]
+    try:
+        import xlrd  # noqa: F401
+    except ImportError:
+        subprocess.check_call([sys.executable, "-m", "pip", "install", "--quiet", "xlrd>=2.0.1"])
+        import xlrd  # noqa: F401
+    xls = None
+    body, _t, err, _h = http_get(KAOPEN_PAGE)
+    if body:
+        m = re.search(r'href="(kaopen_\d{4}\.xls)"', decode(body))
+        if m:
+            url = f"https://web.pdx.edu/~ito/{m.group(1)}"
+            raw, _t, derr, _h = http_get(url, limit=5_000_000)
+            if raw and raw[:4] == b"\xd0\xcf\x11\xe0":
+                xls = DATA / m.group(1)
+                xls.write_bytes(raw)
+            else:
+                k["errors"].append({"url": url, "error": derr or "下载内容不是 xls"})
+        else:
+            k["errors"].append({"url": KAOPEN_PAGE, "error": "页面未找到 kaopen_*.xls 链接"})
+    else:
+        k["errors"].append({"url": KAOPEN_PAGE, "error": err})
+    if xls is None:
+        cached = sorted(DATA.glob("kaopen_*.xls"))
+        if cached:
+            xls = cached[-1]
+            k["from_cache"] = True
+            k["errors"].append({"note": f"本次下载未成功，沿用已落盘的 {xls.name}"})
+    if xls is not None:
+        try:
+            sh = xlrd.open_workbook(str(xls)).sheet_by_index(0)
+            latest, series = {}, {}
+            for r in range(1, sh.nrows):
+                iso = str(sh.cell_value(r, 1)).strip()
+                try:
+                    y, v = int(sh.cell_value(r, 3)), float(sh.cell_value(r, 4))
+                except ValueError:
+                    continue
+                series.setdefault(iso, {})[str(y)] = v
+            for iso, d in series.items():
+                y = max(d)
+                latest[iso] = {"year": y, "value": d[y]}
+            k["file"] = xls.name
+            k["version_year"] = max(v["year"] for v in latest.values())
+            k["countries"] = len(latest)
+            k["latest"] = {c[1]: latest[c[1]] for _n, c in [(0, x) for x in COUNTRIES] if c[1] in latest}
+            k["series"] = {c[1]: series.get(c[1], {}) for c in COUNTRIES}
+            print(f"[KAOPEN] {xls.name} 版本 {k['version_year']} | {k['countries']} 国 | 8 国覆盖 {len(k['latest'])}"
+                  + ("（沿用已落盘版本）" if k["from_cache"] else ""))
+        except Exception as e:  # noqa: BLE001
+            k["errors"].append({"file": xls.name, "error": f"{type(e).__name__}: {e}"})
+
     dest = DATA / f"risk_sources_{TODAY}.json"
     dest.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"\n写入 {dest}")
     print(f"WB latest {len(out['worldbank']['latest'])} 条 / 序列指标 {len(out['worldbank']['series'])} 个")
     print(f"OS 数据集 {len(out['opensanctions']['datasets'])} 个 / delta {bool(out['opensanctions']['delta'])}")
     print(f"商务部公告 {out['mofcom'].get('announcement_count', 0)} 条")
+    print(f"KAOPEN 版本 {out['kaopen'].get('version_year')} | 8 国覆盖 {len(out['kaopen'].get('latest', {}))}")
     print(f"错误合计 {len(out['worldbank']['errors']) + len(out['opensanctions']['errors']) + len(out['mofcom']['errors'])}")
     return 0
 

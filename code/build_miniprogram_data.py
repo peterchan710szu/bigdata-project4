@@ -36,11 +36,11 @@ GEO = {
 }
 
 HINT = {
-    "贸易合规": "公告中该国被提到越多 → 摩擦线索越密集 → 分越高",
+    "贸易合规": "公告结构化加权指数越高（措施越多、越近落地、越新）→ 分越高",
     "地缘政治合规": "三大制裁清单按国目标数越多 → 暴露越高 → 分越高",
-    "合同法务": "开办企业天数越长 → 制度摩擦越大 → 分越高",
+    "合同法务": "法治指数越高 → 合同履行越有保障 → 分反而越低",
     "物流航运合规": "LPI 越高越顺畅（负向已翻转）→ 分反而越低",
-    "资本流动及结算": "FDI/GDP 越大 → 资本敞口越大 → 分越高",
+    "资本流动及结算": "资本账户越开放 → 结算摩擦越小 → 分反而越低",
 }
 
 countries = []
@@ -57,6 +57,7 @@ for c in D["countries"]:
 
 cells = [dict(iso3=x["iso3"], name=x["name"], dim=x["dim"], metric=x["metric"],
               value=x["value"], unit=x["unit"], lo=x["lo"], hi=x["hi"],
+              transform=x.get("transform"), tvalue=x.get("tvalue"), tlo=x.get("tlo"), thi=x.get("thi"),
               direction=x["direction"], score=x["score"], source=x["source"],
               license=x["license"], freq=x["freq"], period=x["period"],
               date=x["date"], grade=x["grade"])
@@ -106,6 +107,9 @@ payload = dict(
         na=meta.get("na", 0), keys=meta.get("key_count", 0),
         replay_days=meta.get("replay_days", 0),
         jump_date=jump.get("date", ""), jump_delta=jump.get("max_delta", 0),
+        model_version=D.get("struct", {}).get("model_version", ""),
+        zero_note=meta.get("zero_note", ""),
+        ann_total=meta.get("ann_total", 0), types=meta.get("types", {}),
         generated=datetime.now().strftime("%Y-%m-%d %H:%M"),
         last_update=last_update,
     ),

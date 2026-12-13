@@ -9,8 +9,10 @@ Page({
         fetch_stamp_short: String(D.meta.fetch_stamp || '').slice(0, 10),
         scored: D.meta.scored || 0,
         keys: D.meta.keys || 0,
-        jump_date: D.meta.jump_date || '2026-10-08',
+        jump_date: D.meta.jump_date || '',
         jump_delta: D.meta.jump_delta || 0,
+        model_version: D.meta.model_version || '',
+        zero_note: D.meta.zero_note || '',
       },
     })
   },

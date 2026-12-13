@@ -133,6 +133,7 @@ def payload():
             unit=r[6], date=r[8], source=r[9], license=r[10], freq=r[11],
             lo=r[12], hi=r[13], direction=r[14], norm=r[15], score=r[17],
             grade=r[18], note=r[20],
+            transform=r[21], tvalue=r[22], tlo=r[23], thi=r[24],
         ))
     assert len(cells) == 40
 
@@ -155,7 +156,7 @@ def payload():
     for d in rep.get("announcement_replay", []):
         replay.append(dict(date=d["date"], new=d["new_announcements"],
                            scores=d.get("scores", {}),
-                           hits=d.get("cumulative_country_hits", {})))
+                           index=d.get("cumulative_index", {})))
 
     # ── 扩展观察层：官方清单按国计数（线索级，不参与 0–100 评分）──────────
     wl_files = sorted(DATA.glob("watchlist_*.json"))
@@ -167,7 +168,7 @@ def payload():
         exclusions=wl.get("exclusions", {}), notes=wl.get("notes", []),
     ) if wl else {})
 
-    # ── 刷新 feed：真实快照的 148 个键，供前端逐键 diff ──────────────────
+    # ── 刷新 feed：真实快照的全部键，供前端逐键 diff ──────────────────
     snap_files = sorted((DATA / "snapshots").glob("*.json"))
     snap = json.loads(snap_files[-1].read_text(encoding="utf-8")) if snap_files else {}
     generated_at = chg.get("created_at", "")
@@ -190,30 +191,36 @@ def payload():
         last_update=last_update,
     )
 
-    # ── 临时事件：两条真实公告（一条引起跳变、一条不引起，均非模拟）──────
-    by_date = {d["date"]: d for d in rep.get("announcement_replay", [])}
+    # ── 临时事件：两个真实日期（分数变化最大的一天、新增公告但分数未变的一天；均为历史重放）──
     events = []
-    for date, label in (("2026-10-08", "巴西 3 条反倾销公告"),
-                        ("2026-11-06", "第 56 / 57 号公告（标题不含 8 国中文名）")):
-        d = by_date.get(date)
-        if not d:
-            continue
-        delta = d.get("score_delta_vs_prev", {}) or {}
-        events.append(dict(
-            date=date, title=label, new=d.get("new_announcements", 0),
+
+    def _event(d, title):
+        delta = d.get("score_delta_vs_prev") or {}
+        changed = {k: v for k, v in delta.items() if v}
+        top = max(changed, key=lambda k: abs(changed[k])) if changed else ""
+        return dict(
+            date=d["date"], title=title, new=d.get("new_announcements", 0),
             titles=d.get("new_titles", [])[:3], scores=d.get("scores", {}),
-            delta=delta, max_delta=max(delta.values()) if delta else 0,
-            changed=sum(1 for v in delta.values() if v), note=d.get("note", ""),
-        ))
+            delta=delta, max_delta=round(max((abs(v) for v in delta.values()), default=0), 1),
+            changed=len(changed), top=top,
+            top_delta=round(delta.get(top, 0), 1) if top else 0, note=d.get("note", ""),
+        )
+
+    if jump:
+        events.append(_event(jump, "结构化加权后分数变化最大的一天"))
+    for d in reversed(rep.get("announcement_replay", []) or []):
+        if d.get("comparable", True) and d.get("score_delta_vs_prev") and not any(d["score_delta_vs_prev"].values()):
+            events.append(_event(d, "新增公告但分数未变的一天"))
+            break
 
     # ── 在线实时校验：World Bank keyless API（响应头 Access-Control-Allow-Origin: *）─
     iso_all = ";".join(c["iso3"] for c in countries)
     wb_tpl = ("https://api.worldbank.org/v2/country/{iso}/indicator/{ind}"
-              "?format=json&per_page=200&date=2015:2025")
+              "?format=json&per_page=200&date=2015:2026")
     online_checks = [
-        dict(key="contract", label="World Bank · 开办企业所需天数",
-             indicator="IC.FRM.DURS", dim="合同法务",
-             url=wb_tpl.format(iso=iso_all, ind="IC.FRM.DURS")),
+        dict(key="contract", label="World Bank · 法治指数（WGI Rule of Law）",
+             indicator="GOV_WGI_RL.EST", dim="合同法务",
+             url=wb_tpl.format(iso=iso_all, ind="GOV_WGI_RL.EST")),
         dict(key="logistics", label="World Bank · 物流绩效指数 LPI",
              indicator="LP.LPI.OVRL.XQ", dim="物流航运合规",
              url=wb_tpl.format(iso=iso_all, ind="LP.LPI.OVRL.XQ")),
@@ -234,11 +241,11 @@ def payload():
             last_update=last_update, watch_count=len(watch),
         ),
         dim_desc={
-            "贸易合规": "商务部贸易救济局公告标题中该国中文名命中次数（越大越不利）",
+            "贸易合规": "商务部贸易救济局公告结构化加权指数（措施类型 × 进展阶段 × 措施方向 × 时间衰减；越大越不利）",
             "地缘政治合规": "OpenSanctions 三大清单按国制裁目标数（越大越不利）",
-            "合同法务": "World Bank 开办企业所需天数（越大越不利）",
+            "合同法务": "World Bank 法治指数（越高越有利，已翻转）",
             "物流航运合规": "World Bank 物流绩效指数 LPI（越高越顺畅，已翻转）",
-            "资本流动及结算": "World Bank 外商直接投资占 GDP 比重（资本敞口代理）",
+            "资本流动及结算": "Chinn-Ito 资本账户开放度指数（越开放越有利，已翻转）",
         },
     )
 

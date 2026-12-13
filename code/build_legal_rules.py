@@ -125,6 +125,7 @@ IND_DIM = {
     "NE.TRD.GNFS.ZS": "贸易合规", "IC.FRM.DURS": "合同法务",
     "LP.LPI.OVRL.XQ": "物流航运合规", "LP.LPI.CUST.XQ": "物流航运合规",
     "BX.KLT.DINV.WD.GD.ZS": "资本流动及结算",
+    "GOV_WGI_RL.EST": "合同法务",
 }
 for code, meta in (wb.get("indicators") or {}).items():
     add(
@@ -137,13 +138,26 @@ for code, meta in (wb.get("indicators") or {}).items():
              "口径与权重由本人定稿（见 04-口径与方向决策说明.md）。",
     )
 
+# ── 5b. Chinn-Ito 资本账户开放度（v2.0 口径，按国数值） ──
+KA_META = SRC.get("kaopen") or {}
+for iso3, rec in sorted((KA_META.get("latest") or {}).items()):
+    zh = next((c["name_zh"] for c in SRC.get("countries", []) if c["iso3"] == iso3), iso3)
+    add(
+        kind="指标·国别数值", country=zh, iso3=iso3, dimension="资本流动及结算",
+        title=f"{zh}：资本账户开放度指数 {rec.get('value')}（{rec.get('year')} 年）",
+        date=str(KA_META.get("version_year", "")),
+        source="Chinn-Ito 官网数据集（Hiro Ito 维护，年度；引用 Chinn & Ito 2006）",
+        url=KA_META.get("page_url", "https://web.pdx.edu/~ito/Chinn-Ito_website.htm"),
+        note="数值越高表示资本账户越开放；v2.0 口径按负向计分。学术公开数据集，非商业教学用途。",
+    )
+
 NOT_COVERED = [
     dict(name="知识产权 / 技术出口管制", basis="课堂口述 P22：知识产权、技术出口属出口管制外延",
          status="框架扩展位，未纳入本批 40 行评分，不填造数据"),
     dict(name="数字服务 / AI 出口管制", basis="课堂口述 P22：数字服务、AI 相关出口管制",
          status="框架扩展位，未纳入本批 40 行评分，不填造数据"),
     dict(name="投资审查 / 海外资产管理", basis="课堂口述 P22–P23：投资合规、海外资产",
-         status="框架扩展位；本批仅有 FDI/GDP 宏观敞口作弱代理，不含审查规则"),
+         status="框架扩展位；本批仅有资本账户开放度作制度环境代理，不含审查规则"),
     dict(name="海外劳工 / 当地用工", basis="课堂口述 P23：海外工厂的劳工合规",
          status="框架扩展位，未纳入本批 40 行评分，不填造数据"),
     dict(name="环境保护 / 当地环保合规", basis="课堂口述 P23：环境保障合规",
@@ -162,6 +176,10 @@ SOURCES = [
          license="CC BY-NC 4.0 · 限本课程非商业用途 · 须署名",
          url="https://data.opensanctions.org/datasets/latest/index.json",
          count=sum(1 for r in rules if r["kind"].startswith("清单"))),
+    dict(id="kaopen", name="Chinn-Ito 资本账户开放度", kind="学术数据集", freq="年度",
+         license="学术公开数据集 · 注明引用 Chinn & Ito (2006) · 非商业教学用途",
+         url=KA_META.get("page_url", "https://web.pdx.edu/~ito/Chinn-Ito_website.htm"),
+         count=sum(1 for r in rules if r["kind"] == "指标·国别数值")),
     dict(id="worldbank", name="World Bank Open Data API", kind="宏观指标口径", freq="随 API 更新",
          license="World Bank 开放数据 · 免费 · 须署名",
          url="https://api.worldbank.org/v2/",

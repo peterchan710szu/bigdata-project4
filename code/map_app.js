@@ -224,7 +224,7 @@ function drawRadar(){
       data:[{ value:vals.map(v=>v===null?0:v), name:c.name,
         itemStyle:{color:'#b0392f'}, areaStyle:{color:'rgba(176,57,47,.18)'} }] }]
   },true);
-  let h='<b>逐维复算（与台账 F→R 列一致）</b>';
+  let h='<b>逐维复算（与台账 F→Y 列一致）</b>';
   if(state.demo) h+='<div class="demo-inline">演示态：当前为 <b>'+state.demo.date+
     '</b> 真实公告的累积重放分数（截至该日口径）；下方复算过程仍是台账全量口径，两者不可混用。</div>';
   D.dimensions.forEach((d,i)=>{
@@ -232,7 +232,9 @@ function drawRadar(){
     if(!cell) return;
     const s=vals[i];
     h+='<div class="formula">'+d+'　'+(D.dim_desc[d]||'')+'\n'+
-       '原始值 '+fmt(cell.value)+' '+(cell.unit||'')+' ｜ 同维 min '+fmt(cell.lo)+' / max '+fmt(cell.hi)+'\n'+
+       '原始值 '+fmt(cell.value)+' '+(cell.unit||'')+
+       (cell.transform&&cell.transform!=='无'?' ｜ 变换 '+cell.transform+' = '+fmt(cell.tvalue):'')+
+       ' ｜ 变换后同维 min '+fmt(cell.tlo)+' / max '+fmt(cell.thi)+'\n'+
        '归一化 '+fmt(cell.norm)+' ｜ 方向 '+(cell.direction||'')+' → 得分 '+
        (typeof s==='number'? '<b>'+s.toFixed(1)+' 分</b>':'<b>NA</b>')+
        '\n来源 '+(cell.source||'')+' ｜ 数据日期 '+(cell.date||'')+' ｜ 更新 '+(cell.freq||'')+'</div>';
@@ -345,16 +347,16 @@ function notesHtml(modal){
   const m=D.meta;
   let h='<h4>数据概况</h4><ul>'+
     '<li>台账 <b>40 行</b>（8 国 × 5 维）：<span class="tag ok">有分数 '+m.scored+'</span>'+
-    '<span class="tag warn">NA '+m.na+'</span>（阿联酋 × 合同法务，World Bank 无该指标值，不填 0）</li>'+
+    '<span class="tag warn">NA '+m.na+'</span>'+(m.na?'（该国无该指标值，不填 0）':'（8 国 × 5 维均有真实数据）')+'</li>'+
     '<li>扩展观察层 <b>'+m.watch_count+' 国</b>官方清单线索（计数，非评分），与 40 行台账严格隔离</li>'+
     '<li>快照 <b>'+m.keys+'</b> 个键 · 公告按日重放 <b>'+m.replay_days+'</b> 个日期 · 抓取时间 <code>'+m.fetch+'</code></li>'+
-    '<li>真实跳变案例：<b>'+m.jump_date+'</b> 巴西 3 条反倾销公告 → 分数 <b>+'+m.jump_delta+'</b>（同一口径重算，非模拟）</li></ul>';
+    '<li>真实跳变案例：<b>'+m.jump_date+'</b> 新增公告后最大分数变化 <b>'+m.jump_delta+'</b> 分（同一口径重算，非模拟）</li></ul>';
   h+='<h4>五个维度的数据来源与可信度</h4><ul>'+
-    '<li><b>贸易合规</b>：商务部贸易救济局公告标题国名命中（B 级，仅首页样本，非全量公告库）</li>'+
+    '<li><b>贸易合规</b>：商务部贸易救济局公告结构化加权指数（B+ 级，仅首页样本，非全量公告库）</li>'+
     '<li><b>地缘政治合规</b>：OpenSanctions 官方 statistics.json 按国制裁目标数（A 级，每日更新＋官方 delta）</li>'+
-    '<li><b>合同法务</b>：World Bank 开办企业所需天数（A− 级，制度摩擦代理）</li>'+
+    '<li><b>合同法务</b>：World Bank 法治指数（A− 级，年度数据，国别制度环境代理）</li>'+
     '<li><b>物流航运合规</b>：World Bank 物流绩效指数 LPI（A 级，2022 版有滞后；方向为负向）</li>'+
-    '<li><b>资本流动及结算</b>：World Bank FDI/GDP（B− 级，语义最弱，是资本敞口不是管制强度）</li></ul>';
+    '<li><b>资本流动及结算</b>：Chinn-Ito 资本账户开放度（B+ 级，年度数据，同档国家会同分）</li></ul>';
   h+='<h4>扩展观察层（回答「灰色 / NA 国家是否就没风险」）</h4><ul>'+
     '<li>8 国 × 5 维评分口径<b>不变</b>；另取同一批已实抓的 OpenSanctions 官方全量按国计数，选 24 个主权国家进入观察名单</li>'+
     '<li>观察层是<b>官方清单目标数（计数）</b>，不是 0–100 分：不归一化、不设权重、不算综合分、不进台账；'+
@@ -366,15 +368,15 @@ function notesHtml(modal){
     '<li><b>刷新数据</b>：并行请求 2 个 World Bank keyless 公开 API（响应头 '+
     '<code>Access-Control-Allow-Origin: *</code>），如实显示 HTTP 状态、耗时、源 <code>lastupdated</code>、'+
     '返回记录数、与台账基准值的数值差异</li>'+
-    '<li>同时读取 <code>web/data/live-feed.json</code>（由 <code>build_map.py</code> 从真实 148 键快照写出）'+
+    '<li>同时读取 <code>web/data/live-feed.json</code>（由 <code>build_map.py</code> 从真实快照写出）'+
     '与页面内嵌快照<b>逐键 diff</b>；<code>file://</code> 下不请求本地 JSON，降级为内嵌快照并如实标注</li>'+
     '<li>「上次更新时间」初值为真实快照生成时间，刷新后改为本机当前时间并写入 localStorage；日志保留最近 6 条</li>'+
-    '<li><b>临时事件验证</b>：两条真实公告（2026-10-08 巴西 3 条 → 分数 +42.9；'+
-    '2026-11-06 第 56/57 号 → 分数不变）可注入重放，验证「事件 → 刷新 → 分数变化 → 时间戳」链路；'+
+    '<li><b>临时事件验证</b>：两个真实日期的公告重放（'+(D.events||[]).map(function(e){return e.date+' 最大变化 '+e.max_delta+' 分';}).join('；')+
+    '）可注入重放，验证「事件 → 刷新 → 分数变化 → 时间戳」链路；'+
     '明确标注为历史重放，<b>不是实时新事件</b></li>'+
     '<li>网络不可达时<b>如实显示离线</b>，不伪造成功；生产环境由 <code>snapshot_pipeline.py</code> 定时重抓并重建 feed</li></ul>';
   h+='<h4>已知数据边界</h4><ul>'+
-    '<li><span class="tag err">已下架</span>World Bank WGI 六项治理指标已从标准 API 下架，未采用推测值填充</li>'+
+    '<li><span class="tag warn">低频</span>法治指数、LPI、资本账户开放度为年度数据，更新频率低于公告与制裁清单</li>'+
     '<li><span class="tag warn">限流</span>GDELT DOC 2.0 复测持续 429，只能服务端低频抓取并缓存，未接入实时调用</li>'+
     '<li><span class="tag warn">需 key</span>WTO API 需注册 key，本项目改用可免 key 的公开源</li>'+
     '<li>所有代理变量都不是法律风险的直接度量，结论只作相对排序，不得外推为法律判断或对外评级</li></ul>';
@@ -396,7 +398,7 @@ function drawNotes(){
   $('noteBody').innerHTML=notesHtml(false);
   $('modalBody').innerHTML=notesHtml(true);
   $('anomaly').innerHTML='<b>已知数据边界：</b>阿联酋 × 合同法务为 NA（无数据，≠ 0 分，≠ 无风险）；'+
-    'GDELT 429 限流、WGI 六项已下架、贸易合规仅商务部首页样本。'+
+    'GDELT 429 限流、法治指数 / LPI / 资本账户开放度为年度数据、贸易合规仅商务部首页样本。'+
     '<b>灰色国家不等于无风险</b>：切到「扩展观察层」可看 24 国官方清单线索（计数，非评分）。'+
     '以上均在「数据说明」与报告「局限与稳健性」中如实列明，未用推测值填充。';
 }
@@ -504,17 +506,17 @@ async function doRefresh(){
 
 /* ---------- 临时事件验证（真实公告历史重放） ---------- */
 function eventHtml(){
-  let h='<p class="evtip">下面两条都是 <b>真实抓取</b> 的商务部贸易救济局公告，按发布日期做历史重放，'+
+  let h='<p class="evtip">下面 '+(D.events||[]).length+' 个日期都来自 <b>真实抓取</b> 的商务部贸易救济局公告，按发布日期做历史重放，'+
     '用于验证「临时事件 → 点击验证 → 分数变化 → 上次更新时间刷新」这条链路。'+
     '它们<b>不是实时新事件</b>；重放分数为「截至该日累积公告」口径，与台账全量口径不同，不得混用。</p>';
   D.events.forEach((e,i)=>{
     h+='<div class="evcard"><div class="evhead"><b>'+e.date+' · '+e.title+'</b>'+
-      '<span class="badge">'+(e.changed? '分数变化 '+e.changed+' 国 · 最大 +'+e.max_delta : '分数未变化（诚实负例）')+
+      '<span class="badge">'+(e.changed? '分数变化 '+e.changed+' 国 · 最大变化 '+e.max_delta+' 分' : '分数未变化（并非每次更新都触发跳变）')+
       '</span></div><ul>'+e.titles.map(t=>'<li>'+t+'</li>').join('')+'</ul>'+
       '<p style="font-size:11.5px;color:#637083;line-height:1.7;margin:6px 0">'+
       (e.changed
-        ? '新增 '+e.new+' 条公告；按同一归一化口径重算，巴西「贸易合规」相对前一日 0 → '+e.max_delta+' 分。'
-        : '新增 '+e.new+' 条公告，逐键 diff 有新增键，但标题不含 8 国中文名，分数不变——说明变更检测不会凭空造出波动。')+
+        ? '新增 '+e.new+' 条公告；公告结构化加权后按同一口径重算，'+e.top+'「贸易合规」相对前一日变化 '+e.top_delta+' 分。'
+        : '新增 '+e.new+' 条公告，变更检测检出新增条目，但各国相对分数未变——说明变更检测不会凭空造出波动。')+
       '</p><button class="ghost evbtn" data-i="'+i+'">注入并刷新 →</button></div>';
   });
   h+='<p class="evtip">注入后自动切回「评分图层 · 贸易合规」显示重放分数，顶部出现演示态提示条，'+

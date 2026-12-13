@@ -86,7 +86,8 @@ with tempfile.TemporaryDirectory() as td:
     exp_overall = f"{float(payload['firm_profiles'][f0]['overall']):.1f}"
     cell = web_map[("VNM", "贸易合规")]
     exp_calc = f"{float(cell['score']):.1f}"
-    exp_formula = f"({cell['value']} − {cell['lo']}) / ({cell['hi']} − {cell['lo']})"
+    r4 = lambda v: "%g" % round(float(v), 4)  # noqa: E731  与页面 fnum() 的显示规则一致
+    exp_formula = f"({r4(cell['tvalue'])} − {r4(cell['tlo'])}) / ({r4(cell['thi'])} − {r4(cell['tlo'])})"
 
     runtime = r"""
 const els = {}, inputs = [];

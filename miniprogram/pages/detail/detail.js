@@ -33,11 +33,15 @@ Page({
       const x = CM[iso + '|' + dim]
       const v = c.scores[dim]
       let calc = ''
-      if (x && typeof x.value === 'number' && typeof x.lo === 'number' && x.hi !== x.lo) {
-        const n = (x.value - x.lo) / (x.hi - x.lo)
+      if (x && typeof x.tvalue === 'number' && typeof x.tlo === 'number' && x.thi !== x.tlo) {
+        const t = x.tvalue
+        const lo = x.tlo
+        const hi = x.thi
+        const n = (t - lo) / (hi - lo)
         calc = '原始值 x = ' + x.value + ' ' + (x.unit || '') + '（' + x.metric + '）\n'
-          + '本批 min = ' + x.lo + '；max = ' + x.hi + '（同维度 8 国真实数据）\n'
-          + '归一化 = (' + x.value + ' − ' + x.lo + ') / (' + x.hi + ' − ' + x.lo + ') = ' + n.toFixed(4) + '\n'
+          + '极端值变换：' + (x.transform && x.transform !== '无' ? x.transform + ' = ' + t.toFixed(4) : '无') + '\n'
+          + '变换后本批 min = ' + lo.toFixed(4) + '；max = ' + hi.toFixed(4) + '（同维度 8 国真实数据）\n'
+          + '归一化 = (' + t.toFixed(4) + ' − ' + lo.toFixed(4) + ') / (' + hi.toFixed(4) + ' − ' + lo.toFixed(4) + ') = ' + n.toFixed(4) + '\n'
           + '方向 ' + x.direction + '：' + (x.direction === '负向' ? '翻转 → 1 − ' + n.toFixed(4) + ' = ' + (1 - n).toFixed(4) : '不翻转') + '\n'
           + '× 100 → ' + fmt(v) + ' 分（与台账 R 列一致）\n'
           + '来源：' + x.source + '\n许可：' + x.license + '\n更新：' + x.freq + '｜数据：' + x.period + '｜等级：' + x.grade

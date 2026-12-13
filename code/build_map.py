@@ -8,7 +8,7 @@ ECharts + 本地合规 GeoJSON + visualMap 连续色阶 + 双地图对比 + 统�
 
 增量（本轮）：
 - 扩展观察层：24 国官方清单按国计数线索（非评分、不进台账），回答「灰色 / NA 国家是否就没风险」；
-- 刷新按钮 + 「上次更新时间」：真实请求 World Bank keyless API、148 键快照逐键 diff、
+- 刷新按钮 + 「上次更新时间」：真实请求 World Bank keyless API、快照逐键 diff、
   时间戳持久化与刷新日志；临时事件验证用真实公告历史重放，链路可验证、离线如实降级。
 
 合规：中国大陆/台湾省/港澳/南海诸岛与九段线来自阿里云 DataV.GeoAtlas（源自高德，白名单），
@@ -210,7 +210,7 @@ __ASSETS__
     <button class="ghost" id="btnEvents">临时事件验证</button>
   </div>
 </div>
-<div class="rb-result" id="refreshResult">点击「刷新数据」将并行校验 2 个公开源（显示 HTTP 状态、源更新时间、与台账的数值差异）并对 148 键快照逐键 diff；结果与本机时间会写在这里。</div>
+<div class="rb-result" id="refreshResult">点击「刷新数据」将并行校验 2 个公开源（显示 HTTP 状态、源更新时间、与台账的数值差异）并对快照逐键 diff；结果与本机时间会写在这里。</div>
 <div class="refresh-log" id="refreshLog" hidden></div>
 <div class="demobar" id="demoBar" hidden>
   <span><b>演示态 · 历史重放</b>　<span id="demoDesc"></span></span>
@@ -292,8 +292,8 @@ __ASSETS__
       <div class="chart sm" id="trend"></div>
       <div class="note" style="border-top:1px solid var(--line)">
         折线使用同一批<b>真实抓取</b>的商务部公告按发布日期逐日累积重算，非模拟数据。
-        点击上方国家标签可增删曲线；<b>并非每次更新都会引起分数变化</b>——2026-11-06 新增的
-        第 56/57 号公告标题不含 8 国中文名，分数未变，这一观察已写入报告「局限与稳健性」。
+        公告先结构化（措施类型 × 进展阶段 × 措施方向 × 时间衰减）再加权，点击上方国家标签可增删曲线；
+        <b>并非每次更新都会引起分数变化</b>，具体日期与数值见「数据质量与口径说明」及 <code>data/CHANGELOG.md</code>。
       </div>
     </article>
   </section>
@@ -350,7 +350,7 @@ def main():
             .replace("__JS__", BOUNDARY_JS + "\n" + JS.replace("</script", "<\\/script")))
     OUT.write_text(page, encoding="utf-8")
 
-    # 在线刷新用的 feed：与页面内嵌的同为一份真实 148 键快照，供逐键 diff 校验
+    # 在线刷新用的 feed：与页面内嵌的同为一份真实快照，供逐键 diff 校验
     feed_out = ROOT / "web" / "data" / "live-feed.json"
     feed_out.parent.mkdir(parents=True, exist_ok=True)
     feed_out.write_text(json.dumps(P["feed"], ensure_ascii=False, indent=2), encoding="utf-8")

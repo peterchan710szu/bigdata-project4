@@ -9,7 +9,7 @@
    与人可读的 CHANGELOG.md。首跑只建立基线。
 3. 历史重放（replay）：用同一批真实数据里已存在的时间维度，重建「数据变了 →
    分数变了」的证据：
-   - 商务部公告按发布日期累积，展示某日新增公告带来的国名命中与分数变化；
+   - 商务部公告按发布日期累积并结构化（v2.0），展示某日新增公告带来的贸易合规指数与分数变化；
    - World Bank 年度序列，展示同一指标不同年份的分数变化；
    - OpenSanctions 官方 delta 的 ADD/DEL/MOD 计数。
    输出 replay_evidence.json 供 build_ledger.py 生成「60 自动更新证据」工作表。
@@ -24,6 +24,9 @@ import json
 import re
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import scoring_model as sm  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -65,6 +68,9 @@ def flatten(src: dict) -> dict:
         flat[f"mofcom/keyword/{k}"] = v
     for k, v in (src["mofcom"].get("country_hits") or {}).items():
         flat[f"mofcom/hit/{k}"] = v
+    # v2.0：Chinn-Ito 资本账户开放度（年度；数值变化才是业务数据变化）
+    for iso3, rec in (src.get("kaopen") or {}).get("latest", {}).items():
+        flat[f"kaopen/value/{iso3}"] = rec["value"]
     for a in src["mofcom"].get("announcements", []):
         # 只存编号/日期/标题，不含个人信息
         flat[f"mofcom/announcement/{a['key']}"] = f"{a.get('date','')}|{a.get('title','')}"
@@ -81,71 +87,81 @@ def diff_flat(old: dict, new: dict) -> dict:
     return {"added": added, "removed": removed, "changed": changed}
 
 
+JUMP_MIN_INDEX = 5.0   # 跳变案例只在累计指数达到一定规模后选取，排除样本极少的早期日期
+
+
 def replay(src: dict) -> dict:
     """用真实数据里已有的时间维度重建「更新 → 分数变化」证据"""
     countries = [(c["name_zh"], c["iso3"]) for c in src["countries"]]
     anns = [a for a in src["mofcom"].get("announcements", []) if a.get("date")]
     anns.sort(key=lambda a: (a["date"], a["key"]))
 
-    # ① 公告按日累积：统计标题里的国名命中，并用与台账一致的归一化算分（台账口径）
-    daily, cum = [], {n: 0 for n, _ in countries}
+    # ① 公告按日累积（v2.0：先结构化，再按「类型 × 阶段 × 方向 × 时间衰减」加权求和）
+    countries = [(c["name_zh"], c["iso3"]) for c in src["countries"]]
+    iso_list = [i for _n, i in countries]
+    anns = [a for a in src["mofcom"].get("announcements", []) if a.get("date")]
+    daily, jump_example = [], None
     dates = sorted({a["date"] for a in anns})
-    prev_scores, jump_example = None, None
-    ann_count_so_far = 0
+    prev_scores, prev_comparable = None, False
     for d in dates:
         todays = [a for a in anns if a["date"] == d]
-        ann_count_so_far += len(todays)
-        for a in todays:
-            for n, _ in countries:
-                cum[n] += len(re.findall(n, a["title"]))
-        vals = list(cum.values())
-        lo, hi = (min(vals), max(vals)) if vals else (0, 0)
-        scores = {}
-        for n, _ in countries:
-            norm = 0.0 if hi == lo else max(0.0, min(1.0, (cum[n] - lo) / (hi - lo)))
-            scores[n] = round(norm * 100, 1)
+        upto = [a for a in anns if a["date"] <= d]
+        idx, _evs = sm.trade_index(upto, iso_list, asof=d)
+        tv = {n: sm.transform(idx[i], "log1p") for n, i in countries}
+        lo, hi = min(tv.values()), max(tv.values())
+        # 各国指数完全相同（如早期都为 0）时 0-100 相对分无法比较，记 0 分参与逐日比较，并如实标注
+        scores = ({n: (sm.normalize(tv[n], lo, hi, "正向")[1] if hi > lo else 0.0) for n in tv}
+                  if tv else {})
+        flat_day = bool(tv) and hi == lo
         deltas = ({n: round(scores[n] - prev_scores[n], 1) for n, _ in countries}
                   if prev_scores else {})
         magnitude = max((abs(v) for v in deltas.values()), default=0.0)
-        hits_so_far = sum(cum.values())
-        if magnitude > 0 and hits_so_far >= 10 and (jump_example is None or magnitude > jump_example["max_delta"]):
+        index_total = sum(idx.values())
+        # 只在「当日与上一日都可比较」且累计指数达到一定规模后，才把当日作为「分数跳变案例」
+        if (magnitude > 0 and index_total >= JUMP_MIN_INDEX and prev_comparable and not flat_day
+                and (jump_example is None or magnitude > jump_example["max_delta"])):
             jump_example = {
                 "date": d, "new_announcements": len(todays),
-                "announcements_so_far": ann_count_so_far,
-                "country_hits_so_far": hits_so_far,
+                "announcements_so_far": len(upto),
+                "index_so_far": round(index_total, 3),
                 "new_titles": [a["title"][:60] for a in todays[:4]],
+                "new_keys": [a["key"] for a in todays[:4]],
                 "score_delta": deltas, "scores": scores,
+                "index": {k: round(v, 3) for k, v in idx.items()},
                 "max_delta": round(magnitude, 1),
-                "note": "真实公告按日累积后该日分数发生变化，非模拟数据；已排除国名命中累计不足 10 次的小样本期",
+                "note": "真实公告按日累积并结构化加权后该日分数发生变化，非模拟数据；已排除各国指数相同的不可比较日期与累计指数不足 5 的样本较少日期",
             }
         daily.append({
             "date": d, "new_announcements": len(todays),
             "new_titles": [a["title"][:60] for a in todays[:4]],
-            "cumulative_country_hits": dict(cum), "scores": scores,
+            "cumulative_index": {k: round(v, 3) for k, v in idx.items()},
+            "scores": scores,
             "score_delta_vs_prev": deltas,
-            # 当日新增公告标题命中的目标国名次数：用于如实说明分数为何变 / 不变
-            "country_title_hits": sum(len(re.findall(n, a["title"])) for a in todays for n, _ in countries),
-            "note": "按公告标题国名命中累积重算，仅演示数据更新→分数跳变，非业务结论",
+            "index_total": round(index_total, 3),
+            "comparable": not flat_day,
+            "note": ("当日各国累计指数相同，0-100 相对分无法比较，记 0 分；" if flat_day else "")
+                    + "公告结构化后按类型 × 阶段 × 方向 × 时间衰减加权求和，再取对数归一化；仅演示数据更新 → 分数跳变，非业务结论",
         })
         prev_scores = scores
+        prev_comparable = not flat_day
 
-    # ② World Bank 年度序列重放：选资本流动代理指标，取 3 个有代表性的年份
-    series = src["worldbank"]["series"].get("BX.KLT.DINV.WD.GD.ZS", {})
+    # ② World Bank 年度序列重放：选合同法务的法治指数（v2.0），取 3 个有代表性的年份
+    wb_ind, wb_dir = "GOV_WGI_RL.EST", "负向"
+    series = src["worldbank"]["series"].get(wb_ind, {})
     years = ["2015", "2020", "2025"]
     wb_replay = []
     for y in years:
         vals = {i: series.get(i, {}).get(y) for _n, i in countries}
         present = [v for v in vals.values() if v is not None]
-        lo, hi = (min(present), max(present)) if present else (0, 0)
+        lo, hi = (min(present), max(present)) if present else (None, None)
         for _n, i in countries:
             v = vals.get(i)
             if v is None:
                 continue
-            norm = 0.0 if hi == lo else max(0.0, min(1.0, (v - lo) / (hi - lo)))
             wb_replay.append({
-                "year": y, "iso3": i, "indicator": "BX.KLT.DINV.WD.GD.ZS",
+                "year": y, "iso3": i, "indicator": wb_ind,
                 "value": v, "min_in_year": lo, "max_in_year": hi,
-                "score": round(norm * 100, 1),
+                "score": sm.normalize(v, lo, hi, wb_dir)[1],
             })
 
     # 用真实公告的两个相邻日期切片做一次 diff，验证变更检测能捕获新增公告
@@ -169,7 +185,7 @@ def replay(src: dict) -> dict:
         "score_jump_example": jump_example,
         "worldbank_year_replay": wb_replay,
         "opensanctions_delta": src["opensanctions"].get("delta", {}),
-        "method_note": "重放使用同一批真实抓取数据里已存在的日期/年份，不模拟、不伪造新数据；分数按台账同一归一化口径计算。",
+        "method_note": "重放使用同一批真实抓取数据里已存在的日期/年份，不模拟、不伪造新数据；分数按台账 v2.0 同一口径计算（公告结构化加权 + 取对数归一化）。",
     }
 
 
@@ -247,17 +263,16 @@ def render_changelog(snap_file: Path, prev_file: Path | None, d: dict, rep: dict
         elif any(v for v in deltas.values()):
             lines.append(f"- 最近一日新增公告后分数变化：{deltas}。")
         else:
-            if "country_title_hits" in newest:
-                reason = ("当日公告标题不含 8 个目标国中文名" if newest["country_title_hits"] == 0
-                          else "公告标题命中目标国名后各国相对排序未变")
+            if newest.get("comparable") is False:
+                reason = "当日各国累计指数相同，相对分无法比较"
             else:
-                reason = "公告未命中目标国名，或命中后相对排序未变"
+                reason = "当日公告不涉及 8 个目标市场，或加权后各国相对排序未变"
             lines.append(
                 f"- 如实记录：{newest['date']} 新增 {newest['new_announcements']} 条公告后 8 国分数未变化，"
                 f"原因是{reason}。这说明并非每次上游更新都会触发分数变动，是稳健性观察而非缺陷。"
             )
         lines.append(
-            "- 已知局限：早期日期公告样本极少，min/max 不稳定会导致分数跳变偏大；正式版应设最小样本量或固定锚点，由本人确认口径。"
+            "- 已知局限：公告只来自商务部贸易救济局首页样本，早期日期样本少；新增公告会改变本批 8 国的相对位置；分数是 8 国之间的相对分，因时间衰减，没有新增公告的日期各国分数也会小幅变化。",
         )
     jump = rep.get("score_jump_example") or {}
     if jump:
@@ -285,7 +300,7 @@ def render_changelog(snap_file: Path, prev_file: Path | None, d: dict, rep: dict
         lines += [f"- `{k}`" for k in demo["added_keys"][:10]] or ["- （无新增）"]
         lines += ["", f"> {demo['note']}", ""]
     lines += [
-        "- **World Bank 年度序列**：`BX.KLT.DINV.WD.GD.ZS` 在 2015 / 2020 / 2025 三个年份的 8 国数值与对应分数见 `replay_evidence.json`，同一国家分数随年份变化，证明「数据更新 → 分数更新」链路可跑通。",
+        "- **World Bank 年度序列**：法治指数 `GOV_WGI_RL.EST` 在 2015 / 2020 / 2025 三个年份的 8 国数值与对应分数见 `replay_evidence.json`，同一国家分数随年份变化，证明「数据更新 → 分数更新」链路可跑通。",
         "",
         "> 说明：以上重放使用同一批真实抓取数据中已存在的日期与年份，不模拟、不伪造新数据；归一化口径与台账一致。",
         "",

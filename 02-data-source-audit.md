@@ -261,3 +261,13 @@ python code/build_web.py              # 网页表格 + 选国依据引用
 python code/build_report.py           # 报告 2.2 / 2.3 / [5] 引用同步
 ```
 
+
+## 10. 阶段 3（2026-12-10）：v2.0 替换两个不可自动获取的指标
+
+| 维度 | v1.0 指标 | v2.0 指标 | 获取方式 | 覆盖 | 许可 |
+|---|---|---|---|---|---|
+| 合同法务 | World Bank `IC.FRM.DURS`（开办企业天数，7/8） | World Bank WGI 法治指数 `GOV_WGI_RL.EST` | 标准 API 自动抓取 | 8/8 | CC BY 4.0 |
+| 资本流动及结算 | World Bank FDI 净流入占 GDP 比重 | Chinn-Ito 资本账户开放度 KAOPEN（2023 版） | 每次运行从作者主页下载 `kaopen_*.xls`，失败时回退仓库内缓存文件并标注 | 8/8 | 学术公开数据集，引用 Chinn & Hiro Ito |
+
+探测过但放弃的来源：IMF DataMapper（403）、IMF AREAER SDMX（不可达）、GDELT（429 限流）。因此合同法务、物流航运合规、资本流动及结算三个维度仍为年度数据。
+v1.0 指标继续抓取并保留在原始数据中，作为对照口径，不参与 v2.0 计分。

@@ -4,11 +4,11 @@
 
 1) 内嵌评分数据 vs data/risk-score-ledger.xlsx「10 评分台账」：40 行逐格一致
 2) 观察层 vs data/watchlist_*.json：24 国三清单计数逐项一致
-3) 在线 feed vs data/snapshots/*.json：148 键逐键一致
+3) 在线 feed vs data/snapshots/*.json：逐键一致
 4) 静态合规：零外部 script/link、零 API key、无未替换占位符、无独立台湾要素
 5) JS 语法：node --check（独立源文件 + 页面内联脚本）
 6) 真实浏览器渲染与交互（Edge headless，可选）：
-   4 个 canvas / 24 行观察表 / 图层切换 / 临时事件重放 42.9 → 恢复 25.0 /
+   4 个 canvas / 24 行观察表 / 图层切换 / 临时事件重放 → 恢复台账分数 /
    刷新按钮产生时间戳、日志与在线或离线的如实结果
 
 无 node / Edge 时**如实跳过**，不伪造通过。
@@ -117,8 +117,9 @@ else:
     TEST_JS = r"""<script>
 (function(){
   const out=[]; const log=(k,v)=>out.push(k+'='+v);
+  const TOP=(window.MD.events&&window.MD.events[0]&&window.MD.events[0].top)||'巴西';
   const bra=()=>{const tr=[].slice.call(document.querySelectorAll('#rankTable tbody tr'))
-    .find(x=>x.textContent.indexOf('巴西')>=0);return tr?tr.children[3].textContent:'NA';};
+    .find(x=>x.textContent.indexOf(TOP)>=0);return tr?tr.children[3].textContent:'NA';};
   const done=()=>{const d=document.createElement('div');d.id='TEST_RESULT';
     d.textContent=out.join(' | ');document.body.appendChild(d);document.title='TEST_DONE';};
   setTimeout(function(){
@@ -176,14 +177,18 @@ else:
             expect = {"ready": "true", "canvas": "4", "watch_rows": "24",
                       "boot_hidden": "true", "watch_options": "4", "watch_b": "ofac",
                       "watch_labA": "true", "watch_labB": "true", "watch_badge": "true",
-                      "event_cards": "2", "demo_shown": "true",
+                      "event_cards": str(len(D["events"])), "demo_shown": "true",
                       "event_tag": "事件重放", "demo_hidden": "true",
                       "refresh_evidence": "true", "refresh_tag": "true"}
             bad = {k: (v, kv.get(k)) for k, v in expect.items() if kv.get(k) != v}
             assert not bad, f"交互断言失败：{bad}"
             # 重放前后的分数随每日实抓变化，改为验证「跳变 + 还原到台账」本身
-            assert kv["bra_demo"] != kv["bra_base"], "事件重放未引起分数变化"
-            assert kv["bra_base"] == f"{float(web_map[('BRA', '贸易合规')]['score']):.1f}", \
+            if D["events"] and D["events"][0]["changed"]:
+                assert kv["bra_demo"] != kv["bra_base"], "事件重放未引起分数变化"
+                top_iso = next(c["iso3"] for c in D["countries"] if c["name"] == D["events"][0]["top"])
+            else:
+                top_iso = "BRA"
+            assert kv["bra_base"] == f"{float(web_map[(top_iso, '贸易合规')]['score']):.1f}", \
                 "恢复后分数与台账不一致"
             assert int(kv["log_rows"]) >= 1, "刷新日志未写入"
             assert kv["init_time"].startswith("2026-"), "上次更新时间初值异常"
