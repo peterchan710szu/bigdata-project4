@@ -166,7 +166,7 @@ module.exports = {
    "license": "政府公开信息 · 注明来源 · 控频抓取",
    "freq": "随站点更新（每日抓取）",
    "period": "2026-12-09",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "B+"
   },
   {
@@ -188,7 +188,7 @@ module.exports = {
    "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名",
    "freq": "每日（index run_time）",
    "period": "2026-12-14",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A"
   },
   {
@@ -210,7 +210,7 @@ module.exports = {
    "license": "World Bank 开放数据 · 免费 · 须署名",
    "freq": "年度",
    "period": "2025",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A−"
   },
   {
@@ -232,7 +232,7 @@ module.exports = {
    "license": "World Bank 开放数据 · 免费 · 须署名",
    "freq": "2022 年版",
    "period": "2022",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A"
   },
   {
@@ -254,7 +254,7 @@ module.exports = {
    "license": "学术公开数据集 · 注明引用 Chinn & Ito (2006) · 非商业教学用途",
    "freq": "年度",
    "period": "2023",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "B+"
   },
   {
@@ -276,7 +276,7 @@ module.exports = {
    "license": "政府公开信息 · 注明来源 · 控频抓取",
    "freq": "随站点更新（每日抓取）",
    "period": "2026-12-09",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "B+"
   },
   {
@@ -298,7 +298,7 @@ module.exports = {
    "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名",
    "freq": "每日（index run_time）",
    "period": "2026-12-14",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A"
   },
   {
@@ -320,7 +320,7 @@ module.exports = {
    "license": "World Bank 开放数据 · 免费 · 须署名",
    "freq": "年度",
    "period": "2025",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A−"
   },
   {
@@ -342,7 +342,7 @@ module.exports = {
    "license": "World Bank 开放数据 · 免费 · 须署名",
    "freq": "2022 年版",
    "period": "2022",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A"
   },
   {
@@ -364,7 +364,7 @@ module.exports = {
    "license": "学术公开数据集 · 注明引用 Chinn & Ito (2006) · 非商业教学用途",
    "freq": "年度",
    "period": "2023",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "B+"
   },
   {
@@ -386,7 +386,7 @@ module.exports = {
    "license": "政府公开信息 · 注明来源 · 控频抓取",
    "freq": "随站点更新（每日抓取）",
    "period": "2026-12-09",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "B+"
   },
   {
@@ -408,7 +408,7 @@ module.exports = {
    "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名",
    "freq": "每日（index run_time）",
    "period": "2026-12-14",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A"
   },
   {
@@ -430,7 +430,7 @@ module.exports = {
    "license": "World Bank 开放数据 · 免费 · 须署名",
    "freq": "年度",
    "period": "2025",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A−"
   },
   {
@@ -452,7 +452,7 @@ module.exports = {
    "license": "World Bank 开放数据 · 免费 · 须署名",
    "freq": "2022 年版",
    "period": "2022",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A"
   },
   {
@@ -474,7 +474,7 @@ module.exports = {
    "license": "学术公开数据集 · 注明引用 Chinn & Ito (2006) · 非商业教学用途",
    "freq": "年度",
    "period": "2023",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "B+"
   },
   {
@@ -496,7 +496,7 @@ module.exports = {
    "license": "政府公开信息 · 注明来源 · 控频抓取",
    "freq": "随站点更新（每日抓取）",
    "period": "2026-12-09",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "B+"
   },
   {
@@ -518,7 +518,7 @@ module.exports = {
    "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名",
    "freq": "每日（index run_time）",
    "period": "2026-12-14",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A"
   },
   {
@@ -540,7 +540,7 @@ module.exports = {
    "license": "World Bank 开放数据 · 免费 · 须署名",
    "freq": "年度",
    "period": "2025",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A−"
   },
   {
@@ -562,7 +562,7 @@ module.exports = {
    "license": "World Bank 开放数据 · 免费 · 须署名",
    "freq": "2022 年版",
    "period": "2022",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A"
   },
   {
@@ -584,7 +584,7 @@ module.exports = {
    "license": "学术公开数据集 · 注明引用 Chinn & Ito (2006) · 非商业教学用途",
    "freq": "年度",
    "period": "2023",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "B+"
   },
   {
@@ -606,7 +606,7 @@ module.exports = {
    "license": "政府公开信息 · 注明来源 · 控频抓取",
    "freq": "随站点更新（每日抓取）",
    "period": "2026-12-09",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "B+"
   },
   {
@@ -628,7 +628,7 @@ module.exports = {
    "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名",
    "freq": "每日（index run_time）",
    "period": "2026-12-14",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A"
   },
   {
@@ -650,7 +650,7 @@ module.exports = {
    "license": "World Bank 开放数据 · 免费 · 须署名",
    "freq": "年度",
    "period": "2025",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A−"
   },
   {
@@ -672,7 +672,7 @@ module.exports = {
    "license": "World Bank 开放数据 · 免费 · 须署名",
    "freq": "2022 年版",
    "period": "2022",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A"
   },
   {
@@ -694,7 +694,7 @@ module.exports = {
    "license": "学术公开数据集 · 注明引用 Chinn & Ito (2006) · 非商业教学用途",
    "freq": "年度",
    "period": "2023",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "B+"
   },
   {
@@ -716,7 +716,7 @@ module.exports = {
    "license": "政府公开信息 · 注明来源 · 控频抓取",
    "freq": "随站点更新（每日抓取）",
    "period": "2026-12-09",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "B+"
   },
   {
@@ -738,7 +738,7 @@ module.exports = {
    "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名",
    "freq": "每日（index run_time）",
    "period": "2026-12-14",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A"
   },
   {
@@ -760,7 +760,7 @@ module.exports = {
    "license": "World Bank 开放数据 · 免费 · 须署名",
    "freq": "年度",
    "period": "2025",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A−"
   },
   {
@@ -782,7 +782,7 @@ module.exports = {
    "license": "World Bank 开放数据 · 免费 · 须署名",
    "freq": "2022 年版",
    "period": "2022",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A"
   },
   {
@@ -804,7 +804,7 @@ module.exports = {
    "license": "学术公开数据集 · 注明引用 Chinn & Ito (2006) · 非商业教学用途",
    "freq": "年度",
    "period": "2023",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "B+"
   },
   {
@@ -826,7 +826,7 @@ module.exports = {
    "license": "政府公开信息 · 注明来源 · 控频抓取",
    "freq": "随站点更新（每日抓取）",
    "period": "2026-12-09",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "B+"
   },
   {
@@ -848,7 +848,7 @@ module.exports = {
    "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名",
    "freq": "每日（index run_time）",
    "period": "2026-12-14",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A"
   },
   {
@@ -870,7 +870,7 @@ module.exports = {
    "license": "World Bank 开放数据 · 免费 · 须署名",
    "freq": "年度",
    "period": "2025",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A−"
   },
   {
@@ -892,7 +892,7 @@ module.exports = {
    "license": "World Bank 开放数据 · 免费 · 须署名",
    "freq": "2022 年版",
    "period": "2022",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A"
   },
   {
@@ -914,7 +914,7 @@ module.exports = {
    "license": "学术公开数据集 · 注明引用 Chinn & Ito (2006) · 非商业教学用途",
    "freq": "年度",
    "period": "2023",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "B+"
   },
   {
@@ -936,7 +936,7 @@ module.exports = {
    "license": "政府公开信息 · 注明来源 · 控频抓取",
    "freq": "随站点更新（每日抓取）",
    "period": "2026-12-09",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "B+"
   },
   {
@@ -958,7 +958,7 @@ module.exports = {
    "license": "CC BY-NC 4.0 · 限本课程非商业用途 · 须署名",
    "freq": "每日（index run_time）",
    "period": "2026-12-14",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A"
   },
   {
@@ -980,7 +980,7 @@ module.exports = {
    "license": "World Bank 开放数据 · 免费 · 须署名",
    "freq": "年度",
    "period": "2025",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A−"
   },
   {
@@ -1002,7 +1002,7 @@ module.exports = {
    "license": "World Bank 开放数据 · 免费 · 须署名",
    "freq": "2022 年版",
    "period": "2022",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "A"
   },
   {
@@ -1024,7 +1024,7 @@ module.exports = {
    "license": "学术公开数据集 · 注明引用 Chinn & Ito (2006) · 非商业教学用途",
    "freq": "年度",
    "period": "2023",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "grade": "B+"
   }
  ],
@@ -1113,7 +1113,7 @@ module.exports = {
    "ofac": 2059,
    "eu": 559,
    "total": 2660,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "kp",
@@ -1124,7 +1124,7 @@ module.exports = {
    "ofac": 422,
    "eu": 193,
    "total": 756,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "sy",
@@ -1135,7 +1135,7 @@ module.exports = {
    "ofac": 354,
    "eu": 281,
    "total": 687,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "by",
@@ -1146,7 +1146,7 @@ module.exports = {
    "ofac": 264,
    "eu": 385,
    "total": 649,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "ua",
@@ -1157,7 +1157,7 @@ module.exports = {
    "ofac": 259,
    "eu": 305,
    "total": 564,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "iq",
@@ -1168,7 +1168,7 @@ module.exports = {
    "ofac": 288,
    "eu": 102,
    "total": 491,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "pa",
@@ -1179,7 +1179,7 @@ module.exports = {
    "ofac": 458,
    "eu": 1,
    "total": 460,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "tr",
@@ -1190,7 +1190,7 @@ module.exports = {
    "ofac": 430,
    "eu": 23,
    "total": 460,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "lb",
@@ -1201,7 +1201,7 @@ module.exports = {
    "ofac": 434,
    "eu": 14,
    "total": 452,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "af",
@@ -1212,7 +1212,7 @@ module.exports = {
    "ofac": 116,
    "eu": 165,
    "total": 436,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "co",
@@ -1223,7 +1223,7 @@ module.exports = {
    "ofac": 340,
    "eu": 0,
    "total": 343,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "ve",
@@ -1234,7 +1234,7 @@ module.exports = {
    "ofac": 316,
    "eu": 27,
    "total": 343,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "gb",
@@ -1245,7 +1245,7 @@ module.exports = {
    "ofac": 243,
    "eu": 30,
    "total": 286,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "sg",
@@ -1256,7 +1256,7 @@ module.exports = {
    "ofac": 133,
    "eu": 5,
    "total": 139,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "id",
@@ -1267,7 +1267,7 @@ module.exports = {
    "ofac": 50,
    "eu": 28,
    "total": 105,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "th",
@@ -1278,7 +1278,7 @@ module.exports = {
    "ofac": 78,
    "eu": 0,
    "total": 78,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "my",
@@ -1289,7 +1289,7 @@ module.exports = {
    "ofac": 53,
    "eu": 8,
    "total": 65,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "ph",
@@ -1300,7 +1300,7 @@ module.exports = {
    "ofac": 24,
    "eu": 18,
    "total": 60,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "jp",
@@ -1311,7 +1311,7 @@ module.exports = {
    "ofac": 24,
    "eu": 1,
    "total": 25,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "sa",
@@ -1322,7 +1322,7 @@ module.exports = {
    "ofac": 77,
    "eu": 23,
    "total": 119,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "eg",
@@ -1333,7 +1333,7 @@ module.exports = {
    "ofac": 58,
    "eu": 18,
    "total": 93,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "za",
@@ -1344,7 +1344,7 @@ module.exports = {
    "ofac": 51,
    "eu": 0,
    "total": 51,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "ca",
@@ -1355,7 +1355,7 @@ module.exports = {
    "ofac": 79,
    "eu": 4,
    "total": 83,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   {
    "iso2": "au",
@@ -1366,20 +1366,20 @@ module.exports = {
    "ofac": 12,
    "eu": 2,
    "total": 14,
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   }
  ],
  "watch_meta": {
   "count": 24,
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-15",
   "statistics_regions": 199,
   "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息"
  },
  "meta": {
-  "fetch_stamp": "2026-12-14 17:20:37 +0800",
+  "fetch_stamp": "2026-12-15 00:03:40 +0800",
   "scored": 40,
   "na": 0,
-  "keys": 149,
+  "keys": 164,
   "replay_days": 48,
   "jump_date": "2026-10-30",
   "jump_delta": 41.6,
@@ -1398,7 +1398,7 @@ module.exports = {
    "反规避": 1,
    "337调查": 5
   },
-  "generated": "2026-12-14 17:22",
-  "last_update": "2026-12-14 17:22:41"
+  "generated": "2026-12-15 00:08",
+  "last_update": "2026-12-15 00:08:13"
  }
 };

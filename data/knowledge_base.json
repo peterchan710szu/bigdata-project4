@@ -1,9 +1,9 @@
 {
  "meta": {
-  "version": "kb-2026-12-14",
-  "built_at": "2026-12-14 17:22",
-  "source_file": "risk_sources_2026-12-14.json",
-  "fetch_date": "2026-12-14",
+  "version": "kb-2026-12-15",
+  "built_at": "2026-12-15 00:08",
+  "source_file": "risk_sources_2026-12-15.json",
+  "fetch_date": "2026-12-15",
   "model_version": "v2.0",
   "fields": [
    "问题",
@@ -77,11 +77,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/mgdc/zxdt/art/2026/art_4fa8d8debe134569a8d4ebb4af2bd175.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "337调查 发起/立案 未明确针对中国  美国"
   },
   {
@@ -97,11 +97,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/mgdc/zxdt/art/2026/art_92f70f7e4b644068b1cbfca9b9e4ff6b.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "337调查 发起/立案 未明确针对中国 电池 美国"
   },
   {
@@ -115,11 +115,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/myjjdc/art/2026/art_96aab5d7f0d848739b550182dca3d94a.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "程序性文件 程序性 未明确针对中国 乙叉降冰片烯 不涉及本批 8 个目标市场"
   },
   {
@@ -133,11 +133,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/myjjdc/art/2026/art_3f2f1aa2be664d78b8dee4fe43de8627.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "程序性文件 程序性 未明确针对中国 牛肉 不涉及本批 8 个目标市场"
   },
   {
@@ -153,11 +153,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/myjjdc/art/2026/art_64eeb9fe1fb948c0a3c4e326421eea08.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "反倾销 复审 中国对该市场  美国"
   },
   {
@@ -171,11 +171,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/lmdqfb/art/2026/art_cb9ac9b3aeab41c28cd293690962ab93.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "反倾销 初裁 他国对华  不涉及本批 8 个目标市场"
   },
   {
@@ -189,11 +189,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/myjjdc/art/2026/art_7eb066e22cda49a68376f9b0b38c30a7.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "程序性文件 程序性 未明确针对中国 芳纶 不涉及本批 8 个目标市场"
   },
   {
@@ -209,11 +209,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/mgdc/zxdt/art/2026/art_0d74fe03475645259ceb45bc1df3c529.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "337调查 发起/立案 未明确针对中国  美国"
   },
   {
@@ -229,11 +229,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/lmdqfb/art/2026/art_7a5a3c4e7d0c44c2978da3cbefd208cc.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "反倾销 发起/立案 他国对华 钢 钢丝 网 巴西"
   },
   {
@@ -249,11 +249,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/mgdc/zxdt/art/2026/art_cf79a6ad7a954df2a952d948f8fbae96.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "337调查 发起/立案 未明确针对中国  美国"
   },
   {
@@ -269,11 +269,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/mgdc/zxdt/art/2026/art_bf004a956ed647bab526b2d9de6fd879.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "337调查 发起/立案 未明确针对中国  美国"
   },
   {
@@ -289,11 +289,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/myjjdc/art/2026/art_5f87dbe4bd58453ab4a9d1a78def53de.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "反倾销 发起/立案 中国对该市场 芳纶 德国"
   },
   {
@@ -309,11 +309,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/myjjdc/art/2026/art_946fe34ebb45498fbce90690af16a908.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "反倾销 发起/立案 中国对该市场 乙叉降冰片烯 德国"
   },
   {
@@ -329,11 +329,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/mddq/myjjaj/art/2026/art_8324ca5d5df9457d90f6b4d803b52f68.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "反倾销 发起/立案 他国对华 木制 栅栏 美国"
   },
   {
@@ -349,11 +349,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/lmdqfb/art/2026/art_e7ef8231b781478ebed909bc60fed5dc.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "反倾销 复审 他国对华  墨西哥"
   },
   {
@@ -369,11 +369,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/lmdqfb/art/2026/art_cb7a074b3b934d628b8d8e11d5b3aba7.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "反倾销 初裁 他国对华  巴西"
   },
   {
@@ -387,11 +387,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/lmdqfb/art/2026/art_5fcdadd0673d49868ce6a9fb3d3fdf5b.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "反倾销 发起/立案 他国对华 钢铁 钢 不涉及本批 8 个目标市场"
   },
   {
@@ -407,11 +407,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/mddq/myjjaj/art/2026/art_ee51d3dd616241b8bd86224043339f1b.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "反倾销 发起/立案 他国对华  美国"
   },
   {
@@ -427,11 +427,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/mddq/myjjaj/art/2026/art_a7415e079ba44018be8981c69ed21a68.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "反倾销 发起/立案 他国对华 纸 美国"
   },
   {
@@ -445,11 +445,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/mddq/myjjaj/art/2026/art_4677d55f6c8d448ba5887f0d42812c7c.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "保障措施 不适用 未明确针对中国 铝 不涉及本批 8 个目标市场"
   },
   {
@@ -466,11 +466,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/mddq/myjjaj/art/2026/art_bcb60a49aee44735979be5e78dc157ee.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "反补贴 初裁 他国对华 压缩机 美国、越南"
   },
   {
@@ -486,11 +486,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mybldc/art/2026/art_157356aa8f6844c5a0eec765fcefb4ed.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "贸易壁垒调查 延长 未明确针对中国  美国"
   },
   {
@@ -506,11 +506,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mybldc/art/2026/art_a9e8355f3cf148eca2a0e32c0e3af70a.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "贸易壁垒调查 延长 未明确针对中国  美国"
   },
   {
@@ -524,11 +524,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mybldc/art/2026/art_839692c0d02b49cdac0717b48df85a92.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "程序性文件 程序性 未明确针对中国 打印 办公设备 不涉及本批 8 个目标市场"
   },
   {
@@ -544,11 +544,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/yfdqfb/art/2026/art_ef14e6f46de7409eb17351585b1201db.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "反倾销 发起/立案 他国对华  印度"
   },
   {
@@ -562,11 +562,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mybldc/art/2026/art_40aee10bbbef4c1a88e81e63b9a421bf.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "国家安全调查 发起/立案 未明确针对中国 打印 办公设备 不涉及本批 8 个目标市场"
   },
   {
@@ -582,11 +582,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/ozdqfb/art/2026/art_ec0186968a86475b9e0a4f25e618949d.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "反倾销 发起/立案 他国对华 醇 多元醇 德国"
   },
   {
@@ -602,11 +602,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/ozdqfb/art/2026/art_42bf746e305b4aab9e8e981bf4dbad7b.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "反倾销 发起/立案 他国对华 醇 德国"
   },
   {
@@ -622,11 +622,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/ozdqfb/art/2026/art_4a58524137d94ecaab196e4fa17c3535.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "反倾销 发起/立案 他国对华 钢 钢丝 网 德国"
   },
   {
@@ -642,11 +642,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/ozdqfb/art/2026/art_f109e3ed32b14b18b5d1a6da72e5627c.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "反倾销 初裁 他国对华  德国"
   },
   {
@@ -662,11 +662,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/ozdqfb/art/2026/art_a747bcdf1a634dea993574dadc2f9044.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "反倾销 初裁 他国对华  德国"
   },
   {
@@ -682,11 +682,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mybldc/art/2026/art_cf7b6978889b4f4694857574a305ce8b.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "程序性文件 程序性 未明确针对中国  美国"
   },
   {
@@ -702,11 +702,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/yfdqfb/art/2026/art_7e91aa678be14744b19b22666f86d36b.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "保障措施 发起/立案 未明确针对中国  印度"
   },
   {
@@ -720,11 +720,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/yfdqfb/art/2026/art_718615d475844a84a8292ba214bf1efb.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "保障措施 终裁/裁定/实施 未明确针对中国  不涉及本批 8 个目标市场"
   },
   {
@@ -738,11 +738,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/yfdqfb/art/2026/art_15bbfaf1fbee494d8e1e25d8f60f7a77.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "保障措施 终裁/裁定/实施 未明确针对中国 钢 不涉及本批 8 个目标市场"
   },
   {
@@ -758,11 +758,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/yfdqfb/art/2026/art_dc142cec63be411f908b214941e10e52.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "反规避 初裁 他国对华  越南"
   },
   {
@@ -776,11 +776,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/jlpx/art/2023/art_eb230a8783ca4afe80660660eaf724ea.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -794,11 +794,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/myjjhzjz/art/2023/art_e3d1ec6524be4169a39dfd959550e849.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -812,11 +812,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/myjjhzjz/art/2022/art_e634ae8f02c0434da4607e745e74c0c6.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -830,11 +830,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/myjjhzjz/art/2021/art_a6f77260875247a5b86230c460d5ae2a.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -850,11 +850,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/myjjhzjz/art/2021/art_5597e7da790b4b94b6c04e1466a610ac.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  越南"
   },
   {
@@ -868,11 +868,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/jlpx/art/2021/art_a1c4e7d52cc64efea3e703292b4c7955.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -886,11 +886,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/gztp/FTAmyjjtp/art/2021/art_d09f34c1aadf4edfaeea148fbfe19342.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -904,11 +904,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/gztp/FTAmyjjtp/art/2021/art_9d9e204649e347a5ba926993750f3ea6.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -922,11 +922,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/gztp/FTAmyjjtp/art/2021/art_605dfadfe949473a81b92b57a3f31663.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -940,11 +940,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/gztp/FTAmyjjtp/art/2021/art_49c80028435e4a0dbe740a137ca2caec.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -958,11 +958,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/gztp/FTAmyjjtp/art/2021/art_494087c217384686879e815cdfd99e9c.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -976,11 +976,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/myjjhzjz/art/2020/art_59b4630b773d48b8a71464677a08ea64.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -994,11 +994,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/mymcyd/xgwz/art/2020/art_d8498dc3016f43ddb0a3ad4682430c1b.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用 网 不涉及本批 8 个目标市场"
   },
   {
@@ -1012,11 +1012,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/jlpx/art/2019/art_72ec55a4428246978682bc3d24566256.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -1030,11 +1030,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/jlpx/art/2019/art_9abcef10b0204175aa447d260df62d9b.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -1048,11 +1048,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/jlpx/art/2018/art_657c42d351204e178817cc47ef924f0f.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -1066,11 +1066,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/gztp/WTOfqxfbt/zflnta/art/2011/art_0a5a0205a9384bf9885ab14fd5e2645e.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -1084,11 +1084,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/gztp/dbhqydt/dbdt/art/2015/art_6dc175aae4da4206b4b73b77e477c2f2.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -1102,11 +1102,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/gztp/dbhqydt/dbdt/art/2015/art_c3366c05646149acb28ed579501d3834.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -1120,11 +1120,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/gztp/dbhqydt/dbdt/art/2015/art_bfdc01540f7b4c248d935b99f7b81c7b.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -1138,11 +1138,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/gztp/dbhqydt/dbdt/art/2015/art_52acfe5d14254700abeaf89c70c95a46.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -1156,11 +1156,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/gztp/dbhqydt/dbdt/art/2015/art_3f6d0238a2e946f0add006ab3015a959.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -1174,11 +1174,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/gztp/WTOfqxfbt/zxaw/art/2011/art_f08faeda1d124ecfbf667637d3e5db73.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -1192,11 +1192,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/gztp/lfyblh/art/2011/art_d1e785840b5a4c228db950478a660551.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -1210,11 +1210,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/gztp/WTOfqxfbt/zflntafb/zxdegaw/art/2011/art_a6bb53dfb3a445c4a4452ded6af85d1f.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -1228,11 +1228,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/gztp/WTOfqxfbt/zflntafb/zxdegaw/art/2011/art_cf773bc371a044d5adc467cfb73d3457.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -1246,11 +1246,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/gztp/WTOfqxfbt/zflntafb/zxdegaw/art/2011/art_0fe1fbe7733d43a1907f86100600e76f.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -1266,11 +1266,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/gzdt/art/2026/art_aa8559495d66460fa25508807dbf1104.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  德国"
   },
   {
@@ -1284,11 +1284,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/tphspxw/art/2025/art_ded7b1540e8c49ae8ce99fd7887f2fa2.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "程序性文件 程序性 未明确针对中国 牛肉 不涉及本批 8 个目标市场"
   },
   {
@@ -1302,11 +1302,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/tphspxw/art/2025/art_97d7badb2cbe46f58085450fbbd461ca.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "程序性文件 程序性 未明确针对中国 猪肉 不涉及本批 8 个目标市场"
   },
   {
@@ -1320,11 +1320,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/tphspxw/art/2025/art_6985a384d7824a829881790c75e6f13b.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -1340,11 +1340,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/gzdt/art/2026/art_3c3b92c29e3e4a948a6f9bcdabf0edf2.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "其他动态 程序性 未明确针对中国  德国"
   },
   {
@@ -1360,11 +1360,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/gzdt/art/2026/art_22d466a21d3f46aa95815e67fb47a160.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "其他动态 程序性 未明确针对中国  德国"
   },
   {
@@ -1378,11 +1378,11 @@
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局首页公告",
    "source_url": "https://trb.mofcom.gov.cn/gzdt/art/2025/art_01b608a4e51e4b53aafd8c735b2b1868.html",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "制度性信息 不适用 不适用  不涉及本批 8 个目标市场"
   },
   {
@@ -1401,15 +1401,15 @@
     "RUS"
    ],
    "scope": "贸易合规",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局 trb.mofcom.gov.cn（首页公告，结构化后累积）",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "贸易合规 商务部贸易救济局结构化公告加权指数（类型 × 阶段 × 方向 × 时间衰减） 风险系数 指标 方向 归一化 随站点更新（每日抓取）"
   },
   {
@@ -1428,15 +1428,15 @@
     "RUS"
    ],
    "scope": "地缘政治合规",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "OpenSanctions statistics.json（按国 targets.countries）",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "地缘政治合规 三大制裁清单中该国相关目标数合计（UN + OFAC SDN + EU FSF） 风险系数 指标 方向 归一化 每日（index run_time）"
   },
   {
@@ -1455,15 +1455,15 @@
     "RUS"
    ],
    "scope": "合同法务",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "World Bank Open Data API（WGI）",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "合同法务 法治指数（World Bank WGI Rule of Law 估计值，GOV_WGI_RL.EST） 风险系数 指标 方向 归一化 年度"
   },
   {
@@ -1482,15 +1482,15 @@
     "RUS"
    ],
    "scope": "物流航运合规",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "World Bank Open Data API",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "物流航运合规 物流绩效指数 LPI 总体得分（LP.LPI.OVRL.XQ） 风险系数 指标 方向 归一化 2022 年版"
   },
   {
@@ -1509,15 +1509,15 @@
     "RUS"
    ],
    "scope": "资本流动及结算",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "Chinn-Ito 官网数据集（作者 Hiro Ito 维护，年度）",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "资本流动及结算 资本账户开放度指数（Chinn-Ito KAOPEN，数值越高越开放） 风险系数 指标 方向 归一化 年度"
   },
   {
@@ -1527,15 +1527,15 @@
    "answer": "一条公告的加权强度 = 措施类型权重 × 进展阶段权重 × 措施方向权重 × 时间衰减。其中措施类型权重：反倾销 为 1.0；反补贴 为 1.0；保障措施 为 1.0；反规避 为 0.9；337调查 为 0.8；国家安全调查 为 0.9；贸易壁垒调查 为 0.7；其他动态 为 0.3；程序性文件 为 0.3；制度性信息 为 0.0。适用范围：反倾销、反补贴、保障措施、反规避、337调查等。权重为执行层建议默认值，公开可查、可调整；「制度性信息」权重为 0，只进知识库、不计分。",
    "markets": [],
    "scope": "措施类型权重",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "code/scoring_model.py 权重表",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "权重 措施类型 反倾销、反补贴、保障措施、反规避、337调查等 公告结构化"
   },
   {
@@ -1545,15 +1545,15 @@
    "answer": "一条公告的加权强度 = 措施类型权重 × 进展阶段权重 × 措施方向权重 × 时间衰减。其中进展阶段权重：发起/立案 为 1.0；初裁 为 0.8；终裁/裁定/实施 为 1.2；复审 为 0.8；延长 为 0.6；程序性 为 0.3；不适用 为 0.0。适用范围：发起/立案、初裁、终裁、复审、延长等。权重为执行层建议默认值，公开可查、可调整；「制度性信息」权重为 0，只进知识库、不计分。",
    "markets": [],
    "scope": "进展阶段权重",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "code/scoring_model.py 权重表",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "权重 进展阶段 发起/立案、初裁、终裁、复审、延长等 公告结构化"
   },
   {
@@ -1563,15 +1563,15 @@
    "answer": "一条公告的加权强度 = 措施类型权重 × 进展阶段权重 × 措施方向权重 × 时间衰减。其中措施方向权重：他国对华 为 1.0；未明确针对中国 为 0.6；中国对该市场 为 0.4；不适用 为 0.0。适用范围：他国对华、未明确针对中国、中国对该市场。权重为执行层建议默认值，公开可查、可调整；「制度性信息」权重为 0，只进知识库、不计分。",
    "markets": [],
    "scope": "措施方向权重",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "code/scoring_model.py 权重表",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "权重 措施方向 他国对华、未明确针对中国、中国对该市场 公告结构化"
   },
   {
@@ -1581,15 +1581,15 @@
    "answer": "分三层。第一层（文本 → 指数）：每条公告先结构化为 措施类型 / 进展阶段 / 措施方向 / 涉及市场 / 发布日期，四个特征相乘得到加权强度，一国相关公告的加权强度求和得到贸易合规指数。第二层（指标 → 0–100 分）：计数类指标先取 log(1+x) 压缩极端值，再在同维度 8 国内做 min-max 归一化并处理方向。第三层（5 维 → 综合分）：等权综合分是五维得分平均；业务加权综合分对业务描述命中的维度取权重 1.5、其余为 1。",
    "markets": [],
    "scope": "降维 / 方法",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "code/scoring_model.py",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "降维 指数 文本 系数 综合 加权 多维"
   },
   {
@@ -1599,182 +1599,182 @@
    "answer": "公告的加权强度随时间衰减，半衰期为 180 天：发布满 180 天权重减半，计算式为 0.5 的（距今天数 ÷ 半衰期）次方。无发布日期的条目不推测日期，只进知识库、不计分。",
    "markets": [],
    "scope": "时间衰减",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "code/scoring_model.py",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "时间衰减 半衰期 180 天 过期 日期"
   },
   {
    "id": "KB-G-USA",
    "category": "country",
    "question": "美国当前的合规风险画像是什么？",
-   "answer": "美国的五维风险系数（0–100 分，本批 8 国相对位置，抓取于 2026-12-14）：贸易合规 100.0 分（6.120 加权指数）；地缘政治合规 23.9 分（121.000 个）；合同法务 28.3 分（0.791 −2.5~2.5）；物流航运合规 20.0 分（3.800 1-5 分）；资本流动及结算 0.0 分（2.281 指数）。等权综合分 34.4 分。分数是公开代理变量的相对排序，不是法律风险评级，不构成法律意见。",
+   "answer": "美国的五维风险系数（0–100 分，本批 8 国相对位置，抓取于 2026-12-15）：贸易合规 100.0 分（6.120 加权指数）；地缘政治合规 23.9 分（121.000 个）；合同法务 28.3 分（0.791 −2.5~2.5）；物流航运合规 20.0 分（3.800 1-5 分）；资本流动及结算 0.0 分（2.281 指数）。等权综合分 34.4 分。分数是公开代理变量的相对排序，不是法律风险评级，不构成法律意见。",
    "markets": [
     "USA"
    ],
    "scope": "五维风险系数",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "data/risk-score-ledger.xlsx",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "美国 USA 风险 画像 国别 贸易合规 地缘政治合规 合同法务 物流航运合规 资本流动及结算"
   },
   {
    "id": "KB-G-DEU",
    "category": "country",
    "question": "德国当前的合规风险画像是什么？",
-   "answer": "德国的五维风险系数（0–100 分，本批 8 国相对位置，抓取于 2026-12-14）：贸易合规 69.7 分（2.929 加权指数）；地缘政治合规 30.9 分（178.000 个）；合同法务 0.0 分（1.604 −2.5~2.5）；物流航运合规 0.0 分（4.100 1-5 分）；资本流动及结算 0.0 分（2.281 指数）。等权综合分 20.1 分。分数是公开代理变量的相对排序，不是法律风险评级，不构成法律意见。",
+   "answer": "德国的五维风险系数（0–100 分，本批 8 国相对位置，抓取于 2026-12-15）：贸易合规 69.7 分（2.929 加权指数）；地缘政治合规 30.9 分（178.000 个）；合同法务 0.0 分（1.604 −2.5~2.5）；物流航运合规 0.0 分（4.100 1-5 分）；资本流动及结算 0.0 分（2.281 指数）。等权综合分 20.1 分。分数是公开代理变量的相对排序，不是法律风险评级，不构成法律意见。",
    "markets": [
     "DEU"
    ],
    "scope": "五维风险系数",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "data/risk-score-ledger.xlsx",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "德国 DEU 风险 画像 国别 贸易合规 地缘政治合规 合同法务 物流航运合规 资本流动及结算"
   },
   {
    "id": "KB-G-VNM",
    "category": "country",
    "question": "越南当前的合规风险画像是什么？",
-   "answer": "越南的五维风险系数（0–100 分，本批 8 国相对位置，抓取于 2026-12-14）：贸易合规 32.5 分（0.893 加权指数）；地缘政治合规 1.1 分（34.000 个）；合同法务 61.8 分（-0.175 −2.5~2.5）；物流航运合规 53.3 分（3.300 1-5 分）；资本流动及结算 69.5 分（-0.175 指数）。等权综合分 43.6 分。分数是公开代理变量的相对排序，不是法律风险评级，不构成法律意见。",
+   "answer": "越南的五维风险系数（0–100 分，本批 8 国相对位置，抓取于 2026-12-15）：贸易合规 32.5 分（0.893 加权指数）；地缘政治合规 1.1 分（34.000 个）；合同法务 61.8 分（-0.175 −2.5~2.5）；物流航运合规 53.3 分（3.300 1-5 分）；资本流动及结算 69.5 分（-0.175 指数）。等权综合分 43.6 分。分数是公开代理变量的相对排序，不是法律风险评级，不构成法律意见。",
    "markets": [
     "VNM"
    ],
    "scope": "五维风险系数",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "data/risk-score-ledger.xlsx",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "越南 VNM 风险 画像 国别 贸易合规 地缘政治合规 合同法务 物流航运合规 资本流动及结算"
   },
   {
    "id": "KB-G-IND",
    "category": "country",
    "question": "印度当前的合规风险画像是什么？",
-   "answer": "印度的五维风险系数（0–100 分，本批 8 国相对位置，抓取于 2026-12-14）：贸易合规 32.3 分（0.885 加权指数）；地缘政治合规 34.2 分（214.000 个）；合同法务 60.2 分（-0.129 −2.5~2.5）；物流航运合规 46.7 分（3.400 1-5 分）；资本流动及结算 100.0 分（-1.254 指数）。等权综合分 54.7 分。分数是公开代理变量的相对排序，不是法律风险评级，不构成法律意见。",
+   "answer": "印度的五维风险系数（0–100 分，本批 8 国相对位置，抓取于 2026-12-15）：贸易合规 32.3 分（0.885 加权指数）；地缘政治合规 34.2 分（214.000 个）；合同法务 60.2 分（-0.129 −2.5~2.5）；物流航运合规 46.7 分（3.400 1-5 分）；资本流动及结算 100.0 分（-1.254 指数）。等权综合分 54.7 分。分数是公开代理变量的相对排序，不是法律风险评级，不构成法律意见。",
    "markets": [
     "IND"
    ],
    "scope": "五维风险系数",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "data/risk-score-ledger.xlsx",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "印度 IND 风险 画像 国别 贸易合规 地缘政治合规 合同法务 物流航运合规 资本流动及结算"
   },
   {
    "id": "KB-G-BRA",
    "category": "country",
    "question": "巴西当前的合规风险画像是什么？",
-   "answer": "巴西的五维风险系数（0–100 分，本批 8 国相对位置，抓取于 2026-12-14）：贸易合规 48.6 分（1.597 加权指数）；地缘政治合规 0.0 分（32.000 个）；合同法务 72.6 分（-0.486 −2.5~2.5）；物流航运合规 60.0 分（3.200 1-5 分）；资本流动及结算 100.0 分（-1.254 指数）。等权综合分 56.2 分。分数是公开代理变量的相对排序，不是法律风险评级，不构成法律意见。",
+   "answer": "巴西的五维风险系数（0–100 分，本批 8 国相对位置，抓取于 2026-12-15）：贸易合规 48.6 分（1.597 加权指数）；地缘政治合规 0.0 分（32.000 个）；合同法务 72.6 分（-0.486 −2.5~2.5）；物流航运合规 60.0 分（3.200 1-5 分）；资本流动及结算 100.0 分（-1.254 指数）。等权综合分 56.2 分。分数是公开代理变量的相对排序，不是法律风险评级，不构成法律意见。",
    "markets": [
     "BRA"
    ],
    "scope": "五维风险系数",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "data/risk-score-ledger.xlsx",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "巴西 BRA 风险 画像 国别 贸易合规 地缘政治合规 合同法务 物流航运合规 资本流动及结算"
   },
   {
    "id": "KB-G-ARE",
    "category": "country",
    "question": "阿联酋当前的合规风险画像是什么？",
-   "answer": "阿联酋的五维风险系数（0–100 分，本批 8 国相对位置，抓取于 2026-12-14）：贸易合规 0.0 分（0.000 加权指数）；地缘政治合规 59.3 分（845.000 个）；合同法务 36.9 分（0.543 −2.5~2.5）；物流航运合规 6.7 分（4.000 1-5 分）；资本流动及结算 0.0 分（2.281 指数）。等权综合分 20.6 分。分数是公开代理变量的相对排序，不是法律风险评级，不构成法律意见。",
+   "answer": "阿联酋的五维风险系数（0–100 分，本批 8 国相对位置，抓取于 2026-12-15）：贸易合规 0.0 分（0.000 加权指数）；地缘政治合规 59.3 分（845.000 个）；合同法务 36.9 分（0.543 −2.5~2.5）；物流航运合规 6.7 分（4.000 1-5 分）；资本流动及结算 0.0 分（2.281 指数）。等权综合分 20.6 分。分数是公开代理变量的相对排序，不是法律风险评级，不构成法律意见。",
    "markets": [
     "ARE"
    ],
    "scope": "五维风险系数",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "data/risk-score-ledger.xlsx",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "阿联酋 ARE 风险 画像 国别 贸易合规 地缘政治合规 合同法务 物流航运合规 资本流动及结算"
   },
   {
    "id": "KB-G-MEX",
    "category": "country",
    "question": "墨西哥当前的合规风险画像是什么？",
-   "answer": "墨西哥的五维风险系数（0–100 分，本批 8 国相对位置，抓取于 2026-12-14）：贸易合规 26.6 分（0.686 加权指数）；地缘政治合规 66.9 分（1285.000 个）；合同法务 96.4 分（-1.168 −2.5~2.5）；物流航运合规 80.0 分（2.900 1-5 分）；资本流动及结算 35.6 分（1.022 指数）。等权综合分 61.1 分。分数是公开代理变量的相对排序，不是法律风险评级，不构成法律意见。",
+   "answer": "墨西哥的五维风险系数（0–100 分，本批 8 国相对位置，抓取于 2026-12-15）：贸易合规 26.6 分（0.686 加权指数）；地缘政治合规 66.9 分（1285.000 个）；合同法务 96.4 分（-1.168 −2.5~2.5）；物流航运合规 80.0 分（2.900 1-5 分）；资本流动及结算 35.6 分（1.022 指数）。等权综合分 61.1 分。分数是公开代理变量的相对排序，不是法律风险评级，不构成法律意见。",
    "markets": [
     "MEX"
    ],
    "scope": "五维风险系数",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "data/risk-score-ledger.xlsx",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "墨西哥 MEX 风险 画像 国别 贸易合规 地缘政治合规 合同法务 物流航运合规 资本流动及结算"
   },
   {
    "id": "KB-G-RUS",
    "category": "country",
    "question": "俄罗斯当前的合规风险画像是什么？",
-   "answer": "俄罗斯的五维风险系数（0–100 分，本批 8 国相对位置，抓取于 2026-12-14）：贸易合规 0.0 分（0.000 加权指数）；地缘政治合规 100.0 分（7851.000 个）；合同法务 100.0 分（-1.272 −2.5~2.5）；物流航运合规 100.0 分（2.600 1-5 分）；资本流动及结算 100.0 分（-1.254 指数）。等权综合分 80.0 分。分数是公开代理变量的相对排序，不是法律风险评级，不构成法律意见。",
+   "answer": "俄罗斯的五维风险系数（0–100 分，本批 8 国相对位置，抓取于 2026-12-15）：贸易合规 0.0 分（0.000 加权指数）；地缘政治合规 100.0 分（7851.000 个）；合同法务 100.0 分（-1.272 −2.5~2.5）；物流航运合规 100.0 分（2.600 1-5 分）；资本流动及结算 100.0 分（-1.254 指数）。等权综合分 80.0 分。分数是公开代理变量的相对排序，不是法律风险评级，不构成法律意见。",
    "markets": [
     "RUS"
    ],
    "scope": "五维风险系数",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "data/risk-score-ledger.xlsx",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "俄罗斯 RUS 风险 画像 国别 贸易合规 地缘政治合规 合同法务 物流航运合规 资本流动及结算"
   },
   {
    "id": "KB-R-01",
    "category": "country",
    "question": "本批 8 国中，「贸易合规」最不利和最有利的市场分别是哪里？",
-   "answer": "按贸易合规口径（商务部贸易救济局结构化公告加权指数（类型 × 阶段 × 方向 × 时间衰减））：最不利的是美国（100.0 分，原始值 6.120 加权指数）；最有利的是俄罗斯（0.0 分，原始值 0.000 加权指数）。抓取于 2026-12-14。",
+   "answer": "按贸易合规口径（商务部贸易救济局结构化公告加权指数（类型 × 阶段 × 方向 × 时间衰减））：最不利的是美国（100.0 分，原始值 6.120 加权指数）；最有利的是俄罗斯（0.0 分，原始值 0.000 加权指数）。抓取于 2026-12-15。",
    "markets": [
     "USA",
     "DEU",
@@ -1786,22 +1786,22 @@
     "RUS"
    ],
    "scope": "贸易合规",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "data/risk-score-ledger.xlsx",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "贸易合规 排名 最高 最低 最不利 最有利 美国 德国 越南 印度 巴西 阿联酋 墨西哥 俄罗斯"
   },
   {
    "id": "KB-R-02",
    "category": "country",
    "question": "本批 8 国中，「地缘政治合规」最不利和最有利的市场分别是哪里？",
-   "answer": "按地缘政治合规口径（三大制裁清单中该国相关目标数合计（UN + OFAC SDN + EU FSF））：最不利的是俄罗斯（100.0 分，原始值 7851.000 个）；最有利的是巴西（0.0 分，原始值 32.000 个）。抓取于 2026-12-14。",
+   "answer": "按地缘政治合规口径（三大制裁清单中该国相关目标数合计（UN + OFAC SDN + EU FSF））：最不利的是俄罗斯（100.0 分，原始值 7851.000 个）；最有利的是巴西（0.0 分，原始值 32.000 个）。抓取于 2026-12-15。",
    "markets": [
     "USA",
     "DEU",
@@ -1813,22 +1813,22 @@
     "RUS"
    ],
    "scope": "地缘政治合规",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "data/risk-score-ledger.xlsx",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "地缘政治合规 排名 最高 最低 最不利 最有利 美国 德国 越南 印度 巴西 阿联酋 墨西哥 俄罗斯"
   },
   {
    "id": "KB-R-03",
    "category": "country",
    "question": "本批 8 国中，「合同法务」最不利和最有利的市场分别是哪里？",
-   "answer": "按合同法务口径（法治指数（World Bank WGI Rule of Law 估计值，GOV_WGI_RL.EST））：最不利的是俄罗斯（100.0 分，原始值 -1.272 −2.5~2.5）；最有利的是德国（0.0 分，原始值 1.604 −2.5~2.5）。抓取于 2026-12-14。",
+   "answer": "按合同法务口径（法治指数（World Bank WGI Rule of Law 估计值，GOV_WGI_RL.EST））：最不利的是俄罗斯（100.0 分，原始值 -1.272 −2.5~2.5）；最有利的是德国（0.0 分，原始值 1.604 −2.5~2.5）。抓取于 2026-12-15。",
    "markets": [
     "USA",
     "DEU",
@@ -1840,22 +1840,22 @@
     "RUS"
    ],
    "scope": "合同法务",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "data/risk-score-ledger.xlsx",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "合同法务 排名 最高 最低 最不利 最有利 美国 德国 越南 印度 巴西 阿联酋 墨西哥 俄罗斯"
   },
   {
    "id": "KB-R-04",
    "category": "country",
    "question": "本批 8 国中，「物流航运合规」最不利和最有利的市场分别是哪里？",
-   "answer": "按物流航运合规口径（物流绩效指数 LPI 总体得分（LP.LPI.OVRL.XQ））：最不利的是俄罗斯（100.0 分，原始值 2.600 1-5 分）；最有利的是德国（0.0 分，原始值 4.100 1-5 分）。抓取于 2026-12-14。",
+   "answer": "按物流航运合规口径（物流绩效指数 LPI 总体得分（LP.LPI.OVRL.XQ））：最不利的是俄罗斯（100.0 分，原始值 2.600 1-5 分）；最有利的是德国（0.0 分，原始值 4.100 1-5 分）。抓取于 2026-12-15。",
    "markets": [
     "USA",
     "DEU",
@@ -1867,22 +1867,22 @@
     "RUS"
    ],
    "scope": "物流航运合规",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "data/risk-score-ledger.xlsx",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "物流航运合规 排名 最高 最低 最不利 最有利 美国 德国 越南 印度 巴西 阿联酋 墨西哥 俄罗斯"
   },
   {
    "id": "KB-R-05",
    "category": "country",
    "question": "本批 8 国中，「资本流动及结算」最不利和最有利的市场分别是哪里？",
-   "answer": "按资本流动及结算口径（资本账户开放度指数（Chinn-Ito KAOPEN，数值越高越开放））：最不利的是印度（100.0 分，原始值 -1.254 指数）；最有利的是阿联酋（0.0 分，原始值 2.281 指数）。抓取于 2026-12-14。",
+   "answer": "按资本流动及结算口径（资本账户开放度指数（Chinn-Ito KAOPEN，数值越高越开放））：最不利的是印度（100.0 分，原始值 -1.254 指数）；最有利的是阿联酋（0.0 分，原始值 2.281 指数）。抓取于 2026-12-15。",
    "markets": [
     "USA",
     "DEU",
@@ -1894,15 +1894,15 @@
     "RUS"
    ],
    "scope": "资本流动及结算",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "data/risk-score-ledger.xlsx",
    "source_url": "",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "资本流动及结算 排名 最高 最低 最不利 最有利 美国 德国 越南 印度 巴西 阿联酋 墨西哥 俄罗斯"
   },
   {
@@ -1921,15 +1921,15 @@
     "RUS"
    ],
    "scope": "数据来源 / 许可",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "商务部贸易救济局",
    "source_url": "https://trb.mofcom.gov.cn/",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "数据来源 许可 商务部贸易救济局 商务部贸易救济局结构化公告加权指数（类型 × 阶段 × 方向 × 时间衰减）"
   },
   {
@@ -1948,15 +1948,15 @@
     "RUS"
    ],
    "scope": "数据来源 / 许可",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "World Bank Open Data API（WGI Rule of Law）",
    "source_url": "https://api.worldbank.org/v2/",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "数据来源 许可 World Bank Open Data API（WGI Rule of Law） 法治指数（World Bank WGI Rule of Law 估计值，GOV_WGI_RL.EST）"
   },
   {
@@ -1975,15 +1975,15 @@
     "RUS"
    ],
    "scope": "数据来源 / 许可",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "World Bank Open Data API（LPI）",
    "source_url": "https://api.worldbank.org/v2/",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "数据来源 许可 World Bank Open Data API（LPI） 物流绩效指数 LPI 总体得分（LP.LPI.OVRL.XQ）"
   },
   {
@@ -2002,15 +2002,15 @@
     "RUS"
    ],
    "scope": "数据来源 / 许可",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "Chinn-Ito 官网数据集",
    "source_url": "https://web.pdx.edu/~ito/Chinn-Ito_website.htm",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "数据来源 许可 Chinn-Ito 官网数据集 资本账户开放度指数（Chinn-Ito KAOPEN，数值越高越开放）"
   },
   {
@@ -2029,15 +2029,15 @@
     "RUS"
    ],
    "scope": "数据来源 / 许可",
-   "valid_from": "2026-12-14",
+   "valid_from": "2026-12-15",
    "valid_to": "",
    "status": "有效",
    "owner": "执行层自动生成 · 本人复核",
-   "review_date": "2027-01-13",
+   "review_date": "2027-01-14",
    "version": 1,
    "source": "OpenSanctions",
    "source_url": "https://data.opensanctions.org/datasets/latest/index.json",
-   "updated_at": "2026-12-14",
+   "updated_at": "2026-12-15",
    "tags": "数据来源 许可 OpenSanctions 三大制裁清单中该国相关目标数合计（UN + OFAC SDN + EU FSF）"
   }
  ],
