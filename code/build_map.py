@@ -2,7 +2,7 @@
 """
 阶段 5 · 生成 web/map.html —— ECharts 逐国填色世界地图仪表盘。
 
-形式对齐老师示范作业（地区销量/dashboard/index.html）：
+地图实现说明：
 ECharts + 本地合规 GeoJSON + visualMap 连续色阶 + 双地图对比 + 统一色阶开关
 + 点击联动（雷达 / 复算 / 排行榜）+ 自动更新趋势 + 数据质量说明 + 页脚边界声明。
 

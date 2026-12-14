@@ -9,7 +9,7 @@
 - 元数据/证据：data/risk_sources_*.json、replay_evidence.json、change_log.json、CHANGELOG.md。
 - 纯 Python 生成、纯原生 HTML/CSS/JS，零外部依赖、零 CDN、零 fetch：
   数据内嵌，file:// 直接双击可开，GitHub Pages 亦可开。
-- 「各风险维度可视化」用 ECharts 逐国填色世界地图（web/map.html，形式对齐老师示范作业：
+- 「各风险维度可视化」用 ECharts 逐国填色世界地图（web/map.html，
   双地图对比 / 统一色阶 / 点击联动 / 排行榜 / 数据说明 / 页脚边界声明），本页以 iframe 内嵌；
   中国大陆、台湾省、港澳、南海诸岛与九段线采用阿里云 DataV.GeoAtlas（源自高德，白名单）合规边界，
   其余国家轮廓仅作地理示意；不使用境外瓦片服务、不内置任何 API key，见 06-地图合规与实现说明.md。
