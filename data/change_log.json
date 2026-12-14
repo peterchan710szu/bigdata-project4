@@ -1,52 +1,48 @@
 {
-  "created_at": "2026-12-10T02:46:22.479086+00:00",
-  "snapshot": "20261210T024622Z.json",
-  "baseline": "20261209T021747Z.json",
-  "key_count": 148,
+  "created_at": "2026-12-14T02:49:42.662170+00:00",
+  "snapshot": "20261214T024942Z.json",
+  "baseline": "20261211T161725Z.json",
+  "key_count": 164,
   "diff": {
     "added": {},
     "removed": {},
     "changed": {
-      "os/version/eu_fsf": {
-        "old": "20261209005736-cmq",
-        "new": "20261210010536-lrf"
+      "os/version/un_sc_sanctions": {
+        "old": "20261211160104-ope",
+        "new": "20261214000104-mfs"
       },
-      "meta/os_run_time": {
-        "old": "2026-12-09T02:16:52",
-        "new": "2026-12-10T02:40:03"
+      "meta/mofcom_page_make_time": {
+        "old": "2026-12-11 16:13:01",
+        "new": "2026-12-14 08:39:25"
       },
       "os/version/us_ofac_sdn": {
-        "old": "20261209001311-fwt",
-        "new": "20261210021134-oem"
-      },
-      "meta/fetched_at": {
-        "old": "2026-12-09 02:17:36 +0000",
-        "new": "2026-12-10 02:45:21 +0000"
-      },
-      "os/targets/MEX": {
-        "old": 1252,
-        "new": 1285
+        "old": "20261211141004-hwx",
+        "new": "20261214021139-fis"
       },
       "meta/source_file": {
-        "old": "risk_sources_2026-12-09.json",
-        "new": "risk_sources_2026-12-10.json"
+        "old": "risk_sources_2026-12-12.json",
+        "new": "risk_sources_2026-12-14.json"
       },
-      "os/version/un_sc_sanctions": {
-        "old": "20261209000104-muv",
-        "new": "20261210000104-nuz"
+      "meta/os_run_time": {
+        "old": "2026-12-11T16:08:09",
+        "new": "2026-12-14T02:46:29"
       },
-      "os/last_change/us_ofac_sdn": {
-        "old": "2026-12-08T14:10:04",
-        "new": "2026-12-09T16:10:04"
+      "meta/fetched_at": {
+        "old": "2026-12-12 00:12:21 +0800",
+        "new": "2026-12-14 02:49:35 +0000"
+      },
+      "os/version/eu_fsf": {
+        "old": "20261211150314-kmq",
+        "new": "20261214005741-ein"
       }
     }
   },
   "replay_summary": {
-    "announcement_days": 47,
+    "announcement_days": 48,
     "opensanctions_delta": {
-      "ADD": 1,
-      "MOD": 1,
-      "DEL": 1
+      "MOD": 26,
+      "ADD": 3,
+      "DEL": 3
     }
   }
 }
