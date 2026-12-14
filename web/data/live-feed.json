@@ -1,6 +1,6 @@
 {
-  "snapshot": "20261214T160813Z.json",
-  "generated_at": "2026-12-14T16:08:13.466356+00:00",
+  "snapshot": "20261214T181449Z.json",
+  "generated_at": "2026-12-14T18:14:49.961076+00:00",
   "source_fetched_at": "2026-12-15 00:03:40 +0800",
   "key_count": 164,
   "keys": {
@@ -172,5 +172,5 @@
   "announcement_days": 48,
   "watch_fetched_at": "2026-12-15 00:08:04 +0800",
   "watch_count": 24,
-  "last_update": "2026-12-15 00:08:13"
+  "last_update": "2026-12-15 02:14:49"
 }
