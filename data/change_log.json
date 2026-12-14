@@ -1,39 +1,55 @@
 {
-  "created_at": "2026-12-14T02:49:42.662170+00:00",
-  "snapshot": "20261214T024942Z.json",
+  "created_at": "2026-12-14T09:22:41.365309+00:00",
+  "snapshot": "20261214T092241Z.json",
   "baseline": "20261211T161725Z.json",
-  "key_count": 164,
+  "key_count": 149,
   "diff": {
     "added": {},
-    "removed": {},
+    "removed": {
+      "wb/NE.TRD.GNFS.ZS/IND": 46.2682006859907,
+      "wb/NE.TRD.GNFS.ZS/RUS": 33.7100508676248,
+      "wb/IC.FRM.DURS/MEX": 18.03323746,
+      "wb/NE.TRD.GNFS.ZS/ARE": 199.044950127107,
+      "wb/IC.FRM.DURS/DEU": 23.97075272,
+      "wb/IC.FRM.DURS/BRA": 30.88023186,
+      "wb/NE.TRD.GNFS.ZS/MEX": 79.9239525815655,
+      "wb/NE.TRD.GNFS.ZS/DEU": 78.5128112199127,
+      "wb/IC.FRM.DURS/USA": 15.70630932,
+      "wb/NE.TRD.GNFS.ZS/BRA": 35.2914822615074,
+      "wb/IC.FRM.DURS/VNM": 13.15211105,
+      "wb/IC.FRM.DURS/IND": 11.35605431,
+      "wb/NE.TRD.GNFS.ZS/VNM": 190.336808817292,
+      "wb/NE.TRD.GNFS.ZS/USA": 25.0160172978284,
+      "wb/IC.FRM.DURS/RUS": 22.53418922
+    },
     "changed": {
-      "os/version/un_sc_sanctions": {
-        "old": "20261211160104-ope",
-        "new": "20261214000104-mfs"
-      },
       "meta/mofcom_page_make_time": {
         "old": "2026-12-11 16:13:01",
-        "new": "2026-12-14 08:39:25"
+        "new": "2026-12-14 11:15:40"
+      },
+      "meta/fetched_at": {
+        "old": "2026-12-12 00:12:21 +0800",
+        "new": "2026-12-14 17:20:37 +0800"
+      },
+      "os/version/un_sc_sanctions": {
+        "old": "20261211160104-ope",
+        "new": "20261214080108-ztx"
+      },
+      "os/version/eu_fsf": {
+        "old": "20261211150314-kmq",
+        "new": "20261214085803-ese"
       },
       "os/version/us_ofac_sdn": {
         "old": "20261211141004-hwx",
-        "new": "20261214021139-fis"
+        "new": "20261214081707-ncp"
+      },
+      "meta/os_run_time": {
+        "old": "2026-12-11T16:08:09",
+        "new": "2026-12-14T09:17:18"
       },
       "meta/source_file": {
         "old": "risk_sources_2026-12-12.json",
         "new": "risk_sources_2026-12-14.json"
-      },
-      "meta/os_run_time": {
-        "old": "2026-12-11T16:08:09",
-        "new": "2026-12-14T02:46:29"
-      },
-      "meta/fetched_at": {
-        "old": "2026-12-12 00:12:21 +0800",
-        "new": "2026-12-14 02:49:35 +0000"
-      },
-      "os/version/eu_fsf": {
-        "old": "20261211150314-kmq",
-        "new": "20261214005741-ein"
       }
     }
   },

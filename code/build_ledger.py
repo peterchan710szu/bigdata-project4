@@ -501,7 +501,7 @@ sources = [
      f"HTTP 200，{sum(1 for x in SRC['worldbank']['latest'] if x['indicator'] == 'GOV_WGI_RL.EST')} / 8 国有值", "A−",
      "v1.0 用短代码查询未命中，记为已下架；v2.0 改用带 GOV_ 前缀的指标代码后可自动获取"),
     ("课程 code.html / 地图样例", "全部（技术栈）", "课程公开资源", "课程公开资源，须合规引用",
-     "Last-Modified 2026-11-05", "HTTP 200", "—", "老师明确「全部用 Python」；地图边界须先核对国家标准画法"),
+     "Last-Modified 2026-11-05", "HTTP 200", "—", "全部用 Python 实现；地图边界须先核对国家标准画法"),
 ]
 for i, row in enumerate(sources, start=2):
     for c, v in enumerate(row, start=1):

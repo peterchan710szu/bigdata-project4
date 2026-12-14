@@ -171,7 +171,7 @@ HTML = r"""<!DOCTYPE html>
   合规：中国大陆/台湾省/港澳/南海诸岛与九段线 = 阿里云 DataV.GeoAtlas（源自高德，白名单）；
   其余国家轮廓为 ECharts 附带的世界示意边界，仅作地理示意，不作境界依据。
   不使用 Google / OSM / Mapbox / 境外瓦片，不内置任何 API key。
-  ECharts 5.x (Apache-2.0) 与课程示范作业 vendor 同源，已内嵌，离线可开。
+  ECharts 5.x (Apache-2.0)，已内嵌，离线可开。
 -->
 __ASSETS__
 <style>__CSS__</style>

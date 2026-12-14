@@ -256,7 +256,7 @@ def assets_scripts():
     echarts_js = echarts_js.replace("</script", "<\\/script")
     geo = build_geo()
     geo_js = json.dumps(geo, ensure_ascii=False, separators=(",", ":")).replace("</script", "<\\/script")
-    return ("<script>/* Apache ECharts 5.x · Apache-2.0 · 与课程示范作业 vendor 同源 */\n"
+    return ("<script>/* Apache ECharts 5.x · Apache-2.0 */\n"
             + echarts_js + "\n</script>\n"
             + "<script>window.WORLD_GEO=" + geo_js + ";</script>")
 

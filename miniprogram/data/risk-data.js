@@ -1376,10 +1376,10 @@ module.exports = {
   "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息"
  },
  "meta": {
-  "fetch_stamp": "2026-12-14 02:49:35 +0000",
+  "fetch_stamp": "2026-12-14 17:20:37 +0800",
   "scored": 40,
   "na": 0,
-  "keys": 164,
+  "keys": 149,
   "replay_days": 48,
   "jump_date": "2026-10-30",
   "jump_delta": 41.6,
@@ -1398,7 +1398,7 @@ module.exports = {
    "反规避": 1,
    "337调查": 5
   },
-  "generated": "2026-12-14 02:49",
-  "last_update": "2026-12-14 10:49:42"
+  "generated": "2026-12-14 17:22",
+  "last_update": "2026-12-14 17:22:41"
  }
 };

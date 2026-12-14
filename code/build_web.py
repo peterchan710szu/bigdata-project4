@@ -219,7 +219,7 @@ _order = sorted([i for i in _TP if _TP[i]["usd"] is not None],
 _share_list = "、".join(f"{_TP[i]['name']} {_TP[i]['share_pct']}%" for i in _order)
 
 SCOPE_BASIS = [
-    "按老师口述 P21，很多国家不是主要出口目的地，本批只保留 8 个重点市场（5 维 × 8 国 = 40 行台账）。",
+    "聚焦主要出口市场：本批保留 8 个重点市场（5 维 × 8 国 = 40 行台账），其余市场列入扩展观察层。",
     (f"规模依据（Source: UN Comtrade，{_TS['latest_year']} 年年度值，抓取日 {_TY}）："
      f"中国出口总额 {_fmt_yi(_TL['world_usd'])}；本批 8 国中数据可得的 "
      f"{len(_TS['covered'])} 国合计 {_fmt_yi(_TS['covered_sum_usd'])}，"
@@ -512,7 +512,7 @@ def dimred_html():
     else:
         pca_html = ""
     return (
-        "<p class='small' style='margin:0 0 8px'>老师的要求是把文本的多维信息「降维」成一个风险系数，做法类似构建指数："
+        "<p class='small' style='margin:0 0 8px'>风险系数的做法是把文本的多维信息「降维」成一个数，类似构建指数："
         "多个维度的信息，最终只报告一个数。本平台分三层完成，每一步可复算：</p>"
         "<ol class='small' style='margin:0 0 10px;padding-left:20px'>"
         "<li><b>维度内（文本 → 指数）</b>：每条公告先结构化为 措施类型 / 进展阶段 / 措施方向 / 涉及市场 / 发布日期，"
@@ -636,7 +636,7 @@ code{background:#f0f3f8;border-radius:3px;padding:1px 5px;font-size:12px;word-br
 .dirdemo h4{margin:0 0 8px;font-size:14px;color:var(--p)}
 .checklist{padding-left:22px;font-size:13px}
 .checklist li{margin:7px 0}
-/* 课堂口述增补：业务命中 / 处置清单 / 规则库 / 交付说明 */
+/* 功能增补：业务命中 / 处置清单 / 规则库 / 交付说明 */
 .biz{background:#eef6ff;border:1px solid #cfe0f5;border-radius:8px;padding:10px 12px;margin:12px 0;font-size:12.5px}
 .biz b{color:var(--p)}
 .biz .kw{display:inline-block;background:#dbe9fb;border-radius:4px;padding:0 6px;margin:0 3px 2px 0;font-size:11.5px;color:#1d4f91}
@@ -704,7 +704,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
 
   <section id="query">
     <h2><span class="no">01</span>风险查询 · 输入企业或描述业务即可感知各国风险</h2>
-    <p class="lead">对应课堂口述 P21：「一个公司输入它的名字，或者说描述它的业务，就可以感知到它在各个国家的风险」。
+    <p class="lead">输入公司名，或描述业务，即可感知它在各个国家的风险。
       选企业、<b>改写经营内容</b>、勾选目标市场，即生成五维画像 + 法务关注提示 + <b>合规处置清单</b>。
       经营内容通过公开的关键词规则表<b>调整关注维度的阅读优先级</b>，并给出<b>业务加权综合分</b>（命中维度权重 1.5，其余 1）；<b>不改变任何维度的分数与方向</b>（分数唯一真源仍是台账 40 行）。</p>
     <div class="grid2">
@@ -729,7 +729,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
 
   <section id="map">
     <h2><span class="no">MAP</span>世界地图 · 各风险维度可视化（逐国填色）</h2>
-    <p class="lead">形式对齐老师示范作业：<b>ECharts + 连续色阶逐国填色</b>，左右双地图可分别切换 5 个维度或综合分；切到<b>扩展观察层</b>可看 8 国之外 24 个国家的官方清单线索（三清单合计 / UN / OFAC SDN / EU FSF 四个指标分段对比）；顶栏<b>「刷新数据」</b>会真实校验公开源并逐键 diff 快照，「上次更新时间」与刷新日志同步更新，<b>「临时事件验证」</b>可注入真实公告重放、当场看到分数跳变。<b>点任一国家</b>联动五维雷达、逐维复算过程与排行榜，下方可看真实公告按日重放的分数变化。<a href="map.html" target="_blank" rel="noopener">在新窗口全屏打开 ↗</a></p>
+    <p class="lead"><b>ECharts + 连续色阶逐国填色</b>，左右双地图可分别切换 5 个维度或综合分；切到<b>扩展观察层</b>可看 8 国之外 24 个国家的官方清单线索（三清单合计 / UN / OFAC SDN / EU FSF 四个指标分段对比）；顶栏<b>「刷新数据」</b>会真实校验公开源并逐键 diff 快照，「上次更新时间」与刷新日志同步更新，<b>「临时事件验证」</b>可注入真实公告重放、当场看到分数跳变。<b>点任一国家</b>联动五维雷达、逐维复算过程与排行榜，下方可看真实公告按日重放的分数变化。<a href="map.html" target="_blank" rel="noopener">在新窗口全屏打开 ↗</a></p>
     <div class="card" style="padding:0;overflow:hidden">
       <iframe class="mapframe" src="map.html?embed=1" title="合规世界地图逐国填色" loading="lazy"></iframe>
     </div>
@@ -762,7 +762,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
 
   <section id="rules">
     <h2><span class="no">05</span>全球合规规则 / 事件索引（框架级法律数据库）</h2>
-    <p class="lead">对应课堂口述 P21：「你先得获取一个全球的、大致的这样一个法律数据库」，以及「你只要关注主要的这个出口市场就行了」。
+    <p class="lead">先建立全球的、大致的（框架级）法律数据库，并聚焦主要出口市场。
       本索引把<b>已真实抓取、许可清晰</b>的公开源结构化为规则变动 / 清单 / 指标口径条目，覆盖 8 个评分市场 + 24 个扩展观察国 + 全球级数据集；
       <b>不是完整法条库</b>，不含任何法条全文、判例或当地语言法规，也未编造生效日期与处罚事实。</p>
     <div class="card">
@@ -781,7 +781,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
     <div class="scopegrid" style="margin-top:14px">
       <div class="card"><h3 style="margin:0 0 8px;font-size:15px;color:var(--p)">数据源与许可（本索引收录）</h3><div id="ruleSources"></div></div>
       <div class="card"><h3 style="margin:0 0 8px;font-size:15px;color:var(--p)">未覆盖维度 · 框架扩展位</h3>
-        <p class="small muted" style="margin:0 0 8px">课堂口述 P22–P23 提到出海合规的外延远大于出口管制；以下维度<b>未纳入本批 40 行评分</b>，
+        <p class="small muted" style="margin:0 0 8px">出海合规的外延远大于出口管制；以下维度<b>未纳入本批 40 行评分</b>，
           只保留扩展位，<b>不填造任何数据</b>。</p>
         <div id="notCovered"></div></div>
     </div>
@@ -815,16 +815,16 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
       __DIMRED__
     </div>
     <div class="scopegrid" style="margin-top:14px">
-      <div class="card"><h3 style="margin:0 0 8px;font-size:15px;color:var(--p)">「风险」的定义（对齐课堂口述 P23）</h3>
-        <p class="small" style="margin:0 0 8px">老师：「不需要你了解所有各个地方的法律，而是<b>法律对你的业务造成损失的不确定性</b>」；
+      <div class="card"><h3 style="margin:0 0 8px;font-size:15px;color:var(--p)">「风险」的定义</h3>
+        <p class="small" style="margin:0 0 8px">关注点不是「了解所有国家的法律」，而是<b>法律对业务造成损失的不确定性</b>；
           「主要目的是评估<b>法律变化或规则变化</b>给你现有业务带来的风险」。</p>
         <p class="small" style="margin:0 0 8px">据此本平台把两者分开：<b>0–100 分 = 暴露基线</b>（静态相对位置），
           <b>公告 / 清单版本变化导致的分数跳变 = 风险事件</b>（动态 delta）。后者由真实公告按日重放验证：
           __JUMPTEXT__</p>
         <p class="small muted" style="margin:0">因此本报告<b>不把静态分数当作「法律变化风险」的充分度量</b>；这一差距如实写入「局限与稳健性」，属本人论述范围。</p>
       </div>
-      <div class="card"><h3 style="margin:0 0 8px;font-size:15px;color:var(--p)">目标市场选择依据（课堂口述 P21）</h3>
-        <p class="small muted" style="margin:0 0 8px">老师：「很多的国家它不是主要的出口目的地……你只要关注主要的这个出口市场就行了」。</p>
+      <div class="card"><h3 style="margin:0 0 8px;font-size:15px;color:var(--p)">目标市场选择依据</h3>
+        <p class="small muted" style="margin:0 0 8px">很多国家并非主要出口目的地，评分聚焦重点出口市场，其余市场列入观察层。</p>
         <ul id="scopeBasis" class="checklist" style="font-size:12.5px"></ul>
       </div>
     </div>
@@ -854,7 +854,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
 
   <section id="delivery">
     <h2><span class="no">07</span>本地化 / 实时更新与自动发布 / 交付形态</h2>
-    <p class="lead">所有数据与依赖本地落盘，按课堂口述的「实时更新、自动发布」要求提供定时管道与刷新验证。</p>
+    <p class="lead">所有数据与依赖本地落盘，提供每日定时管道与刷新验证，实现实时更新与自动发布。</p>
     <div class="scopegrid">
       <div class="card"><h3 style="margin:0 0 8px;font-size:15px;color:var(--p)">本地化与信息安全</h3>
         <ul class="checklist" style="font-size:12.5px">
@@ -862,7 +862,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
           <li>不使用云端大模型处理企业名称 / 经营内容；查询与关键词匹配<b>全部在浏览器本地完成</b>，输入不出本机、不写 localStorage。</li>
           <li>「刷新数据」仅访问 <b>World Bank keyless 公开 API</b> 作连通性与数值校验，请求 URL 不含任何企业标识；断网时如实标注离线，不伪造成功。</li>
           <li>零 API key、零境外瓦片、零外部脚本 / 样式；来源 URL 在规则库中以纯文本给出，不加载外部资源。</li>
-          <li>老师允许「调用其他的一些数据库，只要能满足它的功能」；本平台只调用公开、免费、可署名的开放数据源，许可见 <code>02-data-source-audit.md</code>。</li>
+          <li>数据源满足功能即可：本平台只调用公开、免费、可署名的开放数据源，不依赖付费或需授权的数据库，许可见 <code>02-data-source-audit.md</code>。</li>
         </ul>
       </div>
       <div class="card"><h3 style="margin:0 0 8px;font-size:15px;color:var(--p)">实时更新与「自动发布」</h3>
@@ -871,7 +871,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
           <li><b>线上自动发布</b>：<code>.github/workflows/auto-update.yml</code> 定时（每日）或手动触发 → 实抓 → 快照 diff → 重建网页 / 小程序数据 → 有变化自动提交，GitHub Pages 随之更新；CHANGELOG 留痕。</li>
           <li><b>小程序</b>：随管道重建内嵌数据快照；真机发布仍需微信开发者工具上传与审核，教学原型<b>不含云端后台</b>，不声称已上线。</li>
           <li>「临时事件验证」注入的是<b>真实公告的历史重放</b>（__JUMPSHORT__），用于证明「变化 → 分数」链路，不是实时新事件。</li>
-          <li>老师：「我并没有要求你这个程序要细到什么程度……把控主要的一些风险合规的变化动态就可以了」；本平台以此为范围，不宣称覆盖全部法规。</li>
+          <li>平台定位为教学演示原型：聚焦主要风险合规变化动态的把控，不宣称覆盖全部法规。</li>
         </ul>
       </div>
     </div>
@@ -879,7 +879,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
 
   <section id="kb">
     <h2><span class="no">08</span>知识库与检索问答（RAG 的「检索」部分）</h2>
-    <p class="lead">课堂二次说明：用 RAG 构建本地化知识库，知识库要分类；新闻结构化后更新进知识库。本平台把结构化公告与指标口径写入分类知识库，检索在浏览器本地完成，不调用大模型。</p>
+    <p class="lead">用本地检索（RAG 思路）构建分类知识库；新闻结构化后更新进知识库。本平台把结构化公告与指标口径写入分类知识库，检索在浏览器本地完成，不调用大模型。</p>
     __KBSEC__
   </section>
 
@@ -916,7 +916,7 @@ const $ = id => document.getElementById(id);
 function esc(s){return String(s===null||s===undefined?'':s).replace(/[&<>"']/g,function(c){
   return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 
-/* 课堂口述 P21：输入公司名「或描述它的业务」→ 感知各国风险。
+/* 输入公司名「或描述它的业务」→ 感知各国风险。
    业务描述调整关注优先级的阅读顺序，并决定业务加权综合分的维度权重；不改各维度分数与方向。 */
 function matchBusiness(text){
   const t=String(text||''), hits=[];
@@ -952,7 +952,7 @@ function bizHtml(scope,hits){
   h+=' <span class="muted">输入不出本机、不上传、不落盘。</span></div>';
   return h;
 }
-/* 课堂口述 P24：根据风险评估提供「法务咨询 / 解决方案」。
+/* 根据风险评估提供「法务咨询 / 解决方案」。
    以下为流程性动作模板（监测 / 核验 / 复核），不是法律结论。 */
 function actionPlanHtml(alerts){
   let h='<div style="margin-top:14px"><b style="font-size:13px">合规处置清单 · 法务咨询 / 解决方案的执行层模板</b>'+
@@ -972,7 +972,7 @@ function actionPlanHtml(alerts){
   return h;
 }
 
-/* 课堂口述 P21：框架级「全球的大致法律数据库」→ 规则 / 事件索引视图 */
+/* 框架级「全球的大致法律数据库」→ 规则 / 事件索引视图 */
 function renderRuleSources(){
   let h='<table><thead><tr><th>数据源</th><th>许可 / 更新频率</th><th style="width:60px">条目</th></tr></thead><tbody>';
   D.rules.sources.forEach(function(s){
@@ -1252,9 +1252,9 @@ md.append("**口径**：v2.0（新闻结构化 + 两层降维），5 维等权�
 md.append(f"**数据时间**：{PAYLOAD['meta']['fetch_stamp']}　｜　"
           f"**OpenSanctions 版本**：{PAYLOAD['meta']['os_run']}　｜　"
           f"**World Bank lastupdated**：{PAYLOAD['meta']['wb_lastupdated']}\n")
-md.append("**课堂口述对齐（第七周逐字稿 P20–P25）**：P21 输入公司名或业务描述即可感知各国风险、"
-          "先建一个「全球的大致法律数据库」、只关注主要出口市场；P22 全部本地化、实时更新与自动发布；"
-          "P23 风险是规则变化带来的不确定性损失；P24 交付法务咨询 / 解决方案。"
+md.append("**功能与定位对照**：输入公司名或业务描述即可感知各国风险；"
+          "先建一个「全球的大致法律数据库」、只关注主要出口市场；数据全部本地化、实时更新与自动发布；"
+          "风险关注规则变化带来的不确定性损失；交付法务咨询 / 解决方案。"
           "对应实现见网页「⑤ 全球合规规则库」「⑦ 本地化 / 自动发布 / 交付」与本报告「合规处置清单」小节。\n")
 md.append("\n---\n")
 
@@ -1301,7 +1301,7 @@ for f in FIRMS:
     md.append("")
 
     md.append("### 合规处置清单 · 法务咨询 / 解决方案的执行层模板\n")
-    md.append("> 依据课堂口述 P24「根据风险评估……你要给他提供一些法务咨询，或者说解决方案」。"
+    md.append("> 依据「根据风险评估提供法务咨询 / 解决方案」的定位。"
               "以下**全部为流程性动作**（监测 / 核验 / 复核 / 提请），**不是法律结论**，"
               "不含法条适用、处罚判断或合规结论；具体法务咨询意见与解决方案由本人或执业律师出具，"
               "或由执业律师出具。课程规定报告核心论述不得由 AI 代做。\n")
@@ -1314,13 +1314,13 @@ for f in FIRMS:
                   f"{ap['trigger']} | {ap['freq']} | {ap['owner']} |")
     md.append("")
 
-    md.append("### 业务描述如何参与查询（课堂口述 P21）\n")
+    md.append("### 业务描述如何参与查询\n")
     biz = [r for r in BUSINESS_RULES if any(k in f["scope"] for k in r["keys"])]
     md.append(f"- 示例经营范围：`{f['scope']}`；按公开的确定性关键词规则表命中 **{len(biz)}** 个关注维度："
               f"{('、'.join(r['dim'] for r in biz)) if biz else '未命中，按完整五维基线展示'}。")
     md.append("- 该映射**调整关注提示与处置清单的阅读优先级**，并决定业务加权综合分的维度权重（命中维度 1.5，其余 1）；"
               "各维度分数与方向不变（口径见 `04-口径与方向决策说明.md`）；匹配在浏览器本地完成，输入不出本机。")
-    md.append("- 课堂口述要求「输入公司名或描述业务即可感知各国风险」，本表即该功能的可核验记录；"
+    md.append("- 目标是「输入公司名或描述业务即可感知各国风险」，本表即该功能的可核验记录；"
               "规则库（框架级全球合规规则 / 事件索引）见 `data/legal_rules.json` 与网页「⑤ 全球合规规则库」一节。\n")
 
     md.append("### 该画像与「自动更新」的关联\n")

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14 02:49:35 +0000",
+  "fetched_at": "2026-12-14 17:20:37 +0800",
   "stage": 2,
   "purpose": "五维风险数据统一抓取；全部数值来自真实 HTTP 请求，无推测值",
   "countries": [
@@ -53,18 +53,6 @@
         "unit": "−2.5~2.5",
         "usage": "合同法务（v2.0 口径）",
         "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/GOV_WGI_RL.EST?format=json&per_page=500&date=2010:2025"
-      },
-      "NE.TRD.GNFS.ZS": {
-        "name_zh": "货物与服务贸易占 GDP 比重",
-        "unit": "%",
-        "usage": "贸易合规（备用）",
-        "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=500&date=2010:2025"
-      },
-      "IC.FRM.DURS": {
-        "name_zh": "开办企业所需天数",
-        "unit": "天",
-        "usage": "合同法务（v1.0 报告版口径，仅作对照）",
-        "url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/IC.FRM.DURS?format=json&per_page=500&date=2010:2025"
       },
       "LP.LPI.OVRL.XQ": {
         "name_zh": "物流绩效指数 LPI 总体得分",
@@ -173,171 +161,6 @@
         "source": "World Bank Open Data API",
         "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/GOV_WGI_RL.EST?format=json&per_page=500&date=2010:2025",
         "api_lastupdated": "2026-09-25"
-      },
-      {
-        "iso3": "ARE",
-        "indicator": "NE.TRD.GNFS.ZS",
-        "indicator_name": "货物与服务贸易占 GDP 比重",
-        "unit": "%",
-        "year": "2023",
-        "value": 199.044950127107,
-        "source": "World Bank Open Data API",
-        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=500&date=2010:2025",
-        "api_lastupdated": "2026-11-11"
-      },
-      {
-        "iso3": "BRA",
-        "indicator": "NE.TRD.GNFS.ZS",
-        "indicator_name": "货物与服务贸易占 GDP 比重",
-        "unit": "%",
-        "year": "2025",
-        "value": 35.2914822615074,
-        "source": "World Bank Open Data API",
-        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=500&date=2010:2025",
-        "api_lastupdated": "2026-11-11"
-      },
-      {
-        "iso3": "DEU",
-        "indicator": "NE.TRD.GNFS.ZS",
-        "indicator_name": "货物与服务贸易占 GDP 比重",
-        "unit": "%",
-        "year": "2025",
-        "value": 78.5128112199127,
-        "source": "World Bank Open Data API",
-        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=500&date=2010:2025",
-        "api_lastupdated": "2026-11-11"
-      },
-      {
-        "iso3": "IND",
-        "indicator": "NE.TRD.GNFS.ZS",
-        "indicator_name": "货物与服务贸易占 GDP 比重",
-        "unit": "%",
-        "year": "2025",
-        "value": 46.2682006859907,
-        "source": "World Bank Open Data API",
-        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=500&date=2010:2025",
-        "api_lastupdated": "2026-11-11"
-      },
-      {
-        "iso3": "MEX",
-        "indicator": "NE.TRD.GNFS.ZS",
-        "indicator_name": "货物与服务贸易占 GDP 比重",
-        "unit": "%",
-        "year": "2025",
-        "value": 79.9239525815655,
-        "source": "World Bank Open Data API",
-        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=500&date=2010:2025",
-        "api_lastupdated": "2026-11-11"
-      },
-      {
-        "iso3": "RUS",
-        "indicator": "NE.TRD.GNFS.ZS",
-        "indicator_name": "货物与服务贸易占 GDP 比重",
-        "unit": "%",
-        "year": "2025",
-        "value": 33.7100508676248,
-        "source": "World Bank Open Data API",
-        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=500&date=2010:2025",
-        "api_lastupdated": "2026-11-11"
-      },
-      {
-        "iso3": "USA",
-        "indicator": "NE.TRD.GNFS.ZS",
-        "indicator_name": "货物与服务贸易占 GDP 比重",
-        "unit": "%",
-        "year": "2024",
-        "value": 25.0160172978284,
-        "source": "World Bank Open Data API",
-        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=500&date=2010:2025",
-        "api_lastupdated": "2026-11-11"
-      },
-      {
-        "iso3": "VNM",
-        "indicator": "NE.TRD.GNFS.ZS",
-        "indicator_name": "货物与服务贸易占 GDP 比重",
-        "unit": "%",
-        "year": "2025",
-        "value": 190.336808817292,
-        "source": "World Bank Open Data API",
-        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/NE.TRD.GNFS.ZS?format=json&per_page=500&date=2010:2025",
-        "api_lastupdated": "2026-11-11"
-      },
-      {
-        "iso3": "BRA",
-        "indicator": "IC.FRM.DURS",
-        "indicator_name": "开办企业所需天数",
-        "unit": "天",
-        "year": "2025",
-        "value": 30.88023186,
-        "source": "World Bank Open Data API",
-        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/IC.FRM.DURS?format=json&per_page=500&date=2010:2025",
-        "api_lastupdated": "2026-11-11"
-      },
-      {
-        "iso3": "DEU",
-        "indicator": "IC.FRM.DURS",
-        "indicator_name": "开办企业所需天数",
-        "unit": "天",
-        "year": "2025",
-        "value": 23.97075272,
-        "source": "World Bank Open Data API",
-        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/IC.FRM.DURS?format=json&per_page=500&date=2010:2025",
-        "api_lastupdated": "2026-11-11"
-      },
-      {
-        "iso3": "IND",
-        "indicator": "IC.FRM.DURS",
-        "indicator_name": "开办企业所需天数",
-        "unit": "天",
-        "year": "2025",
-        "value": 11.35605431,
-        "source": "World Bank Open Data API",
-        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/IC.FRM.DURS?format=json&per_page=500&date=2010:2025",
-        "api_lastupdated": "2026-11-11"
-      },
-      {
-        "iso3": "MEX",
-        "indicator": "IC.FRM.DURS",
-        "indicator_name": "开办企业所需天数",
-        "unit": "天",
-        "year": "2023",
-        "value": 18.03323746,
-        "source": "World Bank Open Data API",
-        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/IC.FRM.DURS?format=json&per_page=500&date=2010:2025",
-        "api_lastupdated": "2026-11-11"
-      },
-      {
-        "iso3": "RUS",
-        "indicator": "IC.FRM.DURS",
-        "indicator_name": "开办企业所需天数",
-        "unit": "天",
-        "year": "2019",
-        "value": 22.53418922,
-        "source": "World Bank Open Data API",
-        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/IC.FRM.DURS?format=json&per_page=500&date=2010:2025",
-        "api_lastupdated": "2026-11-11"
-      },
-      {
-        "iso3": "USA",
-        "indicator": "IC.FRM.DURS",
-        "indicator_name": "开办企业所需天数",
-        "unit": "天",
-        "year": "2024",
-        "value": 15.70630932,
-        "source": "World Bank Open Data API",
-        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/IC.FRM.DURS?format=json&per_page=500&date=2010:2025",
-        "api_lastupdated": "2026-11-11"
-      },
-      {
-        "iso3": "VNM",
-        "indicator": "IC.FRM.DURS",
-        "indicator_name": "开办企业所需天数",
-        "unit": "天",
-        "year": "2023",
-        "value": 13.15211105,
-        "source": "World Bank Open Data API",
-        "source_url": "https://api.worldbank.org/v2/country/USA;DEU;VNM;IND;BRA;ARE;MEX;RUS/indicator/IC.FRM.DURS?format=json&per_page=500&date=2010:2025",
-        "api_lastupdated": "2026-11-11"
       },
       {
         "iso3": "ARE",
@@ -751,178 +574,6 @@
           "2010": -0.5764571
         }
       },
-      "NE.TRD.GNFS.ZS": {
-        "ARE": {
-          "2023": 199.044950127107,
-          "2022": 185.741660631894,
-          "2021": 182.909401076776,
-          "2020": 181.291940227998,
-          "2019": 163.822149025614,
-          "2018": 154.747042166299,
-          "2017": 165.476523652994,
-          "2016": 165.394966240337,
-          "2015": 164.286142899252,
-          "2014": 159.515630313713,
-          "2013": 157.398122639247,
-          "2012": 156.637656972961,
-          "2011": 144.176829734392,
-          "2010": 135.485740301669
-        },
-        "BRA": {
-          "2025": 35.2914822615074,
-          "2024": 35.5845239386244,
-          "2023": 33.6662298301438,
-          "2022": 38.8160659763397,
-          "2021": 37.6563307598082,
-          "2020": 32.3020785437939,
-          "2019": 28.8902578698964,
-          "2018": 28.8762033763866,
-          "2017": 24.3197343743057,
-          "2016": 24.5336820777006,
-          "2015": 26.95362593736,
-          "2014": 24.6854058131291,
-          "2013": 25.7859573274674,
-          "2012": 25.1142736107398,
-          "2011": 23.9344051758721,
-          "2010": 22.772178113177
-        },
-        "DEU": {
-          "2025": 78.5128112199127,
-          "2024": 79.0907305894936,
-          "2023": 81.9625483787634,
-          "2022": 88.7857542130501,
-          "2021": 79.9195348609851,
-          "2020": 72.9335327120137,
-          "2019": 79.0732427175683,
-          "2018": 79.1252260463654,
-          "2017": 77.4548394742448,
-          "2016": 76.0059902166055,
-          "2015": 77.7565815686922,
-          "2014": 76.8483516336234,
-          "2013": 77.5860288576931,
-          "2012": 79.3316495670315,
-          "2011": 78.433002901442,
-          "2010": 73.8852351200263
-        },
-        "IND": {
-          "2025": 46.2682006859907,
-          "2024": 45.9166907678748,
-          "2023": 46.3229520582338,
-          "2022": 50.6979382758042,
-          "2021": 45.4230887840446,
-          "2020": 37.7581053292768,
-          "2019": 39.9054035306442,
-          "2018": 43.6169693323889,
-          "2017": 40.7424969545225,
-          "2016": 40.082485713276,
-          "2015": 41.9229138658647,
-          "2014": 48.9221857470669,
-          "2013": 53.8441319466777,
-          "2012": 55.7937217287511,
-          "2011": 55.6238800135298,
-          "2010": 49.2552064974161
-        },
-        "MEX": {
-          "2025": 79.9239525815655,
-          "2024": 75.4259015415068,
-          "2023": 73.7390758255664,
-          "2022": 88.7984855897261,
-          "2021": 83.0692976264524,
-          "2020": 76.8545557151738,
-          "2019": 77.4619722509459,
-          "2018": 80.212661650262,
-          "2017": 76.95212604414,
-          "2016": 75.6903034088551,
-          "2015": 70.4129746799259,
-          "2014": 64.0984090315875,
-          "2013": 62.6916747661852,
-          "2012": 64.2579318938989,
-          "2011": 62.1623872764498,
-          "2010": 59.2733845336286
-        },
-        "RUS": {
-          "2025": 33.7100508676248,
-          "2024": 39.4184058815423,
-          "2023": 41.3395116492933,
-          "2022": 42.7663082313349,
-          "2021": 50.5861954621752,
-          "2020": 45.9669082029127,
-          "2019": 49.2287536619033,
-          "2018": 51.5809003703964,
-          "2017": 46.8765243371311,
-          "2016": 46.5181198396096,
-          "2015": 49.3593493116887,
-          "2014": 47.8013412628116,
-          "2013": 46.287149400499,
-          "2012": 47.1513903857957,
-          "2011": 48.0353994077919,
-          "2010": 50.3555054872589
-        },
-        "USA": {
-          "2024": 25.0160172978284,
-          "2023": 24.9292981752847,
-          "2022": 26.9078981557739,
-          "2021": 25.2327260228331,
-          "2020": 23.1399437509149,
-          "2019": 26.2584806245428,
-          "2018": 27.4453591302618,
-          "2017": 27.1253382222874,
-          "2016": 26.4525977865465,
-          "2015": 27.6882139340768,
-          "2014": 29.906569337428,
-          "2013": 29.9413062848227,
-          "2012": 30.681839575193,
-          "2011": 30.842478575914,
-          "2010": 28.2198829408336
-        },
-        "VNM": {
-          "2025": 190.336808817292,
-          "2024": 173.885260216071,
-          "2023": 164.995585455876,
-          "2022": 183.153619147836,
-          "2021": 186.675832836814,
-          "2020": 163.245862814935,
-          "2019": 164.704215031408,
-          "2018": 164.663936775893,
-          "2017": 160.98008365887,
-          "2016": 145.409507973118,
-          "2015": 144.914228195237,
-          "2014": 135.410521454361,
-          "2013": 130.846354866743,
-          "2012": 123.224116745985,
-          "2011": 125.260577940829,
-          "2010": 113.977687539714
-        }
-      },
-      "IC.FRM.DURS": {
-        "BRA": {
-          "2025": 30.88023186
-        },
-        "DEU": {
-          "2025": 23.97075272,
-          "2021": 122.3317261
-        },
-        "IND": {
-          "2025": 11.35605431,
-          "2022": 23.76337814,
-          "2014": 17.77966881
-        },
-        "MEX": {
-          "2023": 18.03323746,
-          "2010": 53.98458481
-        },
-        "RUS": {
-          "2019": 22.53418922,
-          "2012": 56.28852463
-        },
-        "USA": {
-          "2024": 15.70630932
-        },
-        "VNM": {
-          "2023": 13.15211105,
-          "2015": 11.39437675
-        }
-      },
       "LP.LPI.OVRL.XQ": {
         "ARE": {
           "2022": 4,
@@ -1201,45 +852,54 @@
         }
       }
     },
-    "errors": []
+    "errors": [
+      {
+        "indicator": "NE.TRD.GNFS.ZS",
+        "error": "RemoteDisconnected: Remote end closed connection without response | curl rc=35 b'curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\\r\\n'"
+      },
+      {
+        "indicator": "IC.FRM.DURS",
+        "error": "RemoteDisconnected: Remote end closed connection without response | curl rc=35 b'curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\\r\\n'"
+      }
+    ]
   },
   "opensanctions": {
     "index_url": "https://data.opensanctions.org/datasets/latest/index.json",
     "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；不含个人信息落盘",
-    "run_time": "2026-12-14T02:46:29",
+    "run_time": "2026-12-14T09:17:18",
     "datasets": [
       {
         "name": "un_sc_sanctions",
         "title": "UN Security Council Consolidated Sanctions",
-        "version": "20261214000104-mfs",
-        "last_export": "2026-12-14T00:01:04",
+        "version": "20261214080108-ztx",
+        "last_export": "2026-12-14T08:01:08",
         "last_change": "2026-12-11T00:01:07",
         "target_count": 1002,
         "entity_count": 2912,
         "countries_in_stats": 78,
-        "statistics_url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261214000104-mfs/statistics.json"
+        "statistics_url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261214080108-ztx/statistics.json"
       },
       {
         "name": "us_ofac_sdn",
         "title": "US OFAC Specially Designated Nationals (SDN) List",
-        "version": "20261214021139-fis",
-        "last_export": "2026-12-14T02:11:39",
+        "version": "20261214081707-ncp",
+        "last_export": "2026-12-14T08:17:07",
         "last_change": "2026-12-10T16:10:04",
         "target_count": 20616,
         "entity_count": 73279,
         "countries_in_stats": 195,
-        "statistics_url": "https://data.opensanctions.org/artifacts/us_ofac_sdn/20261214021139-fis/statistics.json"
+        "statistics_url": "https://data.opensanctions.org/artifacts/us_ofac_sdn/20261214081707-ncp/statistics.json"
       },
       {
         "name": "eu_fsf",
         "title": "EU Financial Sanctions Files (FSF)",
-        "version": "20261214005741-ein",
-        "last_export": "2026-12-14T00:57:41",
+        "version": "20261214085803-ese",
+        "last_export": "2026-12-14T08:58:03",
         "last_change": "2026-12-10T16:58:35",
         "target_count": 6333,
         "entity_count": 16486,
         "countries_in_stats": 115,
-        "statistics_url": "https://data.opensanctions.org/artifacts/eu_fsf/20261214005741-ein/statistics.json"
+        "statistics_url": "https://data.opensanctions.org/artifacts/eu_fsf/20261214085803-ese/statistics.json"
       }
     ],
     "country_targets": {
@@ -1334,9 +994,9 @@
     "license": "政府公开信息 · 注明来源 · 控频抓取",
     "errors": [],
     "transport": "curl",
-    "urllib_error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "urllib_error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>",
     "bytes": 28839,
-    "page_make_time": "2026-12-14 08:39:25",
+    "page_make_time": "2026-12-14 11:15:40",
     "keyword_hits": {
       "反倾销": 21,
       "反补贴": 4,

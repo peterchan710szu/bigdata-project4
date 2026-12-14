@@ -463,7 +463,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 36px;color:var(--muted);f
     <h2><span class="no">02</span>知识库分类</h2>
     <div class="card">
       <table><thead><tr><th>类别</th><th>性质</th><th>知识单元粒度</th><th>条数</th><th>内容</th></tr></thead><tbody>__CATTABLE__</tbody></table>
-      <p class="small muted" style="margin:10px 0 0">老师把知识库分为「法律法规类」和「常识类」，并要求新闻结构化后入库。本库据此分为：新闻事件类（动态事件）、制度信息类（客观制度信息）、指标口径类（方法口径）、国别常识类（常识）、数据来源类（方法口径）。</p>
+      <p class="small muted" style="margin:10px 0 0">知识库按用途分类，新闻经结构化后入库。分为：新闻事件类（动态事件）、制度信息类（客观制度信息）、指标口径类（方法口径）、国别常识类（常识）、数据来源类（方法口径）。</p>
     </div>
   </section>
 
