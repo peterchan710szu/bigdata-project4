@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15 00:08:04 +0800",
+  "fetched_at": "2026-12-15 18:16:04 +0000",
   "stage": "2b",
   "purpose": "为灰色国家补充可核验的官方清单线索；线索层不参与 8 国 × 5 维评分",
   "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
@@ -7,32 +7,32 @@
     {
       "name": "un_sc_sanctions",
       "title": "UN Security Council Consolidated Sanctions",
-      "version": "20261214160104-lne",
-      "last_export": "2026-12-14T16:01:04",
-      "last_change": "2026-12-11T00:01:07",
+      "version": "20261215160105-ckx",
+      "last_export": "2026-12-15T16:01:05",
+      "last_change": "2026-12-15T08:05:47",
       "target_count": 1002,
       "countries_in_stats": 78,
-      "statistics_url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261214160104-lne/statistics.json"
+      "statistics_url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261215160105-ckx/statistics.json"
     },
     {
       "name": "us_ofac_sdn",
       "title": "US OFAC Specially Designated Nationals (SDN) List",
-      "version": "20261214143552-fgr",
-      "last_export": "2026-12-14T14:35:52",
-      "last_change": "2026-12-10T16:10:04",
-      "target_count": 20616,
+      "version": "20261215164701-ezw",
+      "last_export": "2026-12-15T16:47:01",
+      "last_change": "2026-12-15T16:10:04",
+      "target_count": 20624,
       "countries_in_stats": 195,
-      "statistics_url": "https://data.opensanctions.org/artifacts/us_ofac_sdn/20261214143552-fgr/statistics.json"
+      "statistics_url": "https://data.opensanctions.org/artifacts/us_ofac_sdn/20261215164701-ezw/statistics.json"
     },
     {
       "name": "eu_fsf",
       "title": "EU Financial Sanctions Files (FSF)",
-      "version": "20261214145704-jjw",
-      "last_export": "2026-12-14T14:57:04",
-      "last_change": "2026-12-10T16:58:35",
-      "target_count": 6333,
+      "version": "20261215165841-oex",
+      "last_export": "2026-12-15T16:58:41",
+      "last_change": "2026-12-15T08:57:04",
+      "target_count": 6332,
       "countries_in_stats": 115,
-      "statistics_url": "https://data.opensanctions.org/artifacts/eu_fsf/20261214145704-jjw/statistics.json"
+      "statistics_url": "https://data.opensanctions.org/artifacts/eu_fsf/20261215165841-oex/statistics.json"
     }
   ],
   "coverage": {
@@ -68,8 +68,8 @@
       "label": "Russia",
       "un": 12,
       "ofac": 5602,
-      "eu": 2237,
-      "total": 7851
+      "eu": 2236,
+      "total": 7850
     },
     {
       "code": "ir",
@@ -251,9 +251,9 @@
       "code": "kh",
       "label": "Cambodia",
       "un": 0,
-      "ofac": 188,
+      "ofac": 195,
       "eu": 0,
-      "total": 188
+      "total": 195
     },
     {
       "code": "de",
@@ -1192,6 +1192,14 @@
       "total": 11
     },
     {
+      "code": "la",
+      "label": "Laos",
+      "un": 0,
+      "ofac": 10,
+      "eu": 0,
+      "total": 10
+    },
+    {
       "code": "lt",
       "label": "Lithuania",
       "un": 0,
@@ -1230,14 +1238,6 @@
       "ofac": 10,
       "eu": 0,
       "total": 10
-    },
-    {
-      "code": "la",
-      "label": "Laos",
-      "un": 0,
-      "ofac": 9,
-      "eu": 0,
-      "total": 9
     },
     {
       "code": "nz",
