@@ -1,47 +1,47 @@
 {
-  "created_at": "2026-12-15T18:16:05.146710+00:00",
-  "snapshot": "20261215T181605Z.json",
-  "baseline": "20261214T181449Z.json",
+  "created_at": "2026-12-16T17:29:11.012129+00:00",
+  "snapshot": "20261216T172911Z.json",
+  "baseline": "20261215T181605Z.json",
   "key_count": 164,
   "diff": {
     "added": {},
     "removed": {},
     "changed": {
-      "os/targets/RUS": {
-        "old": 7851,
-        "new": 7850
-      },
-      "os/last_change/us_ofac_sdn": {
-        "old": "2026-12-10T16:10:04",
-        "new": "2026-12-15T16:10:04"
-      },
-      "meta/os_run_time": {
-        "old": "2026-12-14T16:02:45",
-        "new": "2026-12-15T18:06:49"
-      },
       "os/version/us_ofac_sdn": {
-        "old": "20261214143552-fgr",
-        "new": "20261215164701-ezw"
+        "old": "20261215164701-ezw",
+        "new": "20261216161004-omw"
       },
-      "os/version/un_sc_sanctions": {
-        "old": "20261214160104-lne",
-        "new": "20261215160105-ckx"
+      "meta/source_file": {
+        "old": "risk_sources_2026-12-15.json",
+        "new": "risk_sources_2026-12-16.json"
       },
-      "os/last_change/un_sc_sanctions": {
-        "old": "2026-12-11T00:01:07",
-        "new": "2026-12-15T08:05:47"
+      "meta/mofcom_page_make_time": {
+        "old": "2026-12-14 11:15:40",
+        "new": "2026-12-16 17:39:49"
       },
-      "meta/fetched_at": {
-        "old": "2026-12-15 00:03:40 +0800",
-        "new": "2026-12-15 18:15:39 +0000"
+      "os/targets/MEX": {
+        "old": 1285,
+        "new": 1284
       },
       "os/version/eu_fsf": {
-        "old": "20261214145704-jjw",
-        "new": "20261215165841-oex"
+        "old": "20261215165841-oex",
+        "new": "20261216165705-cwg"
       },
-      "os/last_change/eu_fsf": {
-        "old": "2026-12-10T16:58:35",
-        "new": "2026-12-15T08:57:04"
+      "os/last_change/us_ofac_sdn": {
+        "old": "2026-12-15T16:10:04",
+        "new": "2026-12-16T14:18:56"
+      },
+      "meta/os_run_time": {
+        "old": "2026-12-15T18:06:49",
+        "new": "2026-12-16T17:25:01"
+      },
+      "meta/fetched_at": {
+        "old": "2026-12-15 18:15:39 +0000",
+        "new": "2026-12-16 17:29:04 +0000"
+      },
+      "os/version/un_sc_sanctions": {
+        "old": "20261215160105-ckx",
+        "new": "20261216160105-els"
       }
     }
   },
