@@ -83,7 +83,8 @@ with tempfile.TemporaryDirectory() as td:
 
     # 动态基线：期望值从本次内嵌数据推导，每日实抓更新后仍可严格校验
     f0 = payload["firms"][0]["key"]
-    exp_overall = f"{float(payload['firm_profiles'][f0]['overall']):.1f}"
+    # 页面综合分以 JS 数字渲染（Math.round(x*10)/10 后直接拼接，38.0 显示为 38），用 %g 对齐
+    exp_overall = "%g" % round(float(payload["firm_profiles"][f0]["overall"]), 1)
     cell = web_map[("VNM", "贸易合规")]
     exp_calc = f"{float(cell['score']):.1f}"
     r4 = lambda v: "%g" % round(float(v), 4)  # noqa: E731  与页面 fnum() 的显示规则一致

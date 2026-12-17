@@ -351,7 +351,11 @@ for _e in EVENTS:
     TYPE_COUNTS[_e["mtype"]] = TYPE_COUNTS.get(_e["mtype"], 0) + 1
 _ok = [c["iso3"] for c in COUNTRIES
        if all(num(CELLMAP[(c["iso3"], d)]["score"]) is not None for d in DIMENSIONS)]
-PCA = sm.pca_check([[num(CELLMAP[(i, d)]["score"]) for d in DIMENSIONS] for i in _ok])
+if len(_ok) >= 3:
+    PCA = sm.pca_check([[num(CELLMAP[(i, d)]["score"]) for d in DIMENSIONS] for i in _ok])
+else:
+    PCA = {"available": False,
+           "note": "有效分数的国家或维度不足（上游指标缺失时如实降级，未填充推测值），本轮未做主成分检查"}
 PCA["countries"] = _ok
 KB_PATH = DATA / "knowledge_base.json"
 KB = json.loads(KB_PATH.read_text(encoding="utf-8")) if KB_PATH.exists() else None

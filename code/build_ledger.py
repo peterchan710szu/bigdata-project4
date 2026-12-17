@@ -140,6 +140,10 @@ def pca_result():
     ok = [(n, i) for n, i in COUNTRIES
           if all(isinstance(r["score"], float) for r in rows if r["name"] == n)]
     matrix = [[r["score"] for r in rows if r["name"] == n] for n, _i in ok]
+    if len(ok) < 3 or (matrix and len(matrix[0]) < 2):
+        return {"available": False, "countries": [i for _n, i in ok],
+                "note": "有效分数的国家或维度不足（上游 World Bank 等指标缺失时如实降级，未填充推测值），"
+                        "本轮未做主成分检查"}
     res = sm.pca_check(matrix)
     res["countries"] = [i for _n, i in ok]
     return res

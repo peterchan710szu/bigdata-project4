@@ -335,6 +335,9 @@ def pca_check(score_matrix: list[list[float]]) -> dict:
     except ImportError:
         return {"available": False, "note": "未安装 numpy，未做主成分检查"}
     x = np.array(score_matrix, dtype=float)
+    if x.ndim < 2 or x.shape[0] < 3 or x.shape[1] < 2 or not np.isfinite(x).all():
+        return {"available": False,
+                "note": "有效分数的国家或维度不足（上游指标缺失时如实降级，未填充推测值），本轮未做主成分检查"}
     z = (x - x.mean(axis=0)) / x.std(axis=0, ddof=1)
     u, s, vt = np.linalg.svd(z, full_matrices=False)
     var = s ** 2 / (s ** 2).sum()

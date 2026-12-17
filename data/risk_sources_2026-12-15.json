@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15 18:15:39 +0000",
+  "fetched_at": "2026-12-15 00:03:40 +0800",
   "stage": 2,
   "purpose": "五维风险数据统一抓取；全部数值来自真实 HTTP 请求，无推测值",
   "countries": [
@@ -1206,40 +1206,40 @@
   "opensanctions": {
     "index_url": "https://data.opensanctions.org/datasets/latest/index.json",
     "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；不含个人信息落盘",
-    "run_time": "2026-12-15T18:06:49",
+    "run_time": "2026-12-14T16:02:45",
     "datasets": [
       {
         "name": "un_sc_sanctions",
         "title": "UN Security Council Consolidated Sanctions",
-        "version": "20261215160105-ckx",
-        "last_export": "2026-12-15T16:01:05",
-        "last_change": "2026-12-15T08:05:47",
+        "version": "20261214160104-lne",
+        "last_export": "2026-12-14T16:01:04",
+        "last_change": "2026-12-11T00:01:07",
         "target_count": 1002,
         "entity_count": 2912,
         "countries_in_stats": 78,
-        "statistics_url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261215160105-ckx/statistics.json"
+        "statistics_url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261214160104-lne/statistics.json"
       },
       {
         "name": "us_ofac_sdn",
         "title": "US OFAC Specially Designated Nationals (SDN) List",
-        "version": "20261215164701-ezw",
-        "last_export": "2026-12-15T16:47:01",
-        "last_change": "2026-12-15T16:10:04",
-        "target_count": 20624,
-        "entity_count": 73310,
+        "version": "20261214143552-fgr",
+        "last_export": "2026-12-14T14:35:52",
+        "last_change": "2026-12-10T16:10:04",
+        "target_count": 20616,
+        "entity_count": 73279,
         "countries_in_stats": 195,
-        "statistics_url": "https://data.opensanctions.org/artifacts/us_ofac_sdn/20261215164701-ezw/statistics.json"
+        "statistics_url": "https://data.opensanctions.org/artifacts/us_ofac_sdn/20261214143552-fgr/statistics.json"
       },
       {
         "name": "eu_fsf",
         "title": "EU Financial Sanctions Files (FSF)",
-        "version": "20261215165841-oex",
-        "last_export": "2026-12-15T16:58:41",
-        "last_change": "2026-12-15T08:57:04",
-        "target_count": 6332,
-        "entity_count": 16485,
+        "version": "20261214145704-jjw",
+        "last_export": "2026-12-14T14:57:04",
+        "last_change": "2026-12-10T16:58:35",
+        "target_count": 6333,
+        "entity_count": 16486,
         "countries_in_stats": 115,
-        "statistics_url": "https://data.opensanctions.org/artifacts/eu_fsf/20261215165841-oex/statistics.json"
+        "statistics_url": "https://data.opensanctions.org/artifacts/eu_fsf/20261214145704-jjw/statistics.json"
       }
     ],
     "country_targets": {
@@ -1303,9 +1303,9 @@
         "by_dataset": {
           "un_sc_sanctions": 12,
           "us_ofac_sdn": 5602,
-          "eu_fsf": 2236
+          "eu_fsf": 2237
         },
-        "total": 7850
+        "total": 7851
       }
     },
     "delta": {
@@ -1334,7 +1334,7 @@
     "license": "政府公开信息 · 注明来源 · 控频抓取",
     "errors": [],
     "transport": "curl",
-    "urllib_error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "urllib_error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>",
     "bytes": 28839,
     "page_make_time": "2026-12-14 11:15:40",
     "keyword_hits": {

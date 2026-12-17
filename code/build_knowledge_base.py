@@ -161,16 +161,32 @@ for iso in ISO:
     parts = []
     for dim in sm.DIMENSIONS:
         c = CELL[(iso, dim)]
-        parts.append(f"{dim} {c['score']} 分（{c['value']:.3f} {c['unit']}）" if c["value"] is not None else f"{dim} NA")
-    overall = sum(CELL[(iso, d)]["score"] for d in sm.DIMENSIONS) / len(sm.DIMENSIONS)
+        parts.append(f"{dim} {c['score']} 分（{c['value']:.3f} {c['unit']}）"
+                     if isinstance(c["score"], float) and c["value"] is not None else f"{dim} NA")
+    scored = [CELL[(iso, d)]["score"] for d in sm.DIMENSIONS if isinstance(CELL[(iso, d)]["score"], float)]
+    if len(scored) == len(sm.DIMENSIONS):
+        overall_text = f"等权综合分 {sum(scored) / len(scored):.1f} 分"
+    elif scored:
+        overall_text = (f"部分维度缺失，可得维度等权均值 {sum(scored) / len(scored):.1f} 分"
+                        f"（{len(scored)}/{len(sm.DIMENSIONS)} 维，NA 未填充推测值）")
+    else:
+        overall_text = "本轮维度数据缺失，综合分 NA（未填充推测值）"
     add(f"KB-G-{iso}", "country", f"{NAME[iso]}当前的合规风险画像是什么？",
         f"{NAME[iso]}的五维风险系数（0–100 分，本批 8 国相对位置，抓取于 {FETCH_DATE}）：" + "；".join(parts) +
-        f"。等权综合分 {overall:.1f} 分。分数是公开代理变量的相对排序，不是法律风险评级，不构成法律意见。",
+        f"。{overall_text}。分数是公开代理变量的相对排序，不是法律风险评级，不构成法律意见。",
         [iso], "五维风险系数", FETCH_DATE, "", "有效", "data/risk-score-ledger.xlsx", "",
         f"{NAME[iso]} {iso} 风险 画像 国别 " + " ".join(sm.DIMENSIONS))
 for i, dim in enumerate(sm.DIMENSIONS, start=1):
-    vals = sorted((CELL[(iso, dim)] for iso in ISO if CELL[(iso, dim)]["value"] is not None),
+    vals = sorted((CELL[(iso, dim)] for iso in ISO
+                   if isinstance(CELL[(iso, dim)]["score"], float) and CELL[(iso, dim)]["value"] is not None),
                   key=lambda c: -c["score"])
+    if len(vals) < 2:
+        add(f"KB-R-{i:02d}", "country", f"本批 8 国中，「{dim}」最不利和最有利的市场分别是哪里？",
+            f"按{dim}口径（{sm.SPEC[dim]['metric']}）：本轮该维度有效数据不足 2 国，无法给出排名，"
+            f"如实标注 NA，不填充推测值。抓取于 {FETCH_DATE}。",
+            ISO, dim, FETCH_DATE, "", "有效", "data/risk-score-ledger.xlsx", "",
+            f"{dim} 排名 最高 最低 最不利 最有利 " + " ".join(NAME[k] for k in ISO))
+        continue
     add(f"KB-R-{i:02d}", "country", f"本批 8 国中，「{dim}」最不利和最有利的市场分别是哪里？",
         f"按{dim}口径（{sm.SPEC[dim]['metric']}）：最不利的是{vals[0]['name']}（{vals[0]['score']} 分，"
         f"原始值 {vals[0]['value']:.3f} {vals[0]['unit']}）；最有利的是{vals[-1]['name']}（{vals[-1]['score']} 分，"

@@ -29,6 +29,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 import urllib.request
 from pathlib import Path
 
@@ -123,12 +124,23 @@ def main() -> int:
     }
 
     # ── 1. World Bank：5 个指标，保存每国最新值 + 2010-2025 年度序列（供历史重放）──
+    # 上游偶发返回空响应 / 超时（2026-12-17 实测一次 5 指标全空导致下游构建崩溃），
+    # 每个指标最多重试 3 次，间隔递增；仍失败则如实记入 errors，不填充推测值。
     for ind, (name, unit, usage) in WB_INDICATORS.items():
         url = WB_URL.format(iso=ISO_LIST, ind=ind)
-        body, transport, err, _ = http_get(url)
+        body = transport = err = b""
+        err_text = ""
+        for attempt in range(1, 4):
+            body, transport, err_text, _ = http_get(url)
+            if body and decode(body).lstrip()[:1] in ("[", "{"):
+                break
+            if body:
+                err_text = f"非 JSON 响应（首字节 {decode(body)[:40]!r}）"
+            print(f"[WB] {ind:24s} attempt {attempt}/3 failed: {err_text[:70]}")
+            time.sleep(5 * attempt)
         if not body:
-            out["worldbank"]["errors"].append({"indicator": ind, "error": err})
-            print(f"[WB] {ind:24s} FAILED {err[:70]}")
+            out["worldbank"]["errors"].append({"indicator": ind, "error": err_text})
+            print(f"[WB] {ind:24s} FAILED {err_text[:70]}")
             continue
         try:
             payload = as_json(body)
