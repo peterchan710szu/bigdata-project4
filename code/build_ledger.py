@@ -170,6 +170,11 @@ def calc_steps(s):
         ("选哪一行", f"台账序号 {s['seq']}（Excel 第 {s['seq'] + 1} 行）· {s['name']} × {s['dim']}"),
         ("① 原始值 x", f"{x}（{s['metric']}；来源：{s['source']}）"),
     ]
+    if s["score"] == "NA" or t is None or lo is None or hi is None or hi == lo:
+        steps.append(("结果", "NA：本轮该行无法归一化（缺上游数据，或同维度数值无差异导致 max=min），"
+                              "按红线不填充推测值，不得解释为 0 分。"))
+        steps.append(("⑧ 核验方式", "按下方对照表逐格复算；NA 行无需复算。"))
+        return steps
     if s["transform"] != "无":
         steps.append(("② 极端值变换", f"log(1+x) = log(1+{x}) = {t:.4f}（V、W 列）"))
         steps.append(("③ 变换后本批最小 min", f"{lo:.4f}（同维度 8 国变换后数值的最小值，X 列）"))
@@ -204,8 +209,11 @@ section_title(ws, 1, "项目四 · 风险评分台账（v2.0 · 文本结构化 
 intro = [
     ("这份表回答什么", "多维的公开信息（公告文本、指标数值），是怎么降成一个 0–100 的风险系数的？从 F 列原始值、W 列变换后数值一路读到 R 列得分，每一步都摊开写了。"),
     ("v2.0 改了什么", "按课堂二次说明修订四处：① 贸易合规由首页国名计数改为公告结构化加权指数；② 合同法务改用 World Bank 法治指数；③ 资本流动及结算改用 Chinn-Ito 资本账户开放度；④ 计数类指标先取对数再归一化。已提交的报告与提交包仍为 v1.0 口径。"),
-    ("怎么读", f"「10 评分台账」40 行（8 国 × 5 维）。例：越南 × 贸易合规，公告加权指数 {EX['value']} → log(1+x)={EX['tvalue']} → "
-              f"({EX['tvalue']}−{EX['tlo']})/({EX['thi']}−{EX['tlo']})={EX['norm']:.4f} → {EX['score']} 分。"),
+    ("怎么读", (f"「10 评分台账」40 行（8 国 × 5 维）。例：越南 × 贸易合规，公告加权指数 {EX['value']} → log(1+x)={EX['tvalue']} → "
+              f"({EX['tvalue']}−{EX['tlo']})/({EX['thi']}−{EX['tlo']})={EX['norm']:.4f} → {EX['score']} 分。")
+              if isinstance(EX["score"], float) else
+              ("「10 评分台账」40 行（8 国 × 5 维）。例：越南 × 贸易合规本轮为 NA（上游公告/指标数据缺失，未填充推测值），"
+               "NA 不得解释为 0 分。")),
     ("降维分几步", "三层：① 维度内：公告文本的 措施类型 / 进展阶段 / 措施方向 / 发布日期 四个特征加权成一个贸易合规指数；② 计数类指标取对数后，在同维度 8 国内 min-max 归一化成 0–100 分；③ 跨维度：5 维得分按权重合成综合分。详见「20 口径说明」。"),
     ("分数高低的含义", "0–100 分，分数越高 = 该维度在本批 8 国中相对越不利；100 = 本批最不利，0 = 最有利。这是相对排序，不是绝对风险值或法律评级。NA = 该国无数据，不得解释为 0 分；综合分按有效维数平均。"),
     ("黄色格子是什么", f"口径说明单元格，或该国确实无数据的 NA。当前 NA 共 {n_na} 个。"),
@@ -359,11 +367,18 @@ for c, h in enumerate(h2, start=1):
 style_header(ws, 2, len(h2))
 for i, dim in enumerate(DIMENSIONS, start=3):
     sp = sm.SPEC[dim]
-    d0 = next(r for r in rows if r["dim"] == dim and r["tlo"] is not None)
-    vals = [dim, f"{sp['metric']}；{sp['source']}", "已接入", QUANT[dim], DIRECTION[dim],
-            "1.00（单指标阶段）", d0["tlo"], d0["thi"],
+    d0 = next((r for r in rows if r["dim"] == dim and r["tlo"] is not None), None)
+    if d0 is None:
+        dim_state = "NA：本轮该维度无有效数值（上游缺失未填充推测值）"
+        tlo_v, thi_v = "NA", "NA"
+    else:
+        dim_state = DIM_STATE[dim]
+        tlo_v, thi_v = d0["tlo"], d0["thi"]
+    vals = [dim, f"{sp['metric']}；{sp['source']}", "已接入" if d0 is not None else "本轮无数据",
+            QUANT[dim], DIRECTION[dim],
+            "1.00（单指标阶段）", tlo_v, thi_v,
             "得分 = clamp((t−min)/(max−min),0,1) × 100；t 为变换后数值；负向维度取 1 − 归一化",
-            DIM_STATE[dim]]
+            dim_state]
     for c, v in enumerate(vals, start=1):
         ws.cell(row=i, column=c, value=v)
     style_body(ws, i, len(h2), wrap_cols=(2, 4, 9))

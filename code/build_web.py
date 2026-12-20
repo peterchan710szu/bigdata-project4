@@ -31,6 +31,7 @@ from __future__ import annotations
 
 import html
 import json
+import math
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -68,7 +69,9 @@ for r in ws.iter_rows(min_row=2, max_row=41, values_only=True):
         transform=r[21], tvalue=r[22], tlo=r[23], thi=r[24],
     ))
 assert len(CELLS) == 40, f"台账应为 40 行，实际 {len(CELLS)}"
-assert all(c["tvalue"] is not None for c in CELLS), "台账缺少 V–Y 列（v2.0 变换列），请重跑 build_ledger.py"
+# NA 行（上游缺数，score=='NA'）的变换列为空属如实记录；非 NA 行必须带 V–Y 变换列
+assert all(c["tvalue"] is not None for c in CELLS if c["score"] != "NA"), \
+    "台账缺少 V–Y 列（v2.0 变换列），请重跑 build_ledger.py"
 
 COUNTRIES = []
 for c in CELLS:
@@ -276,6 +279,15 @@ def num(v):
     return v if isinstance(v, (int, float)) else None
 
 
+def jr1(x):
+    """与页面 JS 的 Math.round(x*10)/10（正值 half-up）一致。
+
+    Python 的 round() 是银行家舍入（round(34.65,1)→34.6），JS 是 34.7；
+    此处对齐，避免注入的 firm_profiles 与页面动态重算在 .x5 边界差 0.1。
+    """
+    return math.floor(x * 10 + 0.5) / 10
+
+
 BIZ_BOOST = 1.5   # 业务加权综合分：业务描述命中的维度权重（其余维度为 1）
 
 
@@ -294,19 +306,19 @@ def profile(firm):
     for d in DIMENSIONS:
         vs = [num(CELLMAP[(i, d)]["score"]) for i in isos]
         vs = [v for v in vs if v is not None]
-        by_dim[d] = round(sum(vs) / len(vs), 1) if vs else None
+        by_dim[d] = jr1(sum(vs) / len(vs)) if vs else None
     focus = sorted({r["dim"] for r in BUSINESS_RULES if any(k in firm["scope"] for k in r["keys"])})
     mk = []
     for i in isos:
         s, n = market_score(i)
         sw, _nw = market_score(i, focus)
         mk.append(dict(iso3=i, name=next(c["name"] for c in COUNTRIES if c["iso3"] == i),
-                       score=round(s, 1) if s is not None else None,
-                       score_w=round(sw, 1) if sw is not None else None, n_dim=n))
+                       score=jr1(s) if s is not None else None,
+                       score_w=jr1(sw) if sw is not None else None, n_dim=n))
     overall_vals = [m["score"] for m in mk if m["score"] is not None]
-    overall = round(sum(overall_vals) / len(overall_vals), 1) if overall_vals else None
+    overall = jr1(sum(overall_vals) / len(overall_vals)) if overall_vals else None
     weighted_vals = [m["score_w"] for m in mk if m["score_w"] is not None]
-    overall_w = round(sum(weighted_vals) / len(weighted_vals), 1) if weighted_vals else None
+    overall_w = jr1(sum(weighted_vals) / len(weighted_vals)) if weighted_vals else None
     alerts = []
     for d in DIMENSIONS:
         v = by_dim[d]
@@ -475,18 +487,28 @@ SECTIONS = dict(
 
 
 def _dim(name):
-    return sorted((c for c in CELLS if c["dim"] == name and num(c["value"]) is not None),
+    # 只取有真实数值且已算出分数的行；NA 行（缺数据或同维度无差异未归一化）不参与极值示例
+    return sorted((c for c in CELLS if c["dim"] == name
+                   and num(c["value"]) is not None and num(c["score"]) is not None),
                   key=lambda c: -c["value"])
 
 
-_tr, _lo = _dim("贸易合规")[0], _dim("贸易合规")[-1]
-EX_TEXT = (f"公告加权指数 {_lo['value']:.3f} → log(1+x)={_lo['tvalue']:.3f} → 同维 8 国变换后 min={_lo['tlo']:.3f}、"
-           f"max={_lo['thi']:.3f} → ({_lo['tvalue']:.3f}−{_lo['tlo']:.3f})/({_lo['thi']:.3f}−{_lo['tlo']:.3f})="
-           f"{_lo['norm']:.2f} → <b>{_lo['score']} 分</b>。")
-DIR_POS = (f"贸易合规加权指数：{_tr['name']} <b>{_tr['value']:.2f}</b>（最高）、{_lo['name']} <b>{_lo['value']:.2f}</b>（最低）→ "
-           f"针对该国的措施公告越多、越新 → 分数越高。")
-_lp = _dim("物流航运合规")
-DIR_NEG = f"{_lp[0]['name']} <b>{_lp[0]['value']}</b>（最高）、{_lp[-1]['name']} <b>{_lp[-1]['value']}</b>（最低）"
+_trs, _lps = _dim("贸易合规"), _dim("物流航运合规")
+if _trs:
+    _tr, _lo = _trs[0], _trs[-1]
+    EX_TEXT = (f"公告加权指数 {_lo['value']:.3f} → log(1+x)={_lo['tvalue']:.3f} → 同维 8 国变换后 min={_lo['tlo']:.3f}、"
+               f"max={_lo['thi']:.3f} → ({_lo['tvalue']:.3f}−{_lo['tlo']:.3f})/({_lo['thi']:.3f}−{_lo['tlo']:.3f})="
+               f"{_lo['norm']:.2f} → <b>{_lo['score']} 分</b>。")
+    DIR_POS = (f"贸易合规加权指数：{_tr['name']} <b>{_tr['value']:.2f}</b>（最高）、{_lo['name']} <b>{_lo['value']:.2f}</b>（最低）→ "
+               f"针对该国的措施公告越多、越新 → 分数越高。")
+else:
+    _tr = _lo = None
+    EX_TEXT = "本轮贸易合规维度无有效数据（NA，未填充推测值），示例复算从略。"
+    DIR_POS = "本轮贸易合规维度无有效数据（NA，未填充推测值）。"
+if _lps:
+    DIR_NEG = f"{_lps[0]['name']} <b>{_lps[0]['value']}</b>（最高）、{_lps[-1]['name']} <b>{_lps[-1]['value']}</b>（最低）"
+else:
+    DIR_NEG = "本轮物流航运合规维度无有效数据（NA，未填充推测值）。"
 KB_BADGE = (f"{KB_SUMMARY['entries']} 条 · {len(KB_SUMMARY['categories'])} 类" if KB_SUMMARY
             else "尚未生成（先运行 build_knowledge_base.py）")
 
@@ -1180,7 +1202,7 @@ function renderFirmCards(){
     const p=D.firm_profiles[f.key];
     h+='<div class="firmcard" onclick="pick(\''+f.key+'\')"><h3>'+f.name+'</h3>'+
       '<div class="small muted">'+f.industry+'</div><div class="fs">'+(p.overall===null?'NA':p.overall)+'</div>'+
-      '<div class="mk">'+p.markets.map(m=>m.name+' '+m.score.toFixed(1)).join(' · ')+'</div>'+
+      '<div class="mk">'+p.markets.map(m=>m.name+' '+(m.score===null?'NA':m.score.toFixed(1))).join(' · ')+'</div>'+
       '<p class="small muted" style="margin:8px 0 0">重点维度：'+f.topics+'</p></div>';
   });
   $('firmcards').innerHTML=h;
@@ -1343,8 +1365,9 @@ md.append("|---|---|---|---|---|---|---|")
 for f in FIRMS:
     p = PROFILES[f["key"]]
     top = max((a for a in p["alerts"]), key=lambda x: x["score"], default=None)
+    top_txt = f"{top['dim']} {top['score']}" if top else "NA（本轮无有效维度）"
     md.append(f"| {f['name']} | {f['industry']} | {len(p['markets'])} | {p['overall']} | {p['overall_w']} | "
-              f"{top['dim']} {top['score']} | 检验跨行业可区分性 |")
+              f"{top_txt} | 检验跨行业可区分性 |")
 md.append("\n三家跨行业样例共同支撑「结果验证」：若 5 维口径有效，不同行业 × 不同市场应产生可解释的差异；"
           "若三者分数趋同，则说明口径区分度不足，需回到 `20 口径说明` 调整。\n")
 md.append("\n## 复现\n")
