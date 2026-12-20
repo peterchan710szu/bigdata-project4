@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20 16:30:58 +0800",
+  "fetched_at": "2026-12-20 17:46:35 +0000",
   "stage": "2b",
   "purpose": "为灰色国家补充可核验的官方清单线索；线索层不参与 8 国 × 5 维评分",
   "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；仅落盘聚合计数，不含个人信息",
@@ -7,22 +7,22 @@
     {
       "name": "un_sc_sanctions",
       "title": "UN Security Council Consolidated Sanctions",
-      "version": "20261220080104-hhj",
-      "last_export": "2026-12-20T08:01:04",
+      "version": "20261220160105-btn",
+      "last_export": "2026-12-20T16:01:05",
       "last_change": "2026-12-15T08:05:47",
       "target_count": 1002,
       "countries_in_stats": 78,
-      "statistics_url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261220080104-hhj/statistics.json"
+      "statistics_url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261220160105-btn/statistics.json"
     },
     {
       "name": "us_ofac_sdn",
       "title": "US OFAC Specially Designated Nationals (SDN) List",
-      "version": "20261220063056-kal",
-      "last_export": "2026-12-20T06:30:56",
+      "version": "20261220161004-gob",
+      "last_export": "2026-12-20T16:10:04",
       "last_change": "2026-12-18T18:10:10",
       "target_count": 20618,
       "countries_in_stats": 195,
-      "statistics_url": "https://data.opensanctions.org/artifacts/us_ofac_sdn/20261220063056-kal/statistics.json"
+      "statistics_url": "https://data.opensanctions.org/artifacts/us_ofac_sdn/20261220161004-gob/statistics.json"
     },
     {
       "name": "eu_fsf",
