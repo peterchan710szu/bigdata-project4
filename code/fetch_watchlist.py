@@ -26,6 +26,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import subprocess
+import time
 import urllib.request
 from collections import defaultdict
 from pathlib import Path
@@ -97,9 +98,42 @@ def main() -> int:
     if not src_files:
         raise SystemExit("缺少 data/risk_sources_*.json，请先运行 code/fetch_risk_sources.py")
     src = json.loads(src_files[-1].read_text(encoding="utf-8"))
-    ds_meta = (src.get("opensanctions") or {}).get("datasets") or []
+    os_src = src.get("opensanctions") or {}
+    ds_meta = list(os_src.get("datasets") or [])
+    have = {d.get("name") for d in ds_meta}
     if len(ds_meta) != 3:
-        raise SystemExit("risk_sources 中缺少三大清单 statistics_url")
+        # 上游瞬时超时可能让某个数据集的 statistics.json 在 fetch_risk_sources 中抓取失败；
+        # 这里按索引里的 statistics_url 对缺失数据集补抓（最多 3 次），仍失败则如实中止。
+        idx_url = os_src.get("index_url") or "https://data.opensanctions.org/datasets/index.json"
+        try:
+            idx = json.loads(http_get(idx_url).decode("utf-8"))
+            idx_ds = {x["name"]: x for x in idx.get("datasets", [])}
+        except Exception as e:  # noqa: BLE001
+            raise SystemExit(f"risk_sources 缺少三大清单数据集，且索引补抓失败：{e}")
+        for name in DATASET_KEY:
+            if name in have:
+                continue
+            x = idx_ds.get(name) or {}
+            st_url = x.get("statistics_url")
+            if not st_url:
+                continue
+            stats = None
+            for attempt in range(1, 4):
+                try:
+                    stats = json.loads(http_get(st_url).decode("utf-8"))
+                    break
+                except Exception as e:  # noqa: BLE001
+                    print(f"[OS] {name} 补抓 statistics 第 {attempt}/3 次失败：{e}")
+                    time.sleep(4 * attempt)
+            if stats and "targets" in stats:
+                ds_meta.append(dict(
+                    name=name, title=x.get("title"), version=x.get("version"),
+                    last_export=x.get("last_export"), statistics_url=st_url,
+                    _stats=stats,
+                ))
+                print(f"[OS] {name} 补抓 statistics OK（{len(stats['targets'].get('countries', []))} 个地区）")
+    if len(ds_meta) != 3:
+        raise SystemExit("risk_sources 中缺少三大清单 statistics_url（补抓后仍不完整，未生成观察层）")
 
     # 合规边界校验：GeoJSON 中不得出现独立台湾/港澳要素
     geo = json.loads((DATA / "world_compliant.json").read_text(encoding="utf-8"))
@@ -111,8 +145,18 @@ def main() -> int:
     sources = []
     for ds in ds_meta:
         url = ds["statistics_url"]
-        raw = http_get(url)
-        stats = json.loads(raw.decode("utf-8"))
+        stats = ds.pop("_stats", None)
+        if stats is None:
+            stats = None
+            for attempt in range(1, 4):
+                try:
+                    stats = json.loads(http_get(url).decode("utf-8"))
+                    break
+                except Exception as e:  # noqa: BLE001
+                    print(f"[OS] {ds['name']} statistics 第 {attempt}/3 次失败：{e}")
+                    time.sleep(4 * attempt)
+            if stats is None:
+                raise SystemExit(f"OpenSanctions statistics 抓取失败：{ds['name']} {url}")
         countries = stats["targets"]["countries"]
         key = DATASET_KEY[ds["name"]]
         for e in countries:

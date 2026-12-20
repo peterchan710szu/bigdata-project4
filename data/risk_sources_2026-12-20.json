@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20 11:31:35 +0800",
+  "fetched_at": "2026-12-20 16:17:20 +0800",
   "stage": 2,
   "purpose": "五维风险数据统一抓取；全部数值来自真实 HTTP 请求，无推测值",
   "countries": [
@@ -1209,29 +1209,29 @@
   "opensanctions": {
     "index_url": "https://data.opensanctions.org/datasets/latest/index.json",
     "license": "CC BY-NC 4.0（OpenSanctions），限本课程非商业用途，须署名；不含个人信息落盘",
-    "run_time": "2026-12-20T03:30:04",
+    "run_time": "2026-12-20T08:17:17",
     "datasets": [
       {
         "name": "un_sc_sanctions",
         "title": "UN Security Council Consolidated Sanctions",
-        "version": "20261220000105-ihb",
-        "last_export": "2026-12-20T00:01:05",
+        "version": "20261220080104-hhj",
+        "last_export": "2026-12-20T08:01:04",
         "last_change": "2026-12-15T08:05:47",
         "target_count": 1002,
         "entity_count": 2912,
         "countries_in_stats": 78,
-        "statistics_url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261220000105-ihb/statistics.json"
+        "statistics_url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261220080104-hhj/statistics.json"
       },
       {
         "name": "us_ofac_sdn",
         "title": "US OFAC Specially Designated Nationals (SDN) List",
-        "version": "20261220021147-cfd",
-        "last_export": "2026-12-20T02:11:47",
+        "version": "20261220063056-kal",
+        "last_export": "2026-12-20T06:30:56",
         "last_change": "2026-12-18T18:10:10",
         "target_count": 20618,
         "entity_count": 73327,
         "countries_in_stats": 195,
-        "statistics_url": "https://data.opensanctions.org/artifacts/us_ofac_sdn/20261220021147-cfd/statistics.json"
+        "statistics_url": "https://data.opensanctions.org/artifacts/us_ofac_sdn/20261220063056-kal/statistics.json"
       },
       {
         "name": "eu_fsf",
@@ -1336,8 +1336,8 @@
     "url": "https://trb.mofcom.gov.cn/index.html",
     "license": "政府公开信息 · 注明来源 · 控频抓取",
     "errors": [],
-    "transport": "urllib",
-    "urllib_error": "",
+    "transport": "curl",
+    "urllib_error": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1032)>",
     "bytes": 28905,
     "page_make_time": "2026-12-19 15:26:22",
     "keyword_hits": {

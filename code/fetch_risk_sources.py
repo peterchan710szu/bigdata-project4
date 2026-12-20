@@ -189,7 +189,13 @@ def main() -> int:
                     osblock["errors"].append({"dataset": name, "error": "索引中不存在"})
                     continue
                 st_url = x.get("statistics_url")
-                sbody, _, serr, _ = http_get(st_url, limit=2_000_000)
+                sbody, serr = b"", ""
+                for attempt in range(1, 4):
+                    sbody, _, serr, _ = http_get(st_url, limit=2_000_000)
+                    if sbody:
+                        break
+                    print(f"[OS] {name:20s} statistics attempt {attempt}/3 failed: {serr[:70]}")
+                    time.sleep(4 * attempt)
                 if not sbody:
                     osblock["errors"].append({"dataset": name, "url": st_url, "error": serr})
                     continue

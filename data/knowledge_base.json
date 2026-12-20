@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "kb-2026-12-20",
-  "built_at": "2026-12-20 11:33",
+  "built_at": "2026-12-20 16:32",
   "source_file": "risk_sources_2026-12-20.json",
   "fetch_date": "2026-12-20",
   "model_version": "v2.0",
@@ -15,8 +15,8 @@
    "版本与来源链接"
   ],
   "news_total": 71,
-  "news_new": 1,
-  "news_updated": 69,
+  "news_new": 0,
+  "news_updated": 70,
   "news_archived": 1,
   "owner": "执行层自动生成 · 本人复核",
   "review_days": 30
