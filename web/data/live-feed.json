@@ -1,13 +1,13 @@
 {
-  "snapshot": "20261221T173816Z.json",
-  "generated_at": "2026-12-21T17:38:16.510689+00:00",
-  "source_fetched_at": "2026-12-21 17:37:18 +0000",
+  "snapshot": "20261222T174324Z.json",
+  "generated_at": "2026-12-22T17:43:24.800643+00:00",
+  "source_fetched_at": "2026-12-22 17:39:23 +0000",
   "key_count": 164,
   "keys": {
-    "meta/source_file": "risk_sources_2026-12-21.json",
-    "meta/fetched_at": "2026-12-21 17:37:18 +0000",
+    "meta/source_file": "risk_sources_2026-12-22.json",
+    "meta/fetched_at": "2026-12-22 17:39:23 +0000",
     "meta/wb_lastupdated": "2026-12-16",
-    "meta/os_run_time": "2026-12-21T17:30:58",
+    "meta/os_run_time": "2026-12-22T17:42:00",
     "meta/mofcom_page_make_time": "2026-12-21 10:47:52",
     "meta/mofcom_bytes": 28797,
     "meta/mofcom_announcement_count": 70,
@@ -66,12 +66,12 @@
     "os/targets/ARE": 845,
     "os/targets/MEX": 1284,
     "os/targets/RUS": 9406,
-    "os/version/un_sc_sanctions": "20261221160104-ofo",
+    "os/version/un_sc_sanctions": "20261222160105-gax",
     "os/last_change/un_sc_sanctions": "2026-12-15T08:05:47",
-    "os/version/us_ofac_sdn": "20261221161005-efq",
+    "os/version/us_ofac_sdn": "20261222161005-hpi",
     "os/last_change/us_ofac_sdn": "2026-12-21T09:42:14",
-    "os/version/eu_fsf": "20261221165705-cfm",
-    "os/last_change/eu_fsf": "2026-12-16T18:58:40",
+    "os/version/eu_fsf": "20261222170320-kee",
+    "os/last_change/eu_fsf": "2026-12-22T13:45:08",
     "os/delta/version": "20261211000107-fba",
     "os/delta/op/MOD": 26,
     "os/delta/op/ADD": 3,
@@ -170,7 +170,7 @@
     "mofcom/announcement//jlpx/art/2018/art_657c42d351204e178817cc47ef924f0f.html": "2018-11-13|贸易救济与维护产业安全业务培训班在济南举办"
   },
   "announcement_days": 49,
-  "watch_fetched_at": "2026-12-21 17:38:15 +0000",
+  "watch_fetched_at": "2026-12-22 17:43:24 +0000",
   "watch_count": 24,
-  "last_update": "2026-12-22 01:38:16"
+  "last_update": "2026-12-23 01:43:24"
 }
