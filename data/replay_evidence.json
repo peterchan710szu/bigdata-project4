@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 17:39:23 +0000",
+  "generated_at": "2026-12-23 17:40:36 +0000",
   "announcement_replay": [
     {
       "date": "2026-11-10",
@@ -757,20 +757,14 @@
   ],
   "opensanctions_delta": {
     "dataset": "un_sc_sanctions",
-    "version": "20261211000107-fba",
-    "url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261211000107-fba/entities.delta.json",
+    "version": "20261223151915-ifk",
+    "url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261223151915-ifk/entities.delta.json",
     "format": "JSON Lines（每行一条 ADD/DEL/MOD 操作）",
     "operation_counts": {
-      "MOD": 26,
-      "ADD": 3,
-      "DEL": 3
+      "MOD": 665
     },
     "schema_counts": {
-      "Person": 13,
-      "Address": 2,
-      "Sanction": 13,
-      "Passport": 1,
-      "unknown": 3
+      "Sanction": 665
     },
     "note": "仅保留聚合计数，未落盘任何实体标识或姓名"
   },
