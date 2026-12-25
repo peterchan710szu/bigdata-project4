@@ -1,35 +1,35 @@
 {
-  "created_at": "2026-12-24T17:36:57.684389+00:00",
-  "snapshot": "20261224T173657Z.json",
-  "baseline": "20261223T174048Z.json",
+  "created_at": "2026-12-25T17:33:31.382896+00:00",
+  "snapshot": "20261225T173331Z.json",
+  "baseline": "20261224T173657Z.json",
   "key_count": 162,
   "diff": {
     "added": {},
     "removed": {},
     "changed": {
-      "os/version/us_ofac_sdn": {
-        "old": "20261223163547-boi",
-        "new": "20261224161018-box"
+      "meta/source_file": {
+        "old": "risk_sources_2026-12-24.json",
+        "new": "risk_sources_2026-12-25.json"
       },
       "meta/fetched_at": {
-        "old": "2026-12-23 17:40:36 +0000",
-        "new": "2026-12-24 17:36:47 +0000"
+        "old": "2026-12-24 17:36:47 +0000",
+        "new": "2026-12-25 17:33:24 +0000"
+      },
+      "os/version/us_ofac_sdn": {
+        "old": "20261224161018-box",
+        "new": "20261225161004-fpe"
       },
       "os/version/eu_fsf": {
-        "old": "20261223165705-fag",
-        "new": "20261224170422-ocs"
-      },
-      "meta/source_file": {
-        "old": "risk_sources_2026-12-23.json",
-        "new": "risk_sources_2026-12-24.json"
-      },
-      "os/version/un_sc_sanctions": {
-        "old": "20261223160104-fwi",
-        "new": "20261224160106-cyv"
+        "old": "20261224170422-ocs",
+        "new": "20261225165705-csh"
       },
       "meta/os_run_time": {
-        "old": "2026-12-23T17:31:00",
-        "new": "2026-12-24T17:31:07"
+        "old": "2026-12-24T17:31:07",
+        "new": "2026-12-25T17:31:21"
+      },
+      "os/version/un_sc_sanctions": {
+        "old": "20261224160106-cyv",
+        "new": "20261225160105-cgi"
       }
     }
   },

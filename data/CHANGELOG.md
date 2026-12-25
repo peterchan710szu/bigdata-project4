@@ -1,7 +1,7 @@
 # 数据变更日志 CHANGELOG
 
-- 本次快照：`20261224T173657Z.json`
-- 对比基线：`20261223T174048Z.json`
+- 本次快照：`20261225T173331Z.json`
+- 对比基线：`20261224T173657Z.json`
 - 快照键总数：162
 
 ## 1. 与上一份快照的差异
@@ -14,12 +14,12 @@
 
 | 键 | 旧值 | 新值 |
 |---|---|---|
-| `os/version/us_ofac_sdn` | 20261223163547-boi | 20261224161018-box |
-| `meta/fetched_at` | 2026-12-23 17:40:36 +0000 | 2026-12-24 17:36:47 +0000 |
-| `os/version/eu_fsf` | 20261223165705-fag | 20261224170422-ocs |
-| `meta/source_file` | risk_sources_2026-12-23.json | risk_sources_2026-12-24.json |
-| `os/version/un_sc_sanctions` | 20261223160104-fwi | 20261224160106-cyv |
-| `meta/os_run_time` | 2026-12-23T17:31:00 | 2026-12-24T17:31:07 |
+| `meta/source_file` | risk_sources_2026-12-24.json | risk_sources_2026-12-25.json |
+| `meta/fetched_at` | 2026-12-24 17:36:47 +0000 | 2026-12-25 17:33:24 +0000 |
+| `os/version/us_ofac_sdn` | 20261224161018-box | 20261225161004-fpe |
+| `os/version/eu_fsf` | 20261224170422-ocs | 20261225165705-csh |
+| `meta/os_run_time` | 2026-12-24T17:31:07 | 2026-12-25T17:31:21 |
+| `os/version/un_sc_sanctions` | 20261224160106-cyv | 20261225160105-cgi |
 
 
 ## 2. 上游数据确实在更新的证据（真实，非模拟）
