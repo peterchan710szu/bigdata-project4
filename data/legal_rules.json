@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-25 17:33",
+  "generated": "2026-12-26 17:27",
   "title": "全球合规规则 / 事件索引（框架级）",
   "classroom_basis": "框架级索引：聚焦主要出口市场与扩展观察国；数据全部本地化；关注法律与规则变化带来的风险",
   "scope_note": "本索引是「大致的、框架级」规则与规则变动索引：只优先覆盖主要出口市场（8 个评分市场）与 24 个扩展观察国，并保留全球级数据集 / 指标口径。它不是完整法条库，不含任何法条全文、判例或当地语言法规。",
@@ -9,7 +9,7 @@
   "rule_count": 120,
   "scored_markets": 8,
   "watch_countries": 24,
-  "source_stamp": "2026-12-25 17:33"
+  "source_stamp": "2026-12-26 17:27"
  },
  "sources": [
   {
@@ -940,10 +940,10 @@
    "country": "全球",
    "iso3": "",
    "dimension": "地缘政治合规",
-   "title": "un_sc_sanctions · UN Security Council Consolidated Sanctions · 版本 20261225160105-cgi",
+   "title": "un_sc_sanctions · UN Security Council Consolidated Sanctions · 版本 20261226160104-nbz",
    "date": "2026-12-23",
    "source": "OpenSanctions 官方 index.json / statistics.json（CC BY-NC 4.0，限非商业，须署名）",
-   "url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261225160105-cgi/statistics.json",
+   "url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261226160104-nbz/statistics.json",
    "note": "官方统计覆盖 78 个国家/地区，目标数 1002、实体数 2912；本索引只落盘聚合计数，不落盘任何实体姓名或标识。"
   },
   {
@@ -952,10 +952,10 @@
    "country": "全球",
    "iso3": "",
    "dimension": "地缘政治合规",
-   "title": "us_ofac_sdn · US OFAC Specially Designated Nationals (SDN) List · 版本 20261225161004-fpe",
+   "title": "us_ofac_sdn · US OFAC Specially Designated Nationals (SDN) List · 版本 20261226161004-mnu",
    "date": "2026-12-23",
    "source": "OpenSanctions 官方 index.json / statistics.json（CC BY-NC 4.0，限非商业，须署名）",
-   "url": "https://data.opensanctions.org/artifacts/us_ofac_sdn/20261225161004-fpe/statistics.json",
+   "url": "https://data.opensanctions.org/artifacts/us_ofac_sdn/20261226161004-mnu/statistics.json",
    "note": "官方统计覆盖 195 个国家/地区，目标数 20618、实体数 73327；本索引只落盘聚合计数，不落盘任何实体姓名或标识。"
   },
   {
@@ -964,10 +964,10 @@
    "country": "全球",
    "iso3": "",
    "dimension": "地缘政治合规",
-   "title": "eu_fsf · EU Financial Sanctions Files (FSF) · 版本 20261225165705-csh",
+   "title": "eu_fsf · EU Financial Sanctions Files (FSF) · 版本 20261226165705-eib",
    "date": "2026-12-22",
    "source": "OpenSanctions 官方 index.json / statistics.json（CC BY-NC 4.0，限非商业，须署名）",
-   "url": "https://data.opensanctions.org/artifacts/eu_fsf/20261225165705-csh/statistics.json",
+   "url": "https://data.opensanctions.org/artifacts/eu_fsf/20261226165705-eib/statistics.json",
    "note": "官方统计覆盖 115 个国家/地区，目标数 7883、实体数 20411；本索引只落盘聚合计数，不落盘任何实体姓名或标识。"
   },
   {
@@ -977,7 +977,7 @@
    "iso3": "",
    "dimension": "地缘政治合规",
    "title": "OpenSanctions un_sc_sanctions 官方 entities.delta.json（20261223151915-ifk）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 官方 delta 文件（CC BY-NC 4.0，限非商业，须署名）",
    "url": "https://data.opensanctions.org/artifacts/un_sc_sanctions/20261223151915-ifk/entities.delta.json",
    "note": "仅保留聚合操作计数 {'MOD': 665}；仅保留聚合计数，未落盘任何实体标识或姓名"
@@ -989,7 +989,7 @@
    "iso3": "USA",
    "dimension": "地缘政治合规",
    "title": "美国：三大清单按国目标数合计 121 个",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 12 ｜ OFAC SDN 91 ｜ EU FSF 18。计数线索，非 0–100 评分；该值是「目标市场涉制裁实体密度」，不是企业自身风险。"
@@ -1001,7 +1001,7 @@
    "iso3": "DEU",
    "dimension": "地缘政治合规",
    "title": "德国：三大清单按国目标数合计 178 个",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 7 ｜ OFAC SDN 149 ｜ EU FSF 22。计数线索，非 0–100 评分；该值是「目标市场涉制裁实体密度」，不是企业自身风险。"
@@ -1013,7 +1013,7 @@
    "iso3": "VNM",
    "dimension": "地缘政治合规",
    "title": "越南：三大清单按国目标数合计 34 个",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 1 ｜ OFAC SDN 30 ｜ EU FSF 3。计数线索，非 0–100 评分；该值是「目标市场涉制裁实体密度」，不是企业自身风险。"
@@ -1025,7 +1025,7 @@
    "iso3": "IND",
    "dimension": "地缘政治合规",
    "title": "印度：三大清单按国目标数合计 219 个",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 2 ｜ OFAC SDN 209 ｜ EU FSF 8。计数线索，非 0–100 评分；该值是「目标市场涉制裁实体密度」，不是企业自身风险。"
@@ -1037,7 +1037,7 @@
    "iso3": "BRA",
    "dimension": "地缘政治合规",
    "title": "巴西：三大清单按国目标数合计 32 个",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 0 ｜ OFAC SDN 32 ｜ EU FSF 0。计数线索，非 0–100 评分；该值是「目标市场涉制裁实体密度」，不是企业自身风险。"
@@ -1049,7 +1049,7 @@
    "iso3": "ARE",
    "dimension": "地缘政治合规",
    "title": "阿联酋：三大清单按国目标数合计 845 个",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 5 ｜ OFAC SDN 793 ｜ EU FSF 47。计数线索，非 0–100 评分；该值是「目标市场涉制裁实体密度」，不是企业自身风险。"
@@ -1061,7 +1061,7 @@
    "iso3": "MEX",
    "dimension": "地缘政治合规",
    "title": "墨西哥：三大清单按国目标数合计 1284 个",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 0 ｜ OFAC SDN 1284 ｜ EU FSF 0。计数线索，非 0–100 评分；该值是「目标市场涉制裁实体密度」，不是企业自身风险。"
@@ -1073,7 +1073,7 @@
    "iso3": "RUS",
    "dimension": "地缘政治合规",
    "title": "俄罗斯：三大清单按国目标数合计 9406 个",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 12 ｜ OFAC SDN 5605 ｜ EU FSF 3789。计数线索，非 0–100 评分；该值是「目标市场涉制裁实体密度」，不是企业自身风险。"
@@ -1085,7 +1085,7 @@
    "iso3": "IR",
    "dimension": "地缘政治合规",
    "title": "伊朗：三大清单按国目标数合计 2662 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 42 ｜ OFAC SDN 2061 ｜ EU FSF 559。选入理由：三清单合计居首。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1097,7 +1097,7 @@
    "iso3": "KP",
    "dimension": "地缘政治合规",
    "title": "朝鲜：三大清单按国目标数合计 755 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 141 ｜ OFAC SDN 421 ｜ EU FSF 193。选入理由：UN 清单目标数居前。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1109,7 +1109,7 @@
    "iso3": "SY",
    "dimension": "地缘政治合规",
    "title": "叙利亚：三大清单按国目标数合计 687 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 52 ｜ OFAC SDN 354 ｜ EU FSF 281。选入理由：EU / OFAC 双清单高位。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1121,7 +1121,7 @@
    "iso3": "BY",
    "dimension": "地缘政治合规",
    "title": "白俄罗斯：三大清单按国目标数合计 649 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 0 ｜ OFAC SDN 264 ｜ EU FSF 385。选入理由：EU 清单目标数居前。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1133,7 +1133,7 @@
    "iso3": "UA",
    "dimension": "地缘政治合规",
    "title": "乌克兰：三大清单按国目标数合计 565 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 0 ｜ OFAC SDN 260 ｜ EU FSF 305。选入理由：EU / OFAC 双清单高位。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1145,7 +1145,7 @@
    "iso3": "IQ",
    "dimension": "地缘政治合规",
    "title": "伊拉克：三大清单按国目标数合计 491 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 101 ｜ OFAC SDN 288 ｜ EU FSF 102。选入理由：UN 清单目标数居前。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1157,7 +1157,7 @@
    "iso3": "PA",
    "dimension": "地缘政治合规",
    "title": "巴拿马：三大清单按国目标数合计 413 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 1 ｜ OFAC SDN 411 ｜ EU FSF 1。选入理由：OFAC 清单高位（航运/注册地相关）。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1169,7 +1169,7 @@
    "iso3": "TR",
    "dimension": "地缘政治合规",
    "title": "土耳其：三大清单按国目标数合计 465 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 7 ｜ OFAC SDN 435 ｜ EU FSF 23。选入理由：OFAC 清单高位。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1181,7 +1181,7 @@
    "iso3": "LB",
    "dimension": "地缘政治合规",
    "title": "黎巴嫩：三大清单按国目标数合计 451 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 4 ｜ OFAC SDN 433 ｜ EU FSF 14。选入理由：OFAC 清单高位。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1193,7 +1193,7 @@
    "iso3": "AF",
    "dimension": "地缘政治合规",
    "title": "阿富汗：三大清单按国目标数合计 436 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 155 ｜ OFAC SDN 116 ｜ EU FSF 165。选入理由：UN 清单目标数居首。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1205,7 +1205,7 @@
    "iso3": "CO",
    "dimension": "地缘政治合规",
    "title": "哥伦比亚：三大清单按国目标数合计 339 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 3 ｜ OFAC SDN 336 ｜ EU FSF 0。选入理由：OFAC 清单高位。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1217,7 +1217,7 @@
    "iso3": "VE",
    "dimension": "地缘政治合规",
    "title": "委内瑞拉：三大清单按国目标数合计 342 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 0 ｜ OFAC SDN 315 ｜ EU FSF 27。选入理由：OFAC 清单高位。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1229,7 +1229,7 @@
    "iso3": "GB",
    "dimension": "地缘政治合规",
    "title": "英国：三大清单按国目标数合计 290 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 13 ｜ OFAC SDN 247 ｜ EU FSF 30。选入理由：欧洲代表。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1241,7 +1241,7 @@
    "iso3": "SG",
    "dimension": "地缘政治合规",
    "title": "新加坡：三大清单按国目标数合计 139 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 1 ｜ OFAC SDN 133 ｜ EU FSF 5。选入理由：东南亚 / 结算枢纽。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1253,7 +1253,7 @@
    "iso3": "ID",
    "dimension": "地缘政治合规",
    "title": "印度尼西亚：三大清单按国目标数合计 105 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 27 ｜ OFAC SDN 50 ｜ EU FSF 28。选入理由：东南亚代表。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1265,7 +1265,7 @@
    "iso3": "TH",
    "dimension": "地缘政治合规",
    "title": "泰国：三大清单按国目标数合计 78 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 0 ｜ OFAC SDN 78 ｜ EU FSF 0。选入理由：东南亚制造业承接地。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1277,7 +1277,7 @@
    "iso3": "MY",
    "dimension": "地缘政治合规",
    "title": "马来西亚：三大清单按国目标数合计 65 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 4 ｜ OFAC SDN 53 ｜ EU FSF 8。选入理由：半导体封测承接地。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1289,7 +1289,7 @@
    "iso3": "PH",
    "dimension": "地缘政治合规",
    "title": "菲律宾：三大清单按国目标数合计 60 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 18 ｜ OFAC SDN 24 ｜ EU FSF 18。选入理由：东南亚代表。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1301,7 +1301,7 @@
    "iso3": "JP",
    "dimension": "地缘政治合规",
    "title": "日本：三大清单按国目标数合计 25 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 0 ｜ OFAC SDN 24 ｜ EU FSF 1。选入理由：东亚发达市场。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1313,7 +1313,7 @@
    "iso3": "SA",
    "dimension": "地缘政治合规",
    "title": "沙特阿拉伯：三大清单按国目标数合计 119 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 19 ｜ OFAC SDN 77 ｜ EU FSF 23。选入理由：中东代表。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1325,7 +1325,7 @@
    "iso3": "EG",
    "dimension": "地缘政治合规",
    "title": "埃及：三大清单按国目标数合计 93 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 17 ｜ OFAC SDN 58 ｜ EU FSF 18。选入理由：北非 / 苏伊士通道。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1337,7 +1337,7 @@
    "iso3": "ZA",
    "dimension": "地缘政治合规",
    "title": "南非：三大清单按国目标数合计 51 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 0 ｜ OFAC SDN 51 ｜ EU FSF 0。选入理由：撒哈拉以南非洲代表。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1349,7 +1349,7 @@
    "iso3": "CA",
    "dimension": "地缘政治合规",
    "title": "加拿大：三大清单按国目标数合计 83 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 0 ｜ OFAC SDN 79 ｜ EU FSF 4。选入理由：北美代表。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
@@ -1361,7 +1361,7 @@
    "iso3": "AU",
    "dimension": "地缘政治合规",
    "title": "澳大利亚：三大清单按国目标数合计 14 个（扩展观察层）",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": "OpenSanctions 三大清单官方 statistics.json（按国 targets.countries）",
    "url": "https://data.opensanctions.org/datasets/latest/index.json",
    "note": "UN 0 ｜ OFAC SDN 12 ｜ EU FSF 2。选入理由：大洋洲代表。计数线索，非 0–100 评分；0 = 三大清单无该国记录，不等于无风险；不进 40 行评分台账。"
